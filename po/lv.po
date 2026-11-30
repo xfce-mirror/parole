@@ -23,7 +23,7 @@ msgstr ""
 
 #: data/interfaces/mediachooser.ui:23
 msgid "Open Media Files"
-msgstr "Atvērt multivides failus"
+msgstr "Atvērt multivides datnes"
 
 #: data/interfaces/open-location.ui:23
 msgid "Open Network Location"
@@ -65,7 +65,7 @@ msgstr "<b>Ekrānsaudzētājs</b>"
 
 #: data/interfaces/parole-settings.ui:189
 msgid "Show visual effects when an audio file is played"
-msgstr "Atskaņojot audio failu, rādīt vizuālos efektus"
+msgstr "Atskaņojot audio datni, rādīt vizuālos efektus"
 
 #: data/interfaces/parole-settings.ui:224
 msgid "Visualization type:"
@@ -125,7 +125,7 @@ msgstr "Displejs"
 
 #: data/interfaces/parole-settings.ui:710
 msgid "Always replace playlist with opened files"
-msgstr "Vienmēr aizstāt atskaņošanas sarakstu ar atvērtajiem failiem"
+msgstr "Vienmēr aizstāt atskaņošanas sarakstu ar atvērtajām datnēm"
 
 #: data/interfaces/parole-settings.ui:722
 msgid "Check and remove duplicate media entries"
@@ -133,7 +133,7 @@ msgstr "Pārbaudīt un noņemt dublētus multivides ierakstus"
 
 #: data/interfaces/parole-settings.ui:734
 msgid "Start playing opened files"
-msgstr "Sākt atskaņot atvērtos failus"
+msgstr "Sākt atskaņot atvērtās datnes"
 
 #: data/interfaces/parole-settings.ui:746 data/interfaces/playlist.ui:234
 msgid "Remember playlist"
@@ -151,7 +151,7 @@ msgstr "Atskaņošanas saraksts"
 
 #: data/interfaces/parole-settings.ui:854
 msgid "Automatically show subtitles when playing movie file"
-msgstr "Atskaņojot filmas failu, automātiski rādīt subtitrus"
+msgstr "Atskaņojot filmas datni, automātiski rādīt subtitrus"
 
 #: data/interfaces/parole-settings.ui:892
 msgid "Font:"
@@ -279,7 +279,7 @@ msgstr "_Klusāk"
 
 #: data/interfaces/parole.ui:354
 msgid "_Mute"
-msgstr "_Izslēgt skaņu"
+msgstr "_Apklusināt"
 
 #: data/interfaces/parole.ui:368
 msgid "_Video"
@@ -288,7 +288,7 @@ msgstr "_Video"
 #: data/interfaces/parole.ui:378 src/parole-player.c:1974
 #: src/parole-player.c:2119
 msgid "_Fullscreen"
-msgstr "_Pilnekrāna režīms"
+msgstr "_Pilnekrāns"
 
 #: data/interfaces/parole.ui:393
 msgid "_Aspect Ratio"
@@ -349,7 +349,7 @@ msgstr "_Ziņot par kļūdu..."
 
 #: data/interfaces/parole.ui:575
 msgid "_Keyboard Shortcuts"
-msgstr "_Īsinājumtaustiņi"
+msgstr "_Saīsnes"
 
 #: data/interfaces/parole.ui:585
 msgid "Display Parole user manual"
@@ -437,11 +437,11 @@ msgstr "Pārvietot lejup"
 
 #: data/interfaces/playlist.ui:218
 msgid "Replace playlist when opening files"
-msgstr "Atverot failus, aizstāt atskaņošanas sarakstu"
+msgstr "Atverot datnes, aizstāt atskaņošanas sarakstu"
 
 #: data/interfaces/playlist.ui:226
 msgid "Play opened files"
-msgstr "Atskaņot atvērtos failus"
+msgstr "Atskaņot atvērtās datnes"
 
 #: data/interfaces/plugins.ui:20
 msgid "Parole Plugins"
@@ -465,7 +465,7 @@ msgstr "Saglabāt atskaņošanas sarakstu kā..."
 
 #: data/interfaces/shortcuts.ui:20
 msgid "Open file"
-msgstr "Atvērt failu"
+msgstr "Atvērt datni"
 
 #: data/interfaces/shortcuts.ui:27
 msgid "Open location"
@@ -485,7 +485,7 @@ msgstr "Pārslēgt pilnekrāna režīmu"
 
 #: data/interfaces/shortcuts.ui:55
 msgid "Exit fullscreen"
-msgstr "Iziet no pilnekrāna režīma"
+msgstr "Iziet no pilnekrāna"
 
 #: data/interfaces/shortcuts.ui:62
 msgid "Toggle menubar"
@@ -505,7 +505,7 @@ msgstr "Samazināt skaļumu"
 
 #: data/interfaces/shortcuts.ui:90 src/parole-player.c:2383
 msgid "Mute"
-msgstr "Izslēgt skaņu"
+msgstr "Apklusināt"
 
 #: data/interfaces/shortcuts.ui:104
 msgid "Toggle playlist"
@@ -602,7 +602,7 @@ msgid ""
 "Parole features playback of local media files, including video with "
 "subtitles support, Audio CDs, DVDs, and live streams. Parole is also "
 "extensible via plugins."
-msgstr "Parole atskaņo lokālos multivides failus, tostarp video ar subtitriem, audio CD, DVD un tiešraides straumes. Parole var paplašināt ar spraudņiem."
+msgstr "Parole atskaņo lokālās multivides datnes, tostarp video ar subtitriem, audio CD, DVD un tiešraides straumes. Parole var paplašināt ar spraudņiem."
 
 #: data/metainfo/parole.appdata.xml.in:26
 msgid "Parole playing Big Buck Bunny"
@@ -662,12 +662,12 @@ msgstr "Labi"
 msgid ""
 "Parole needs <b>%s</b> to play this file.\n"
 "It can be installed automatically."
-msgstr "Lai atskaņotu šo failu, Parole vajadzīgs <b>%s</b>.\nTo var instalēt automātiski."
+msgstr "Lai atskaņotu šo datni, Parole vajadzīgs <b>%s</b>.\nTo var instalēt automātiski."
 
 #: src/gst/parole-gst.c:1340
 #, c-format
 msgid "Parole needs <b>%s</b> to play this file."
-msgstr "Lai atskaņotu šo failu, Parole vajadzīgs <b>%s</b>."
+msgstr "Lai atskaņotu šo datni, Parole vajadzīgs <b>%s</b>."
 
 #: src/gst/parole-gst.c:1721
 msgid "The stream is taking too much time to load"
@@ -758,7 +758,7 @@ msgstr "Samazināt skaļumu"
 
 #: src/main.c:251
 msgid "Mute volume"
-msgstr "Izslēgt skaņu"
+msgstr "Apklusināt"
 
 #: src/main.c:253
 msgid "Unmute (restore) volume"
@@ -766,7 +766,7 @@ msgstr "Ieslēgt (atjaunot) skaņu"
 
 #: src/main.c:255
 msgid "Add files to playlist"
-msgstr "Pievienot failus atskaņošanas sarakstam"
+msgstr "Pievienot datnes atskaņošanas sarakstam"
 
 #: src/main.c:257
 msgid "Print version information and exit"
@@ -778,7 +778,7 @@ msgstr "Atskaņojamā multivide"
 
 #: src/main.c:285
 msgid "[FILES...] - Play movies and songs"
-msgstr "[FAILI...] - atskaņot filmas un dziesmas"
+msgstr "[DATNES...] - atskaņot filmas un dziesmas"
 
 #: src/main.c:296
 #, c-format
@@ -803,11 +803,11 @@ msgstr "Audio un video"
 
 #: src/misc/parole-filters.c:165 src/misc/parole-filters.c:189
 msgid "All supported files"
-msgstr "Visi atbalstītie faili"
+msgstr "Visas atbalstītās datnes"
 
 #: src/misc/parole-filters.c:213
 msgid "Playlist files"
-msgstr "Atskaņošanas sarakstu faili"
+msgstr "Atskaņošanas sarakstu datnes"
 
 #: src/parole-about.c:70
 msgid "A modern simple media player for the Xfce Desktop Environment."
@@ -828,7 +828,7 @@ msgstr "Atskaņot disku"
 #: src/parole-mediachooser.c:230 src/parole-medialist.c:848
 #: src/parole-player.c:997
 msgid "All files"
-msgstr "Visi faili"
+msgstr "Visas datnes"
 
 #: src/parole-medialist.c:253 src/parole-medialist.c:1617
 #, c-format
@@ -857,7 +857,7 @@ msgstr "Atļauja liegta"
 
 #: src/parole-medialist.c:681
 msgid "Error saving playlist file"
-msgstr "Kļūda, saglabājot atskaņošanas saraksta failu"
+msgstr "Kļūda, saglabājot atskaņošanas saraksta datni"
 
 #: src/parole-medialist.c:691
 msgid "Unknown playlist format"
@@ -908,7 +908,7 @@ msgstr "Atvērt saturošo mapi"
 #. Build the FileChooser dialog for subtitle selection.
 #: src/parole-player.c:962
 msgid "Select Subtitle File"
-msgstr "Izvēlieties subtitru failu"
+msgstr "Izvēlieties subtitru datni"
 
 #: src/parole-player.c:969
 msgid "Open"
@@ -916,7 +916,7 @@ msgstr "Atvērt"
 
 #: src/parole-player.c:985
 msgid "Subtitle Files"
-msgstr "Subtitru faili"
+msgstr "Subtitru datnes"
 
 #: src/parole-player.c:1155 src/parole-player.c:1163
 msgid "Clear Recent Items"
@@ -970,15 +970,15 @@ msgstr "Buferizē"
 
 #: src/parole-player.c:1975 src/parole-player.c:3404
 msgid "Fullscreen"
-msgstr "Pilnekrāna režīms"
+msgstr "Pilnekrāns"
 
 #: src/parole-player.c:1983
 msgid "Leave _Fullscreen"
-msgstr "Iziet no pilnekrāna _režīma"
+msgstr "Iziet no pilnek_rāna"
 
 #: src/parole-player.c:1984
 msgid "Leave Fullscreen"
-msgstr "Iziet no pilnekrāna režīma"
+msgstr "Iziet no pilnekrāna"
 
 #. Play menu item
 #. * Play pause
@@ -1003,7 +1003,7 @@ msgstr "_Nākamais"
 #. * Un/Full screen
 #: src/parole-player.c:2119
 msgid "_Leave Fullscreen"
-msgstr "_Iziet no pilnekrāna režīma"
+msgstr "_Iziet no pilnekrāna"
 
 #. * Un/Hide menubar
 #: src/parole-player.c:2134
@@ -1016,7 +1016,7 @@ msgstr "Mini režīms"
 
 #: src/parole-player.c:2386
 msgid "Unmute"
-msgstr "Ieslēgt skaņu"
+msgstr "Atjaunot skaņu"
 
 #: src/parole-player.c:2803
 msgid "Unable to open default web browser"
