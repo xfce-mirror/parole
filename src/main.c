@@ -279,7 +279,6 @@ int main(int argc, char **argv) {
     xfce_textdomain(GETTEXT_PACKAGE, LOCALEDIR, "UTF-8");
 
     g_set_application_name(PACKAGE_NAME);
-    g_set_prgname("org.xfce.Parole");
 
     gtk_init(&argc, &argv);
 
@@ -300,6 +299,11 @@ int main(int argc, char **argv) {
         return EXIT_FAILURE;
     }
     g_option_context_free(ctx);
+
+    /* set program name after parsing options, so --help option uses the binary name
+     * when doing this here, we also need to call gdk_set_program_class () */
+    g_set_prgname("org.xfce.Parole");
+    gdk_set_program_class ("org.xfce.Parole");
 
     if ( version )
         show_version();
