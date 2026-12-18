@@ -40,7 +40,7 @@ msgstr "X Window жүйесі (X11/XShm/Xv)"
 
 #: data/interfaces/parole-settings.ui:36
 msgid "X Window System (No Xv)"
-msgstr "X Window System (Xv жоқ)"
+msgstr "X Window жүйесі (Xv жоқ)"
 
 #: data/interfaces/parole-settings.ui:42
 msgid "Parole Preferences"
@@ -54,15 +54,15 @@ msgstr "Жабу"
 
 #: data/interfaces/parole-settings.ui:121
 msgid "Disable screensaver when playing movies"
-msgstr "Видеоны ойнату кезінде экран қорғауышын сөндіру"
+msgstr "Видео ойнатылғанда экран сақтағышты сөндіру"
 
 #: data/interfaces/parole-settings.ui:148
 msgid "<b>Screensaver</b>"
-msgstr "<b>Экран қорғаушысы</b>"
+msgstr "<b>Экран сақтағыш</b>"
 
 #: data/interfaces/parole-settings.ui:189
 msgid "Show visual effects when an audio file is played"
-msgstr "Аудио файл ойнатылған кезде визуалды эффекттерді көрсету"
+msgstr "Аудиофайл ойнатылғанда визуалды эффектілерді көрсету"
 
 #: data/interfaces/parole-settings.ui:224
 msgid "Visualization type:"
@@ -86,7 +86,7 @@ msgstr "Жалпы"
 
 #: data/interfaces/parole-settings.ui:446
 msgid "Please restart Parole for this change to take effect."
-msgstr "Өзгерістер іске асуы үшін Parole бағдарламасын қайта іске қосыңыз."
+msgstr "Өзгерістер күшіне енуі үшін Parole бағдарламасын қайта іске қосыңыз."
 
 #: data/interfaces/parole-settings.ui:482
 msgid "<b>Video Output</b>"
@@ -94,7 +94,7 @@ msgstr "<b>Видео шығысы</b>"
 
 #: data/interfaces/parole-settings.ui:521
 msgid "Brightness:"
-msgstr "Жарықтылығы:"
+msgstr "Жарықтық:"
 
 #: data/interfaces/parole-settings.ui:533
 msgid "Contrast:"
@@ -102,15 +102,15 @@ msgstr "Контраст:"
 
 #: data/interfaces/parole-settings.ui:545
 msgid "Hue:"
-msgstr "Реңі:"
+msgstr "Реңк:"
 
 #: data/interfaces/parole-settings.ui:557
 msgid "Saturation:"
-msgstr "Қаңықтылығы:"
+msgstr "Қанықтық:"
 
 #: data/interfaces/parole-settings.ui:627
 msgid "Reset to defaults"
-msgstr "Бастапқы түріне тастау"
+msgstr "Бастапқы күйге келтіру"
 
 #: data/interfaces/parole-settings.ui:655
 msgid "<b>Color Balance</b>"
@@ -118,15 +118,15 @@ msgstr "<b>Түстер балансы</b>"
 
 #: data/interfaces/parole-settings.ui:675
 msgid "Display"
-msgstr "Көрсетілуі"
+msgstr "Дисплей"
 
 #: data/interfaces/parole-settings.ui:710
 msgid "Always replace playlist with opened files"
-msgstr "Ойнату тізімін әрқашан да ашылған файлдармен алмастыру"
+msgstr "Ойнату тізімін әрқашан ашылған файлдармен алмастыру"
 
 #: data/interfaces/parole-settings.ui:722
 msgid "Check and remove duplicate media entries"
-msgstr "Қайталанатын медиа жазбаларына тексеру және оларды өшіру"
+msgstr "Қайталанатын медиа жазбаларын тауып, өшіру"
 
 #: data/interfaces/parole-settings.ui:734
 msgid "Start playing opened files"
@@ -148,7 +148,7 @@ msgstr "Ойнату тізімі"
 
 #: data/interfaces/parole-settings.ui:854
 msgid "Automatically show subtitles when playing movie file"
-msgstr "Видео файлын ойнатқан кезде субтитрларды автоматты түрде көрсету"
+msgstr "Видео ойнатылғанда субтитрлерді автоматты түрде көрсету"
 
 #: data/interfaces/parole-settings.ui:892
 msgid "Font:"
@@ -156,7 +156,7 @@ msgstr "Қаріп:"
 
 #: data/interfaces/parole-settings.ui:904
 msgid "Encoding:"
-msgstr "Кодталуы:"
+msgstr "Кодтау:"
 
 #: data/interfaces/parole-settings.ui:953
 msgid "<b>Subtitle Preferences</b>"
@@ -164,13 +164,13 @@ msgstr "<b>Субтитр баптаулары</b>"
 
 #: data/interfaces/parole-settings.ui:966
 msgid "Subtitles"
-msgstr "Субтитрлар"
+msgstr "Субтитрлер"
 
 #: data/interfaces/parole.ui:40 data/desktop/org.xfce.Parole.desktop.in.in:3
 #: src/parole-about.c:75 src/parole-player.c:586 src/parole-player.c:1417
 #: src/parole-player.c:1786 src/plugins/mpris2/mpris2-provider.c:185
 msgid "Parole Media Player"
-msgstr "Parole медиа ойнатқышы"
+msgstr "Parole медиа плеері"
 
 #: data/interfaces/parole.ui:63
 msgid "_Media"
@@ -182,19 +182,19 @@ msgstr "А_шу..."
 
 #: data/interfaces/parole.ui:83
 msgid "Open _Location..."
-msgstr "Орна_ласуды ашу…"
+msgstr "Орна_ласуды ашу..."
 
 #: data/interfaces/parole.ui:93
 msgid "Open _Recent"
-msgstr "С_оңғысын ашу"
+msgstr "Жу_ырдағы файлды ашу"
 
 #: data/interfaces/parole.ui:107
 msgid "_Save Playlist..."
-msgstr "Ойнату тізімін _сақтау…"
+msgstr "Ойнату тізімін _сақтау..."
 
 #: data/interfaces/parole.ui:122 src/parole-disc.c:101 src/parole-disc.c:135
 msgid "Insert Disc"
-msgstr "Дискті салыңыз"
+msgstr "Дискіні салыңыз"
 
 #. * Exit
 #: data/interfaces/parole.ui:135 src/plugins/tray/tray-provider.c:168
@@ -276,7 +276,7 @@ msgstr "Дыбысты аза_йту"
 
 #: data/interfaces/parole.ui:354
 msgid "_Mute"
-msgstr "Д_ыбысын басу"
+msgstr "Д_ыбысты сөндіру"
 
 #: data/interfaces/parole.ui:368
 msgid "_Video"
@@ -285,16 +285,16 @@ msgstr "_Видео"
 #: data/interfaces/parole.ui:378 src/parole-player.c:1974
 #: src/parole-player.c:2119
 msgid "_Fullscreen"
-msgstr "Т_олық экранға"
+msgstr "Т_олық экран"
 
 #: data/interfaces/parole.ui:393
 msgid "_Aspect Ratio"
-msgstr "Ж_ақтар арақатынасы"
+msgstr "Та_раптар арақатынасы"
 
 #: data/interfaces/parole.ui:403 data/interfaces/parole.ui:488
 #: src/parole-player.c:728
 msgid "None"
-msgstr "Ешнәрсе"
+msgstr "Жоқ"
 
 #: data/interfaces/parole.ui:413
 msgid "Auto"
@@ -318,11 +318,11 @@ msgstr "20:9 (DVB)"
 
 #: data/interfaces/parole.ui:478
 msgid "_Subtitles"
-msgstr "_Субтитрлар"
+msgstr "_Субтитрлер"
 
 #: data/interfaces/parole.ui:504
 msgid "Select Text Subtitles..."
-msgstr "Мәтіндік субтитрларды таңдаңыз..."
+msgstr "Мәтіндік субтитрлерді таңдау..."
 
 #: data/interfaces/parole.ui:526
 msgid "_Tools"
@@ -342,11 +342,11 @@ msgstr "_Көмек"
 
 #: data/interfaces/parole.ui:567
 msgid "_Report a Bug..."
-msgstr "Қате туралы _хабарлау..."
+msgstr "Ақау туралы _хабарлау..."
 
 #: data/interfaces/parole.ui:575
 msgid "_Keyboard Shortcuts"
-msgstr "_Пернетақта жарлықтары"
+msgstr "_Пернелер тіркесімдері"
 
 #: data/interfaces/parole.ui:585
 msgid "Display Parole user manual"
@@ -354,27 +354,27 @@ msgstr "Parole пайдаланушы нұсқаулығын көрсету"
 
 #: data/interfaces/parole.ui:586
 msgid "_Contents"
-msgstr "Құра_масы"
+msgstr "Мазмұ_ны"
 
 #: data/interfaces/parole.ui:595
 msgid "_About"
-msgstr "Осы т_уралы"
+msgstr "Бағдарлама т_уралы"
 
 #: data/interfaces/parole.ui:696
 msgid "<span color='#F4F4F4'><b><big>Unknown Song</big></b></span>"
-msgstr "<span color='#F4F4F4'><b><big>Белгісіз өлең</big></b></span>"
+msgstr "<span color='#F4F4F4'><b><big>Белгісіз ән</big></b></span>"
 
 #: data/interfaces/parole.ui:712
 msgid ""
 "<big><span color='#BBBBBB'><i>on</i></span> <span color='#F4F4F4'>Unknown "
 "Album</span></big>"
-msgstr "<big><span color='#BBBBBB'><i>on</i></span> <span color='#F4F4F4'>Белгісіз альбом</span></big>"
+msgstr "<big><span color='#BBBBBB'><i>Альбом:</i></span> <span color='#F4F4F4'>Белгісіз альбом</span></big>"
 
 #: data/interfaces/parole.ui:728
 msgid ""
 "<big><span color='#BBBBBB'><i>by</i></span> <span color='#F4F4F4'>Unknown "
 "Artist</span></big>"
-msgstr "<big><span color='#BBBBBB'><i>by</i></span> <span color='#F4F4F4'>Белгісіз әртіс</span></big>"
+msgstr "<big><span color='#BBBBBB'><i>Орындаушы:</i></span> <span color='#F4F4F4'>Белгісіз орындаушы</span></big>"
 
 #: data/interfaces/parole.ui:833 data/interfaces/parole.ui:892
 msgid "0:00"
@@ -390,7 +390,7 @@ msgstr "/"
 
 #: data/interfaces/playlist.ui:75
 msgid "Disc Playlist"
-msgstr "Дисктің ойнату тізімі"
+msgstr "Дискінің ойнату тізімі"
 
 #: data/interfaces/playlist.ui:99
 msgid "Add to playlist..."
@@ -402,11 +402,11 @@ msgstr "Қосу"
 
 #: data/interfaces/playlist.ui:115
 msgid "Remove selected media"
-msgstr "Таңдалған медианы өшіру"
+msgstr "Таңдалған медиафайлдарды ойнату тізімінен алып тастау"
 
 #: data/interfaces/playlist.ui:116
 msgid "Remove"
-msgstr "Өшіру"
+msgstr "Алып тастау"
 
 #: data/interfaces/playlist.ui:131
 msgid "Clear playlist"
@@ -454,11 +454,11 @@ msgstr "Баптаулар"
 
 #: data/interfaces/plugins.ui:146
 msgid "About"
-msgstr "Осы туралы"
+msgstr "Бағдарлама туралы"
 
 #: data/interfaces/save-playlist.ui:34
 msgid "Save Playlist as..."
-msgstr "Ойнату тізімін қалайша сақтау…"
+msgstr "Ойнату тізімін басқаша сақтау..."
 
 #: data/interfaces/shortcuts.ui:20
 msgid "Open file"
@@ -474,11 +474,11 @@ msgstr "Шығу"
 
 #: data/interfaces/shortcuts.ui:43
 msgid "View"
-msgstr "Түрі"
+msgstr "Көрініс"
 
 #: data/interfaces/shortcuts.ui:48
 msgid "Toggle fullscreen"
-msgstr "Толық экран режиміне өту/одан шығу"
+msgstr "Толық экран режимін іске қосу/сөндіру"
 
 #: data/interfaces/shortcuts.ui:55
 msgid "Exit fullscreen"
@@ -494,35 +494,35 @@ msgstr "Дыбыс деңгейі"
 
 #: data/interfaces/shortcuts.ui:76
 msgid "Increase volume"
-msgstr "Дыбысын көтеру"
+msgstr "Дыбыс деңгейін көтеру"
 
 #: data/interfaces/shortcuts.ui:83
 msgid "Decrease volume"
-msgstr "Дыбысын азайту"
+msgstr "Дыбыс деңгейін төмендету"
 
 #: data/interfaces/shortcuts.ui:90 src/parole-player.c:2383
 msgid "Mute"
-msgstr "Дыбысын басу"
+msgstr "Дыбысты сөндіру"
 
 #: data/interfaces/shortcuts.ui:104
 msgid "Toggle playlist"
-msgstr "Ойнату тізімін іске қосу/сөндіру"
+msgstr "Ойнату тізімін көрсету/жасыру"
 
 #: data/interfaces/shortcuts.ui:111
 msgid "Select previous item"
-msgstr "Алдыңғы нәрсені таңдау"
+msgstr "Алдыңғы элементті таңдау"
 
 #: data/interfaces/shortcuts.ui:118
 msgid "Select next item"
-msgstr "Келесі нәрсені таңдау"
+msgstr "Келесі элементті таңдау"
 
 #: data/interfaces/shortcuts.ui:125
 msgid "Remove selected item"
-msgstr "Таңдалған нәрсені өшіру"
+msgstr "Таңдалған элементті ойнату тізімінен алып тастау"
 
 #: data/interfaces/shortcuts.ui:134
 msgid "Playback"
-msgstr "Кері айналдыру"
+msgstr "Ойнату"
 
 #: data/interfaces/shortcuts.ui:139
 #: data/desktop/org.xfce.Parole.desktop.in.in:18
@@ -563,11 +563,11 @@ msgstr "10 минутқа алға бару"
 
 #: data/desktop/org.xfce.Parole.desktop.in.in:4
 msgid "Play your media"
-msgstr "Медиаңызды ойнату"
+msgstr "Медиафайлдарды ойнату"
 
 #: data/desktop/org.xfce.Parole.desktop.in.in:11
 msgid "Media;Player;Audio;Video;Music;Playback;Xfce;"
-msgstr "Media;Player;Audio;Video;Music;Playback;Xfce;Медиа;Ойнатқыш;Аудио;Видео;Музыка;Ойнату;"
+msgstr "Media;Player;Audio;Video;Music;Playback;Xfce;Медиа;Плеер;Аудио;Видео;Музыка;Ойнату;"
 
 #: data/desktop/org.xfce.Parole.desktop.in.in:23 src/parole-player.c:3369
 #: src/plugins/notify/notify-provider.c:178
@@ -585,21 +585,21 @@ msgstr "Parole"
 
 #: data/metainfo/parole.appdata.xml.in:8
 msgid "Modern and simple media player"
-msgstr "Заманауи және қарапайым медиа ойнатқыш"
+msgstr "Заманауи және қарапайым медиа плеер"
 
 #: data/metainfo/parole.appdata.xml.in:12
 msgid ""
 "Parole is a modern simple media player based on the GStreamer framework and "
 "written to fit well in the Xfce desktop. It is designed with simplicity, "
 "speed and resource usage in mind."
-msgstr "Parole – GStreamer үстіне негізделген және Xfce жұмыс үстеліне сәйкес келетіндей жазылған заманауи қарапайым медиа плеері. Ол қарапайымдылықты, жылдамдықты және ресурстарды пайдалануды ескере отырып жасалған."
+msgstr "Parole — GStreamer негізінде Xfce жұмыс үстелі ортасына арнап жасалған заманауи әрі қарапайым медиа плеер. Оны әзірлеу кезінде қолдану ыңғайлылығына, жылдамдыққа және ресурстарды үнемдеуге баса назар аударылды."
 
 #: data/metainfo/parole.appdata.xml.in:16
 msgid ""
 "Parole features playback of local media files, including video with "
 "subtitles support, Audio CDs, DVDs, and live streams. Parole is also "
 "extensible via plugins."
-msgstr "Parole жергілікті медиа файлдарын, соның ішінде субтитрлерді қолдауы бар видеоны, аудио CD, DVD дискілерін және тікелей ағындарды ойнату мүмкіндігін береді. Parole плагиндер арқылы да кеңейтіледі."
+msgstr "Parole жергілікті медиафайлдарды, соның ішінде субтитрлері бар видеоларды, аудио CD және DVD дискілерін, сондай-ақ тікелей ағындарды ойнатады. Parole мүмкіндіктерін плагиндер арқылы кеңейтуге болады."
 
 #: data/metainfo/parole.appdata.xml.in:26
 msgid "Parole playing Big Buck Bunny"
@@ -640,7 +640,7 @@ msgstr "Қолжетімді плагин орнатушысы табылмад�
 
 #: src/gst/parole-gst.c:1321
 msgid "Additional software is required."
-msgstr "Қосымша бағдарламалық қамтама керек болып тұр."
+msgstr "Қосымша бағдарламалық қамтама қажет."
 
 #: src/gst/parole-gst.c:1325
 msgid "Don't Install"
@@ -668,11 +668,11 @@ msgstr "Бұл файлды ойнату үшін Parole-ға <b>%s</b> қаже
 
 #: src/gst/parole-gst.c:1721
 msgid "The stream is taking too much time to load"
-msgstr "Ағымды жүктеу үшін тым көп уақыт керек"
+msgstr "Ағын тым ұзақ жүктеліп жатыр"
 
 #: src/gst/parole-gst.c:1723
 msgid "Do you want to continue loading or stop?"
-msgstr "Жүктеуді жалғастыруды немесе тоқтатуды қалайсыз ба?"
+msgstr "Жүктеуді жалғастыру керек пе, әлде тоқтату керек пе?"
 
 #: src/gst/parole-gst.c:1724
 msgid "Stop"
@@ -688,13 +688,13 @@ msgstr "GStreamer қатесі"
 
 #: src/gst/parole-gst.c:1924
 msgid "Parole Media Player cannot start."
-msgstr "Parole медиа ойнатқышы іске қосыла алмайды."
+msgstr "Parole медиа плеерін іске қосу мүмкін емес."
 
 #: src/gst/parole-gst.c:1949 src/gst/parole-gst.c:1964
 #: src/gst/parole-gst.c:1991
 #, c-format
 msgid "Unable to load \"%s\" plugin, check your GStreamer installation."
-msgstr "\"%s\" плагинін жүктеу мүмкін емес, GStreamer орнатылымын тексеріңіз."
+msgstr "«%s» плагинін жүктеу мүмкін емес. GStreamer дұрыс орнатылғанын тексеріңіз."
 
 #: src/gst/parole-gst.c:2558 src/gst/parole-gst.c:2562
 #, c-format
@@ -704,7 +704,7 @@ msgstr "Аудио трек  #%d"
 #: src/gst/parole-gst.c:2598 src/gst/parole-gst.c:2602
 #, c-format
 msgid "Subtitle #%d"
-msgstr "Субтитрлар #%d"
+msgstr "Субтитр №%d"
 
 #: src/main.c:62
 #, c-format
@@ -719,19 +719,19 @@ msgid ""
 "\n"
 "Please report bugs to <%s>.\n"
 "\n"
-msgstr "\nParole мультимедиа ойнатқышы %s\n\nXfce Goodies жобасының бөлігі\nhttps://goodies.xfce.org\n\nGNU GPL аясында лицензияланған.\n\nАқаулықтар туралы <%s> адресіне хабарлаңыз.\n\n"
+msgstr "\nParole мультимедиа плеері %s\n\nXfce Goodies жобасының бөлігі\nhttps://goodies.xfce.org\n\nGNU GPL аясында лицензияланған.\n\nАқаулар туралы <%s> адресіне хабарлаңыз.\n\n"
 
 #: src/main.c:231
 msgid "Open a new instance"
-msgstr "Жана данасын ашу"
+msgstr "Жаңа дана ашу"
 
 #: src/main.c:233
 msgid "Do not load plugins"
-msgstr "Плагиндерді орнатпау"
+msgstr "Плагиндерді жүктемеу"
 
 #: src/main.c:235
 msgid "Set Audio-CD/VCD/DVD device path"
-msgstr "Аудио CD/VCD/DVD құрылғы жолын орнатыңыз"
+msgstr "Аудио CD/VCD/DVD құрылғысының жолын орнату"
 
 #: src/main.c:237
 msgid "Start in embedded mode"
@@ -747,19 +747,19 @@ msgstr "Ойнату немесе ойнатып тұрса, аялдату"
 
 #: src/main.c:247
 msgid "Raise volume"
-msgstr "Дыбысын көтеру"
+msgstr "Дыбыс деңгейін көтеру"
 
 #: src/main.c:249
 msgid "Lower volume"
-msgstr "Дыбысын төмендету"
+msgstr "Дыбыс деңгейін төмендету"
 
 #: src/main.c:251
 msgid "Mute volume"
-msgstr "Дыбысын басу"
+msgstr "Дыбысты сөндіру"
 
 #: src/main.c:253
 msgid "Unmute (restore) volume"
-msgstr "Дыбысты шығару (қалпына келтіру)"
+msgstr "Дыбысты қайта қосу"
 
 #: src/main.c:255
 msgid "Add files to playlist"
@@ -767,7 +767,7 @@ msgstr "Ойнату тізіміне файлдарды қосу"
 
 #: src/main.c:257
 msgid "Print version information and exit"
-msgstr "Нұсқа ақпаратын шығару мен шығу"
+msgstr "Нұсқа туралы ақпаратты шығарып, жұмысты аяқтау"
 
 #: src/main.c:261
 msgid "Media to play"
@@ -800,15 +800,15 @@ msgstr "Аудио және видео"
 
 #: src/misc/parole-filters.c:165 src/misc/parole-filters.c:189
 msgid "All supported files"
-msgstr "Барлық қолдауы бар файлдар"
+msgstr "Қолдау көрсетілетін барлық файлдар"
 
 #: src/misc/parole-filters.c:213
 msgid "Playlist files"
-msgstr "Ойнату тізімдер файлдары"
+msgstr "Ойнату тізімдерінің файлдары"
 
 #: src/parole-about.c:70
 msgid "A modern simple media player for the Xfce Desktop Environment."
-msgstr "Xfce жұмыс үстелі ортасына арналған заманауи қарапайым медиа ойнатқыш."
+msgstr "Xfce жұмыс үстелі ортасына арналған заманауи қарапайым медиа плеер."
 
 #: src/parole-about.c:76
 msgid "translator-credits"
@@ -816,11 +816,11 @@ msgstr "Baurzhan Muftakhidinov <baurthefirst@gmail.com>"
 
 #: src/parole-about.c:79
 msgid "Visit Parole website"
-msgstr "Parole веб сайтын шолу"
+msgstr "Parole веб-сайтын ашу"
 
 #: src/parole-disc.c:102
 msgid "Play Disc"
-msgstr "Дискті ойнату"
+msgstr "Дискіні ойнату"
 
 #: src/parole-mediachooser.c:230 src/parole-medialist.c:848
 #: src/parole-player.c:997
@@ -831,8 +831,8 @@ msgstr "Барлық файлдар"
 #, c-format
 msgid "Playlist (%i item)"
 msgid_plural "Playlist (%i items)"
-msgstr[0] "Ойнату тізімі (%i нәрсе)"
-msgstr[1] "Ойнату тізімі (%i нәрсе)"
+msgstr[0] "Ойнату тізімі (%i элемент)"
+msgstr[1] "Ойнату тізімі (%i элемент)"
 
 #: src/parole-medialist.c:255 src/parole-medialist.c:1619
 #, c-format
@@ -848,7 +848,7 @@ msgstr "Бөлім %i"
 
 #: src/parole-medialist.c:679
 msgid "Permission denied"
-msgstr "Рұқсат жоқ"
+msgstr "Рұқсат берілмеді"
 
 #: src/parole-medialist.c:681
 msgid "Error saving playlist file"
@@ -860,7 +860,7 @@ msgstr "Ойнату тізімінің пішімі белгісіз"
 
 #: src/parole-medialist.c:692
 msgid "Please choose a supported playlist format"
-msgstr "Қолдауы бар ойнату тізімі пішімін таңдаңыз"
+msgstr "Қолдау көрсетілетін ойнату тізімінің пішімін таңдаңыз"
 
 #: src/parole-medialist.c:738 src/parole-plugins-manager.c:357
 msgid "Unknown"
@@ -903,7 +903,7 @@ msgstr "Орналасқан бумасын ашу"
 #. Build the FileChooser dialog for subtitle selection.
 #: src/parole-player.c:962
 msgid "Select Subtitle File"
-msgstr "Субтитрлар файлын таңдау"
+msgstr "Субтитр файлын таңдау"
 
 #: src/parole-player.c:969
 msgid "Open"
@@ -911,21 +911,21 @@ msgstr "Ашу"
 
 #: src/parole-player.c:985
 msgid "Subtitle Files"
-msgstr "Субтитрлар файлдары"
+msgstr "Субтитр файлдары"
 
 #: src/parole-player.c:1155 src/parole-player.c:1163
 msgid "Clear Recent Items"
-msgstr "Жуырдағы нәрселер тарихын тазарту"
+msgstr "Жуырдағы элементтер тарихын тазарту"
 
 #: src/parole-player.c:1157
 msgid ""
 "Are you sure you wish to clear your recent items history?  This cannot be "
 "undone."
-msgstr "Жуырдағы ойнатылған файлдар тізімін тазартуды қалайсыз ба? Бұны болдырмауға мүмкін болмайды."
+msgstr "Жуырда ойнатылған файлдар тізімін тазарту керек пе? Бұл әрекетті болдырмау мүмкін емес."
 
 #: src/parole-player.c:1253 src/parole-player.c:1373
 msgid "Media stream is not seekable"
-msgstr "Мультимедиа ағымында ауысу мүмкін емес"
+msgstr "Медиа ағынында басқа орынға өту мүмкін емес"
 
 #: src/parole-player.c:1263
 msgid "Play"
@@ -941,11 +941,11 @@ msgstr "GStreamer қозғалтқышының қатесі"
 
 #: src/parole-player.c:1791
 msgid "Unknown Song"
-msgstr "Белгісіз өлең"
+msgstr "Белгісіз ән"
 
 #: src/parole-player.c:1802 src/parole-player.c:1808 src/parole-player.c:1816
 msgid "on"
-msgstr "жері"
+msgstr "Альбом:"
 
 #: src/parole-player.c:1816 src/plugins/notify/notify-provider.c:130
 msgid "Unknown Album"
@@ -953,11 +953,11 @@ msgstr "Белгісіз альбом"
 
 #: src/parole-player.c:1827 src/parole-player.c:1834
 msgid "by"
-msgstr "орындайтын"
+msgstr "Орындаушы:"
 
 #: src/parole-player.c:1834 src/plugins/notify/notify-provider.c:132
 msgid "Unknown Artist"
-msgstr "Белгісіз әртіс"
+msgstr "Белгісіз орындаушы"
 
 #: src/parole-player.c:1869
 msgid "Buffering"
@@ -965,7 +965,7 @@ msgstr "Буферлеу"
 
 #: src/parole-player.c:1975 src/parole-player.c:3404
 msgid "Fullscreen"
-msgstr "Толық экранға"
+msgstr "Толық экран"
 
 #: src/parole-player.c:1983
 msgid "Leave _Fullscreen"
@@ -1007,20 +1007,20 @@ msgstr "Мәзір жолағын көрсету"
 
 #: src/parole-player.c:2151
 msgid "Mini Mode"
-msgstr "Минималды режимі"
+msgstr "Ықшам режим"
 
 #: src/parole-player.c:2386
 msgid "Unmute"
-msgstr "Дыбысын қайтару"
+msgstr "Дыбысты іске қосу"
 
 #: src/parole-player.c:2803
 msgid "Unable to open default web browser"
-msgstr "Әдепкі веб-барузерді ашу мүмкін емес"
+msgstr "Бастапқы веб-браузерді ашу мүмкін емес"
 
 #: src/parole-player.c:2805
 msgid ""
 "Please go to https://docs.xfce.org/apps/parole/bugs to report your bug."
-msgstr "Қате туралы хабарлау үшін https://docs.xfce.org/apps/parole/bugs адресіне өтіңіз."
+msgstr "Ақау туралы хабарлау үшін https://docs.xfce.org/apps/parole/bugs адресіне өтіңіз."
 
 #: src/parole-player.c:2833
 msgid "Go"
@@ -1037,7 +1037,7 @@ msgstr "Аудио трегі:"
 
 #: src/parole-player.c:3591
 msgid "Subtitles:"
-msgstr "Субтитрлар:"
+msgstr "Субтитрлер:"
 
 #: src/parole-plugins-manager.c:282
 msgid "Plugin failed to load"
@@ -1080,17 +1080,17 @@ msgstr "Келттік"
 #: src/parole-subtitle-encoding.c:183 src/parole-subtitle-encoding.c:185
 #: src/parole-subtitle-encoding.c:187 src/parole-subtitle-encoding.c:189
 msgid "Central European"
-msgstr "Орта Еуропалық"
+msgstr "Орталық Еуропа"
 
 #: src/parole-subtitle-encoding.c:192 src/parole-subtitle-encoding.c:194
 #: src/parole-subtitle-encoding.c:196 src/parole-subtitle-encoding.c:198
 msgid "Chinese Simplified"
-msgstr "Қытайша оңайлатылған"
+msgstr "Жеңілдетілген қытай"
 
 #: src/parole-subtitle-encoding.c:201 src/parole-subtitle-encoding.c:203
 #: src/parole-subtitle-encoding.c:205
 msgid "Chinese Traditional"
-msgstr "Қытайша дәстүрлі"
+msgstr "Дәстүрлі қытай"
 
 #: src/parole-subtitle-encoding.c:208
 msgid "Croatian"
@@ -1152,11 +1152,11 @@ msgstr "Жапон"
 #: src/parole-subtitle-encoding.c:273 src/parole-subtitle-encoding.c:275
 #: src/parole-subtitle-encoding.c:277 src/parole-subtitle-encoding.c:279
 msgid "Korean"
-msgstr "Корей"
+msgstr "Кәріс"
 
 #: src/parole-subtitle-encoding.c:282
 msgid "Nordic"
-msgstr "Скандинавтік"
+msgstr "Скандинавия"
 
 #: src/parole-subtitle-encoding.c:285
 msgid "Persian"
@@ -1168,7 +1168,7 @@ msgstr "Румын"
 
 #: src/parole-subtitle-encoding.c:293
 msgid "South European"
-msgstr "Оңтүстік Еуропалық"
+msgstr "Оңтүстік Еуропа"
 
 #: src/parole-subtitle-encoding.c:296
 msgid "Thai"
@@ -1183,7 +1183,7 @@ msgstr "Түрік"
 #: src/parole-subtitle-encoding.c:312 src/parole-subtitle-encoding.c:314
 #: src/parole-subtitle-encoding.c:316
 msgid "Unicode"
-msgstr "Юникод"
+msgstr "Unicode"
 
 #: src/parole-subtitle-encoding.c:319 src/parole-subtitle-encoding.c:321
 #: src/parole-subtitle-encoding.c:323 src/parole-subtitle-encoding.c:325
@@ -1203,12 +1203,12 @@ msgstr "MPRIS2"
 #: src/plugins/notify/notify-provider.c:135
 #: src/plugins/notify/notify-provider.c:137
 msgid "<i>on</i>"
-msgstr "<i>жері</i>"
+msgstr "<i>Альбом:</i>"
 
 #: src/plugins/notify/notify-provider.c:135
 #: src/plugins/notify/notify-provider.c:137
 msgid "<i>by</i>"
-msgstr "<i>орындайтын</i>"
+msgstr "<i>Орындаушы:</i>"
 
 #: src/plugins/notify/notify.desktop.in:4
 msgid "Notify"
@@ -1239,15 +1239,15 @@ msgstr "Трей таңбашасы плагині"
 
 #: src/plugins/tray/tray-provider.c:264
 msgid "Always minimize to tray when window is closed"
-msgstr "Терезе жабылған кезде, әрқашан трейге қайыру"
+msgstr "Терезені жапқанда әрқашан трейге қайыру"
 
 #: src/plugins/tray/tray-provider.c:332
 msgid "Are you sure you want to quit?"
-msgstr "Шығуды шынымен қалайсыз ба?"
+msgstr "Шығу керек пе?"
 
 #: src/plugins/tray/tray-provider.c:335
 msgid "Parole can be minimized to the system tray instead."
-msgstr "Шығу орнына, Parole қолданбасын трейге қайыруға болады."
+msgstr "Parole қолданбасынан шықпай, оны трейге қайыруға болады."
 
 #: src/plugins/tray/tray-provider.c:338
 msgid "Minimize to tray"
@@ -1255,4 +1255,4 @@ msgstr "Трейге қайыру"
 
 #: src/plugins/tray/tray-provider.c:359
 msgid "Remember my choice"
-msgstr "Таңдауымды еске сақтау"
+msgstr "Таңдауымды есте сақтау"
