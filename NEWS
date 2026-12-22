@@ -1,3 +1,52 @@
+4.20.1 (2026-12-22)
+======
+- gobject-linter: Fix unnecessary_null_check
+- gobject-linter: Fix use_clear_functions
+- gobject-linter: Fix strcmp_explicit_comparison
+- Rename po/POTFILES.in to po/POTFILES
+- Set prgname after --help contents is generated
+- I18n: Update po/LINGUAS list
+- Remove G_GNUC_CONST
+- cppcheck: Fix invalidPrintfArgType_sint
+- cppcheck: Fix unusedStructMember
+- cppcheck: Fix unreadVariable
+- cppcheck: Fix knownConditionTrueFalse
+- cppcheck: Fix allocaCalled
+- cppcheck: Fix memleak
+- cppcheck: Fix leakNoVarFunctionCall
+- gobject-linter: Fix property_enum_coverage
+- gobject-linter: Fix untranslated_string
+- gobject-linter: Fix g_param_spec_static_strings
+- gobject-linter: Fix missing_autoptr_cleanup
+- gobject-linter: Fix use_explicit_default_flags
+- gobject-linter: Fix unnecessary_null_check
+- gobject-linter: Fix property_canonical_name
+- gobject-linter: Fix strcmp_explicit_comparison
+- gobject-linter: Fix use_clear_functions
+- gobject-linter: Fix signal_canonical_name
+- gobject-linter: Fix missing_implementation
+- Bump min required versions
+- Fix metadata and warnings for gvfs network URIs
+- I18n: Update po/LINGUAS list
+- tray: Track icon theme change
+- I18n: Update po/LINGUAS list
+- build: Fix typo in optimization level
+- Set prgname to application ID
+- data: Fix appdata file id
+- README.md: Add uninstall info
+- Remove autotools build
+- Translation Updates:
+  Albanian, Arabic, Armenian (Armenia), Basque, Belarusian, Bulgarian,
+  Catalan, Chinese (China), Chinese (Taiwan), Croatian, Czech, Danish,
+  Dutch, Eastern Armenian, English (Australia), English (United
+  Kingdom), Estonian, Finnish, French, Galician, Georgian, German,
+  Greek, Hebrew, Hungarian, Icelandic, Indonesian, Interlingue,
+  Italian, Japanese, Kazakh, Korean, Lao, Latvian, Lithuanian, Malay,
+  Norwegian Bokmål, Norwegian Nynorsk, Occitan (post 1500), Polish,
+  Portuguese, Portuguese (Brazil), Romanian, Russian, Serbian, Slovak,
+  Slovenian, Spanish, Swedish, Telugu, Thai, Turkish, Ukrainian,
+  Uyghur, Vietnamese
+
 4.20.0 (2025-05-21)
 ======
 Meson has been added as a build system in this release, and the
