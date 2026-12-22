@@ -76,7 +76,7 @@ parole_xspf_xml_start(GMarkupParseContext *context, const gchar *element_name,
     ParoleParserData *data = user_data;
 
     if ( !data->started ) {
-        if (!g_ascii_strcasecmp (element_name, "playlist") )
+        if (g_ascii_strcasecmp (element_name, "playlist") == 0 )
             data->started = TRUE;
     }
 }
@@ -93,11 +93,11 @@ parole_xspf_xml_text(GMarkupParseContext *context,
 
     element_name = g_markup_parse_context_get_element(context);
 
-    if (!g_ascii_strcasecmp(element_name, "location")) {
+    if (g_ascii_strcasecmp(element_name, "location") == 0) {
         g_clear_pointer(&data->uri, g_free);
         if (text_len > 0)
             data->uri = g_strdup(text);
-    } else if (!g_ascii_strcasecmp(element_name, "title")) {
+    } else if (g_ascii_strcasecmp(element_name, "title") == 0) {
         g_clear_pointer(&data->title, g_free);
         if (text_len > 0)
             data->title = g_strdup(text);
@@ -109,13 +109,13 @@ parole_xspf_xml_end(GMarkupParseContext *context, const gchar *element_name, gpo
     ParoleParserData *data = user_data;
     ParoleFile *file;
 
-    if (!g_ascii_strcasecmp (element_name, "playlist"))
+    if (g_ascii_strcasecmp (element_name, "playlist") == 0)
         data->started = FALSE;
 
     if (!data->started)
         return;
 
-    if (!g_ascii_strcasecmp(element_name, "track")) {
+    if (g_ascii_strcasecmp(element_name, "track") == 0) {
         if (data->uri) {
             file = parole_file_new_with_display_name(data->uri, data->title);
             data->list = g_slist_append(data->list, file);
@@ -134,17 +134,17 @@ parole_asx_xml_start(GMarkupParseContext *context, const gchar *element_name,
     ParoleParserData *data = user_data;
 
     if ( !data->started ) {
-        if (!g_ascii_strcasecmp (element_name, "asx") )
+        if (g_ascii_strcasecmp (element_name, "asx") == 0 )
             data->started = TRUE;
         else
             return;
     }
 
-    if (!g_ascii_strcasecmp(element_name, "ref")) {
+    if (g_ascii_strcasecmp(element_name, "ref") == 0) {
         g_clear_pointer(&data->uri, g_free);
 
         for (i = 0; attribute_names[i]; i++) {
-            if (!g_ascii_strcasecmp(attribute_names[i], "href")) {
+            if (g_ascii_strcasecmp(attribute_names[i], "href") == 0) {
                 data->uri = g_strdup(attribute_values[i]);
                 break;
             }
@@ -164,7 +164,7 @@ parole_asx_xml_text(GMarkupParseContext *context,
 
     element_name = g_markup_parse_context_get_element(context);
 
-    if (!g_ascii_strcasecmp(element_name, "title")) {
+    if (g_ascii_strcasecmp(element_name, "title") == 0) {
         g_clear_pointer(&data->title, g_free);
 
         if (text_len > 0)
@@ -177,13 +177,13 @@ parole_asx_xml_end(GMarkupParseContext *context, const gchar *element_name, gpoi
     ParoleParserData *data = user_data;
     ParoleFile *file;
 
-    if (!g_ascii_strcasecmp(element_name, "ASX"))
+    if (g_ascii_strcasecmp(element_name, "ASX") == 0)
         data->started = FALSE;
 
     if (!data->started)
         return;
 
-    if (!g_ascii_strcasecmp(element_name, "entry")) {
+    if (g_ascii_strcasecmp(element_name, "entry") == 0) {
         if (data->uri) {
             file = parole_file_new_with_display_name(data->uri, data->title);
             data->list = g_slist_append(data->list, file);
