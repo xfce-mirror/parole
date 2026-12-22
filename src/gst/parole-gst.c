@@ -182,8 +182,7 @@ parole_gst_finalize(GObject *object) {
     if ( gst->priv->logo )
         g_object_unref(gst->priv->logo);
 
-    if ( gst->priv->device )
-        g_free(gst->priv->device);
+    g_free(gst->priv->device);
 
     g_mutex_clear(&gst->priv->lock);
 

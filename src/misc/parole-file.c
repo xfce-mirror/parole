@@ -63,23 +63,12 @@ parole_file_finalize(GObject *object) {
 
     file = PAROLE_FILE(object);
 
-    if ( file->priv->filename )
-        g_free(file->priv->filename);
-
-    if ( file->priv->uri )
-        g_free(file->priv->uri);
-
-    if ( file->priv->display_name )
-        g_free(file->priv->display_name);
-
-    if ( file->priv->content_type )
-        g_free(file->priv->content_type);
-
-    if ( file->priv->directory )
-        g_free(file->priv->directory);
-
-    if ( file->priv->custom_subtitles )
-        g_free(file->priv->custom_subtitles);
+    g_free(file->priv->filename);
+    g_free(file->priv->uri);
+    g_free(file->priv->display_name);
+    g_free(file->priv->content_type);
+    g_free(file->priv->directory);
+    g_free(file->priv->custom_subtitles);
 
     G_OBJECT_CLASS(parole_file_parent_class)->finalize(object);
 }

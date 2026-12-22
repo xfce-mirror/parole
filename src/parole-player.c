@@ -2408,8 +2408,7 @@ parole_player_finalize(GObject *object) {
 #ifdef ENABLE_X11
     if (player->priv->screen_saver != NULL)
         g_object_unref(player->priv->screen_saver);
-    if (player->priv->client_id)
-        g_free(player->priv->client_id);
+    g_free(player->priv->client_id);
     if (player->priv->sm_client != NULL)
         g_object_unref(player->priv->sm_client);
 #ifdef HAVE_XF86_KEYSYM

@@ -677,8 +677,7 @@ static void parole_mpris_update_any(Mpris2Provider *provider) {
     if (parole_provider_player_get_state(player) == PAROLE_STATE_PLAYING) {
         if (g_strcmp0(provider->saved_title, stream_uri) != 0) {
             change_detected = TRUE;
-            if (provider->saved_title)
-                g_free(provider->saved_title);
+            g_free(provider->saved_title);
             if (stream_uri && (stream_uri)[0])
                 provider->saved_title = stream_uri;
             else

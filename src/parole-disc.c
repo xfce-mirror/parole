@@ -84,12 +84,8 @@ free_mount_data(gpointer data) {
 
     mount = (MountData *) data;
 
-    if ( mount->uri )
-        g_free(mount->uri);
-
-    if ( mount->device )
-        g_free(mount->device);
-
+    g_free(mount->uri);
+    g_free(mount->device);
     g_free(mount);
 }
 
