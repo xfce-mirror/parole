@@ -593,8 +593,7 @@ parole_player_reset(ParolePlayer *player) {
 
     if ( player->priv->row ) {
         parole_media_list_set_row_playback_state(player->priv->list, player->priv->row, PAROLE_MEDIA_STATE_NONE);
-        gtk_tree_row_reference_free(player->priv->row);
-        player->priv->row = NULL;
+        g_clear_pointer (&player->priv->row, gtk_tree_row_reference_free);
     }
 
     if (player->priv->current_media_type == PAROLE_MEDIA_TYPE_DVD) {
@@ -614,8 +613,7 @@ static void
 parole_player_dvd_reset(ParolePlayer *player) {
     if ( player->priv->row ) {
         parole_media_list_set_row_playback_state(player->priv->list, player->priv->row, PAROLE_MEDIA_STATE_NONE);
-        gtk_tree_row_reference_free(player->priv->row);
-        player->priv->row = NULL;
+        g_clear_pointer (&player->priv->row, gtk_tree_row_reference_free);
     }
 }
 
@@ -1104,8 +1102,7 @@ parole_player_disc_selected_cb(ParoleDisc *disc, const gchar *uri, const gchar *
         player->priv->wait_for_gst_disc_info = TRUE;
         if ( player->priv->row ) {
             parole_media_list_set_row_playback_state(player->priv->list, player->priv->row, PAROLE_MEDIA_STATE_NONE);
-            gtk_tree_row_reference_free(player->priv->row);
-            player->priv->row = NULL;
+            g_clear_pointer (&player->priv->row, gtk_tree_row_reference_free);
         }
         TRACE("CLEAR PLAYLIST");
         parole_media_list_clear_list(player->priv->list);
@@ -1471,8 +1468,7 @@ parole_player_play_next(ParolePlayer *player, gboolean allow_shuffle) {
             return;
         } else {
             TRACE("No remaining media in the list");
-            gtk_tree_row_reference_free(player->priv->row);
-            player->priv->row = NULL;
+            g_clear_pointer (&player->priv->row, gtk_tree_row_reference_free);
         }
     }
 
@@ -1503,8 +1499,7 @@ parole_player_play_prev(ParolePlayer *player) {
             return;
         } else {
             TRACE("No remaining media in the list");
-            gtk_tree_row_reference_free(player->priv->row);
-            player->priv->row = NULL;
+            g_clear_pointer (&player->priv->row, gtk_tree_row_reference_free);
         }
     }
 
@@ -1889,8 +1884,7 @@ parole_player_buffering_cb(ParoleGst *gst, const ParoleStream *stream, gint perc
 
 static void
 parole_player_dvd_chapter_count_change_cb(ParoleGst *gst, gint chapter_count, ParolePlayer *player) {
-    gtk_tree_row_reference_free(player->priv->row);
-    player->priv->row = NULL;
+    g_clear_pointer (&player->priv->row, gtk_tree_row_reference_free);
 
     /* FIXME Cannot clear list prior to adding new chapters. */
     // parole_media_list_clear_list (player->priv->list);
