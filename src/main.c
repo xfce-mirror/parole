@@ -59,13 +59,15 @@
 
 static void G_GNUC_NORETURN
 show_version(void) {
+   /* TRANSLATORS: the first %s is the version number, the second %s is the
+    * project homepage URL and the third %s is the bug tracker URL. */
     g_print(_("\n"
              "Parole Media Player %s\n\n"
-             "Part of the Xfce Goodies Project\n"
-             "https://goodies.xfce.org\n\n"
+             "Part of the Xfce Project\n"
+             "%s\n\n"
              "Licensed under the GNU GPL.\n\n"
              "Please report bugs to <%s>.\n\n"),
-             VERSION_FULL, PACKAGE_BUGREPORT);
+             VERSION_FULL, PACKAGE_URL, PACKAGE_BUGREPORT);
     exit(EXIT_SUCCESS);
 }
 
