@@ -4,14 +4,14 @@
 # 
 # Translators:
 # Loc Huynh <https://github.com/hthienloc>, 2025
-# Loc Huynh, 2025
+# Huỳnh Thiện Lộc, 2025
 msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Apps\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2025-07-18 11:03+0200\n"
+"POT-Creation-Date: 2026-12-25 12:56+0100\n"
 "PO-Revision-Date: 2013-07-03 18:28+0000\n"
-"Last-Translator: Loc Huynh, 2025\n"
+"Last-Translator: Huỳnh Thiện Lộc, 2025\n"
 "Language-Team: Vietnamese (http://app.transifex.com/xfce/xfce-apps/language/vi/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -49,7 +49,7 @@ msgstr "Tùy chọn Parole"
 
 #. Add a close button to the Infobar
 #: data/interfaces/parole-settings.ui:62 data/interfaces/plugins.ui:43
-#: src/parole-player.c:3597 src/plugins/tray/tray-provider.c:257
+#: src/parole-player.c:3598 src/plugins/tray/tray-provider.c:263
 msgid "Close"
 msgstr "Đóng"
 
@@ -143,7 +143,7 @@ msgstr "<b>Tùy chọn Danh sách phát</b>"
 
 #: data/interfaces/parole-settings.ui:814 data/interfaces/playlist.ui:43
 #: data/interfaces/shortcuts.ui:99 src/parole-medialist.c:790
-#: src/parole-medialist.c:841 src/parole-player.c:3223
+#: src/parole-medialist.c:841 src/parole-player.c:3224
 msgid "Playlist"
 msgstr "Danh sách phát"
 
@@ -168,8 +168,8 @@ msgid "Subtitles"
 msgstr "Phụ đề"
 
 #: data/interfaces/parole.ui:40 data/desktop/org.xfce.Parole.desktop.in.in:3
-#: src/parole-about.c:75 src/parole-player.c:586 src/parole-player.c:1417
-#: src/parole-player.c:1786 src/plugins/mpris2/mpris2-provider.c:185
+#: src/parole-about.c:75 src/parole-player.c:586 src/parole-player.c:1409
+#: src/parole-player.c:1790 src/plugins/mpris2/mpris2-provider.c:185
 msgid "Parole Media Player"
 msgstr "Trình phát Media Parole"
 
@@ -193,12 +193,12 @@ msgstr "Mở Gần _đây"
 msgid "_Save Playlist..."
 msgstr "_Lưu Danh sách phát..."
 
-#: data/interfaces/parole.ui:122 src/parole-disc.c:101 src/parole-disc.c:135
+#: data/interfaces/parole.ui:122 src/parole-disc.c:97 src/parole-disc.c:131
 msgid "Insert Disc"
 msgstr "Chèn Đĩa"
 
 #. * Exit
-#: data/interfaces/parole.ui:135 src/plugins/tray/tray-provider.c:168
+#: data/interfaces/parole.ui:135 src/plugins/tray/tray-provider.c:167
 msgid "_Quit"
 msgstr "_Thoát"
 
@@ -219,7 +219,7 @@ msgid "Show Playlist"
 msgstr "Hiển thị Danh sách phát"
 
 #. Create dialog
-#: data/interfaces/parole.ui:189 src/parole-player.c:2829
+#: data/interfaces/parole.ui:189 src/parole-player.c:2830
 msgid "Go to position"
 msgstr "Đi tới vị trí"
 
@@ -263,7 +263,7 @@ msgstr "_Âm thanh"
 msgid "_Audio Track"
 msgstr "_Bản nhạc Âm thanh"
 
-#: data/interfaces/parole.ui:316 src/parole-player.c:792
+#: data/interfaces/parole.ui:316 src/parole-player.c:790
 msgid "Empty"
 msgstr "Trống"
 
@@ -283,8 +283,8 @@ msgstr "_Tắt tiếng"
 msgid "_Video"
 msgstr "_Video"
 
-#: data/interfaces/parole.ui:378 src/parole-player.c:1974
-#: src/parole-player.c:2119
+#: data/interfaces/parole.ui:378 src/parole-player.c:1976
+#: src/parole-player.c:2121
 msgid "_Fullscreen"
 msgstr "Đầy _màn hình"
 
@@ -293,7 +293,7 @@ msgid "_Aspect Ratio"
 msgstr "_Tỷ lệ khung hình"
 
 #: data/interfaces/parole.ui:403 data/interfaces/parole.ui:488
-#: src/parole-player.c:728
+#: src/parole-player.c:726
 msgid "None"
 msgstr "Không"
 
@@ -469,7 +469,7 @@ msgstr "Mở tập tin"
 msgid "Open location"
 msgstr "Mở vị trí"
 
-#: data/interfaces/shortcuts.ui:34 src/plugins/tray/tray-provider.c:350
+#: data/interfaces/shortcuts.ui:34 src/plugins/tray/tray-provider.c:357
 msgid "Quit"
 msgstr "Thoát"
 
@@ -501,7 +501,7 @@ msgstr "Tăng âm lượng"
 msgid "Decrease volume"
 msgstr "Giảm âm lượng"
 
-#: data/interfaces/shortcuts.ui:90 src/parole-player.c:2383
+#: data/interfaces/shortcuts.ui:90 src/parole-player.c:2385
 msgid "Mute"
 msgstr "Tắt tiếng"
 
@@ -530,11 +530,11 @@ msgstr "Phát lại"
 msgid "Play/Pause"
 msgstr "Chạy/Tạm dừng"
 
-#: data/interfaces/shortcuts.ui:146 src/main.c:245
+#: data/interfaces/shortcuts.ui:146 src/main.c:247
 msgid "Previous track"
 msgstr "Bản nhạc trước"
 
-#: data/interfaces/shortcuts.ui:153 src/main.c:243
+#: data/interfaces/shortcuts.ui:153 src/main.c:245
 msgid "Next track"
 msgstr "Bản nhạc kế tiếp"
 
@@ -570,47 +570,47 @@ msgstr "Phát media của bạn"
 msgid "Media;Player;Audio;Video;Music;Playback;Xfce;"
 msgstr "Media;Player;Audio;Video;Music;Playback;Xfce;Media;Trình phát;Âm thanh;Video;Nhạc;Phát lại;"
 
-#: data/desktop/org.xfce.Parole.desktop.in.in:23 src/parole-player.c:3369
-#: src/plugins/notify/notify-provider.c:178
+#: data/desktop/org.xfce.Parole.desktop.in.in:23 src/parole-player.c:3370
+#: src/plugins/notify/notify-provider.c:176
 msgid "Previous Track"
 msgstr "Bản nhạc trước"
 
-#: data/desktop/org.xfce.Parole.desktop.in.in:28 src/parole-player.c:3387
-#: src/plugins/notify/notify-provider.c:190
+#: data/desktop/org.xfce.Parole.desktop.in.in:28 src/parole-player.c:3388
+#: src/plugins/notify/notify-provider.c:188
 msgid "Next Track"
 msgstr "Bản nhạc kế tiếp"
 
-#: data/metainfo/parole.appdata.xml.in:7
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:7
 msgid "Parole"
 msgstr "Parole"
 
-#: data/metainfo/parole.appdata.xml.in:8
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:8
 msgid "Modern and simple media player"
 msgstr "Trình phát media hiện đại và đơn giản"
 
-#: data/metainfo/parole.appdata.xml.in:12
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:12
 msgid ""
 "Parole is a modern simple media player based on the GStreamer framework and "
 "written to fit well in the Xfce desktop. It is designed with simplicity, "
 "speed and resource usage in mind."
 msgstr "Parole là trình phát media đơn giản, hiện đại, dựa trên khung GStreamer và được viết để phù hợp tốt với môi trường desktop Xfce. Nó được thiết kế với tính đơn giản, tốc độ và khả năng sử dụng tài nguyên thấp."
 
-#: data/metainfo/parole.appdata.xml.in:16
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:16
 msgid ""
 "Parole features playback of local media files, including video with "
 "subtitles support, Audio CDs, DVDs, and live streams. Parole is also "
 "extensible via plugins."
 msgstr "Parole có các tính năng phát lại tập tin media cục bộ, bao gồm video có hỗ trợ phụ đề, Audio CDs, DVDs và luồng trực tiếp. Parole cũng có thể mở rộng thông qua plugin."
 
-#: data/metainfo/parole.appdata.xml.in:26
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:26
 msgid "Parole playing Big Buck Bunny"
 msgstr "Parole đang phát Big Buck Bunny"
 
-#: data/metainfo/parole.appdata.xml.in:30
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:30
 msgid "Parole playing a LAS podcast"
 msgstr "Parole đang phát một podcast LAS"
 
-#: data/metainfo/parole.appdata.xml.in:34
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:34
 msgid "Parole playing a LAS podcast in Mini Mode (0.9+)"
 msgstr "Parole đang phát một podcast LAS ở chế độ mini (0.9+)"
 
@@ -622,168 +622,170 @@ msgstr "Thông báo"
 msgid "Error"
 msgstr "Lỗi"
 
-#: src/gst/parole-gst.c:1087 src/parole-medialist.c:405
+#: src/gst/parole-gst.c:1078 src/parole-medialist.c:404
 #, c-format
 msgid "Track %i"
 msgstr "Bản nhạc %i"
 
-#: src/gst/parole-gst.c:1090
+#: src/gst/parole-gst.c:1081
 msgid "Audio CD"
 msgstr "Audio CD"
 
-#: src/gst/parole-gst.c:1267
+#: src/gst/parole-gst.c:1258
 msgid "Unable to install missing codecs."
 msgstr "Không thể cài đặt codec bị thiếu."
 
-#: src/gst/parole-gst.c:1270
+#: src/gst/parole-gst.c:1261
 msgid "No available plugin installer was found."
 msgstr "Không tìm thấy trình cài đặt plugin có sẵn."
 
-#: src/gst/parole-gst.c:1321
+#: src/gst/parole-gst.c:1312
 msgid "Additional software is required."
 msgstr "Cần có phần mềm bổ sung."
 
-#: src/gst/parole-gst.c:1325
+#: src/gst/parole-gst.c:1316
 msgid "Don't Install"
 msgstr "Không cài đặt"
 
-#: src/gst/parole-gst.c:1327
+#: src/gst/parole-gst.c:1318
 msgid "Install"
 msgstr "Cài đặt"
 
-#: src/gst/parole-gst.c:1330
+#: src/gst/parole-gst.c:1321
 msgid "OK"
 msgstr "OK"
 
-#: src/gst/parole-gst.c:1337
+#: src/gst/parole-gst.c:1328
 #, c-format
 msgid ""
 "Parole needs <b>%s</b> to play this file.\n"
 "It can be installed automatically."
 msgstr "Parole cần <b>%s</b> để phát tập tin này.\nNó có thể được cài đặt tự động."
 
-#: src/gst/parole-gst.c:1340
+#: src/gst/parole-gst.c:1331
 #, c-format
 msgid "Parole needs <b>%s</b> to play this file."
 msgstr "Parole cần <b>%s</b> để phát tập tin này."
 
-#: src/gst/parole-gst.c:1721
+#: src/gst/parole-gst.c:1712
 msgid "The stream is taking too much time to load"
 msgstr "Luồng đang mất quá nhiều thời gian để tải"
 
-#: src/gst/parole-gst.c:1723
+#: src/gst/parole-gst.c:1714
 msgid "Do you want to continue loading or stop?"
 msgstr "Bạn muốn tiếp tục tải hay dừng?"
 
-#: src/gst/parole-gst.c:1724
+#: src/gst/parole-gst.c:1715
 msgid "Stop"
 msgstr "Dừng"
 
-#: src/gst/parole-gst.c:1725
+#: src/gst/parole-gst.c:1716
 msgid "Continue"
 msgstr "Tiếp tục"
 
-#: src/gst/parole-gst.c:1923
+#: src/gst/parole-gst.c:1914
 msgid "GStreamer Error"
 msgstr "Lỗi GStreamer"
 
-#: src/gst/parole-gst.c:1924
+#: src/gst/parole-gst.c:1915
 msgid "Parole Media Player cannot start."
 msgstr "Trình phát Media Parole không thể khởi động."
 
-#: src/gst/parole-gst.c:1949 src/gst/parole-gst.c:1964
-#: src/gst/parole-gst.c:1991
+#: src/gst/parole-gst.c:1941 src/gst/parole-gst.c:1956
+#: src/gst/parole-gst.c:1983
 #, c-format
 msgid "Unable to load \"%s\" plugin, check your GStreamer installation."
 msgstr "Không thể tải plugin \"%s\", hãy kiểm tra cài đặt GStreamer của bạn."
 
-#: src/gst/parole-gst.c:2558 src/gst/parole-gst.c:2562
+#: src/gst/parole-gst.c:2545 src/gst/parole-gst.c:2549
 #, c-format
 msgid "Audio Track #%d"
 msgstr "Bản nhạc âm thanh #%d"
 
-#: src/gst/parole-gst.c:2598 src/gst/parole-gst.c:2602
+#: src/gst/parole-gst.c:2585 src/gst/parole-gst.c:2589
 #, c-format
 msgid "Subtitle #%d"
 msgstr "Phụ đề #%d"
 
-#: src/main.c:62
+#. TRANSLATORS: the first %s is the version number, the second %s is the
+#. * project homepage URL and the third %s is the bug tracker URL.
+#: src/main.c:64
 #, c-format
 msgid ""
 "\n"
 "Parole Media Player %s\n"
 "\n"
-"Part of the Xfce Goodies Project\n"
-"https://goodies.xfce.org\n"
+"Part of the Xfce Project\n"
+"%s\n"
 "\n"
 "Licensed under the GNU GPL.\n"
 "\n"
 "Please report bugs to <%s>.\n"
 "\n"
-msgstr "\nTrình phát Media Parole %s\n\nLà một phần của Dự án Xfce Goodies\nhttps://goodies.xfce.org\n\nĐược cấp phép theo GNU GPL.\n\nVui lòng báo cáo lỗi tới <%s>.\n\n"
+msgstr ""
 
-#: src/main.c:231
+#: src/main.c:233
 msgid "Open a new instance"
 msgstr "Mở một phiên bản mới"
 
-#: src/main.c:233
+#: src/main.c:235
 msgid "Do not load plugins"
 msgstr "Không tải plugin"
 
-#: src/main.c:235
+#: src/main.c:237
 msgid "Set Audio-CD/VCD/DVD device path"
 msgstr "Đặt đường dẫn thiết bị Audio-CD/VCD/DVD"
 
-#: src/main.c:237
+#: src/main.c:239
 msgid "Start in embedded mode"
 msgstr "Bắt đầu ở chế độ nhúng"
 
-#: src/main.c:239
+#: src/main.c:241
 msgid "Start in fullscreen mode"
 msgstr "Bắt đầu chế độ đầy màn hình"
 
-#: src/main.c:241
+#: src/main.c:243
 msgid "Play or pause if already playing"
 msgstr "Chạy hoặc tạm dừng nếu đã đang phát"
 
-#: src/main.c:247
+#: src/main.c:249
 msgid "Raise volume"
 msgstr "Tăng âm lượng"
 
-#: src/main.c:249
+#: src/main.c:251
 msgid "Lower volume"
 msgstr "Giảm âm lượng"
 
-#: src/main.c:251
+#: src/main.c:253
 msgid "Mute volume"
 msgstr "Tắt tiếng âm lượng"
 
-#: src/main.c:253
+#: src/main.c:255
 msgid "Unmute (restore) volume"
 msgstr "Bật tiếng (khôi phục) âm lượng"
 
-#: src/main.c:255
+#: src/main.c:257
 msgid "Add files to playlist"
 msgstr "Thêm tập tin vào danh sách phát"
 
-#: src/main.c:257
+#: src/main.c:259
 msgid "Print version information and exit"
 msgstr "In thông tin phiên bản và thoát"
 
-#: src/main.c:261
+#: src/main.c:263
 msgid "Media to play"
 msgstr "Media để phát"
 
-#: src/main.c:285
+#: src/main.c:287
 msgid "[FILES...] - Play movies and songs"
 msgstr "[FILES...] - Phát phim và bài hát"
 
-#: src/main.c:296
+#: src/main.c:298
 #, c-format
 msgid "Type %s --help to list all available command line options\n"
 msgstr "Gõ %s --help để liệt kê tất cả tùy chọn dòng lệnh có sẵn\n"
 
-#: src/main.c:313
+#: src/main.c:320
 msgid "Parole is already running, use -i to open a new instance\n"
 msgstr "Parole đã chạy, dùng -i để mở một phiên bản mới\n"
 
@@ -819,28 +821,28 @@ msgstr "Giới thiệu người dịch"
 msgid "Visit Parole website"
 msgstr "Truy cập trang web Parole"
 
-#: src/parole-disc.c:102
+#: src/parole-disc.c:98
 msgid "Play Disc"
 msgstr "Phát đĩa"
 
 #: src/parole-mediachooser.c:230 src/parole-medialist.c:848
-#: src/parole-player.c:997
+#: src/parole-player.c:993
 msgid "All files"
 msgstr "Tất cả tập tin"
 
-#: src/parole-medialist.c:253 src/parole-medialist.c:1617
+#: src/parole-medialist.c:251 src/parole-medialist.c:1610
 #, c-format
 msgid "Playlist (%i item)"
 msgid_plural "Playlist (%i items)"
 msgstr[0] "Danh sách phát (%i mục)"
 
-#: src/parole-medialist.c:255 src/parole-medialist.c:1619
+#: src/parole-medialist.c:253 src/parole-medialist.c:1613
 #, c-format
 msgid "Playlist (%i chapter)"
 msgid_plural "Playlist (%i chapters)"
 msgstr[0] "Danh sách phát (%i chương)"
 
-#: src/parole-medialist.c:419 src/parole-player.c:708
+#: src/parole-medialist.c:418 src/parole-player.c:706
 #, c-format
 msgid "Chapter %i"
 msgstr "Chương %i"
@@ -865,8 +867,8 @@ msgstr "Vui lòng chọn một định dạng danh sách phát được hỗ tr�
 msgid "Unknown"
 msgstr "Không rõ"
 
-#: src/parole-medialist.c:831 src/parole-player.c:968 src/parole-player.c:1159
-#: src/parole-player.c:2832 src/plugins/tray/tray-provider.c:344
+#: src/parole-medialist.c:831 src/parole-player.c:964 src/parole-player.c:1153
+#: src/parole-player.c:2833 src/plugins/tray/tray-provider.c:351
 msgid "Cancel"
 msgstr "Hủy"
 
@@ -900,141 +902,141 @@ msgid "Open Containing Folder"
 msgstr "Mở thư mục chứa"
 
 #. Build the FileChooser dialog for subtitle selection.
-#: src/parole-player.c:962
+#: src/parole-player.c:958
 msgid "Select Subtitle File"
 msgstr "Chọn tập tin phụ đề"
 
-#: src/parole-player.c:969
+#: src/parole-player.c:965
 msgid "Open"
 msgstr "Mở"
 
-#: src/parole-player.c:985
+#: src/parole-player.c:981
 msgid "Subtitle Files"
 msgstr "Tập tin phụ đề"
 
-#: src/parole-player.c:1155 src/parole-player.c:1163
+#: src/parole-player.c:1147 src/parole-player.c:1154
 msgid "Clear Recent Items"
 msgstr "Xóa mục gần đây"
 
-#: src/parole-player.c:1157
+#: src/parole-player.c:1151
 msgid ""
 "Are you sure you wish to clear your recent items history?  This cannot be "
 "undone."
 msgstr "Bạn có chắc chắn muốn xóa lịch sử các mục gần đây của mình không? Điều này không thể hoàn tác được."
 
-#: src/parole-player.c:1253 src/parole-player.c:1373
+#: src/parole-player.c:1244 src/parole-player.c:1365
 msgid "Media stream is not seekable"
 msgstr "Luồng media không thể tìm kiếm"
 
-#: src/parole-player.c:1263
+#: src/parole-player.c:1254
 msgid "Play"
 msgstr "Chạy"
 
-#: src/parole-player.c:1266
+#: src/parole-player.c:1257
 msgid "Pause"
 msgstr "Tạm dừng"
 
-#: src/parole-player.c:1707
+#: src/parole-player.c:1697
 msgid "GStreamer backend error"
 msgstr "Lỗi backend GStreamer"
 
-#: src/parole-player.c:1791
+#: src/parole-player.c:1793
 msgid "Unknown Song"
 msgstr "Bài hát không rõ"
 
-#: src/parole-player.c:1802 src/parole-player.c:1808 src/parole-player.c:1816
+#: src/parole-player.c:1804 src/parole-player.c:1810 src/parole-player.c:1818
 msgid "on"
 msgstr "trên"
 
-#: src/parole-player.c:1816 src/plugins/notify/notify-provider.c:130
+#: src/parole-player.c:1818 src/plugins/notify/notify-provider.c:128
 msgid "Unknown Album"
 msgstr "Album không rõ"
 
-#: src/parole-player.c:1827 src/parole-player.c:1834
+#: src/parole-player.c:1828 src/parole-player.c:1835
 msgid "by"
 msgstr "bởi"
 
-#: src/parole-player.c:1834 src/plugins/notify/notify-provider.c:132
+#: src/parole-player.c:1835 src/plugins/notify/notify-provider.c:130
 msgid "Unknown Artist"
 msgstr "Nghệ sĩ không rõ"
 
-#: src/parole-player.c:1869
+#: src/parole-player.c:1872
 msgid "Buffering"
 msgstr "Đang đệm"
 
-#: src/parole-player.c:1975 src/parole-player.c:3404
+#: src/parole-player.c:1977 src/parole-player.c:3405
 msgid "Fullscreen"
 msgstr "Toàn màn hình"
 
-#: src/parole-player.c:1983
+#: src/parole-player.c:1985
 msgid "Leave _Fullscreen"
 msgstr "Thoát chế độ _toàn màn hình"
 
-#: src/parole-player.c:1984
+#: src/parole-player.c:1986
 msgid "Leave Fullscreen"
 msgstr "Thoát toàn màn hình"
 
 #. Play menu item
 #. * Play pause
-#: src/parole-player.c:2081 src/plugins/tray/tray-provider.c:119
+#: src/parole-player.c:2083 src/plugins/tray/tray-provider.c:118
 msgid "_Pause"
 msgstr "Tạm _dừng"
 
-#: src/parole-player.c:2081 src/plugins/tray/tray-provider.c:119
+#: src/parole-player.c:2083 src/plugins/tray/tray-provider.c:118
 msgid "_Play"
 msgstr "_Chạy"
 
 #. * Previous item in playlist.
-#: src/parole-player.c:2097
+#: src/parole-player.c:2099
 msgid "_Previous"
 msgstr "_Trước"
 
 #. * Next item in playlist.
-#: src/parole-player.c:2108
+#: src/parole-player.c:2110
 msgid "_Next"
 msgstr "_Kế tiếp"
 
 #. * Un/Full screen
-#: src/parole-player.c:2119
+#: src/parole-player.c:2121
 msgid "_Leave Fullscreen"
 msgstr "_Thoát toàn màn hình"
 
 #. * Un/Hide menubar
-#: src/parole-player.c:2134
+#: src/parole-player.c:2136
 msgid "Show menubar"
 msgstr "Hiển thị thanh menu"
 
-#: src/parole-player.c:2151
+#: src/parole-player.c:2153
 msgid "Mini Mode"
 msgstr "Chế độ mini"
 
-#: src/parole-player.c:2386
+#: src/parole-player.c:2388
 msgid "Unmute"
 msgstr "Bật tiếng"
 
-#: src/parole-player.c:2803
+#: src/parole-player.c:2804
 msgid "Unable to open default web browser"
 msgstr "Không thể mở trình duyệt web mặc định"
 
-#: src/parole-player.c:2805
+#: src/parole-player.c:2806
 msgid ""
 "Please go to https://docs.xfce.org/apps/parole/bugs to report your bug."
 msgstr "Vui lòng truy cập https://docs.xfce.org/apps/parole/bugs để báo cáo lỗi của bạn."
 
-#: src/parole-player.c:2833
+#: src/parole-player.c:2834
 msgid "Go"
 msgstr "Đi"
 
 #. Clear Recent Menu Item
-#: src/parole-player.c:3261
+#: src/parole-player.c:3262
 msgid "_Clear recent items..."
 msgstr "_Xóa các mục gần đây..."
 
-#: src/parole-player.c:3572
+#: src/parole-player.c:3573
 msgid "Audio Track:"
 msgstr "Bản nhạc âm thanh:"
 
-#: src/parole-player.c:3591
+#: src/parole-player.c:3592
 msgid "Subtitles:"
 msgstr "Phụ đề:"
 
@@ -1199,13 +1201,13 @@ msgstr "Tiếng Việt"
 msgid "MPRIS2"
 msgstr "MPRIS2"
 
+#: src/plugins/notify/notify-provider.c:133
 #: src/plugins/notify/notify-provider.c:135
-#: src/plugins/notify/notify-provider.c:137
 msgid "<i>on</i>"
 msgstr "<i>trên</i>"
 
+#: src/plugins/notify/notify-provider.c:133
 #: src/plugins/notify/notify-provider.c:135
-#: src/plugins/notify/notify-provider.c:137
 msgid "<i>by</i>"
 msgstr "<i>bởi</i>"
 
@@ -1218,40 +1220,40 @@ msgid "Tray icon"
 msgstr "Biểu tượng khay"
 
 #. * Previous Track
-#: src/plugins/tray/tray-provider.c:128
+#: src/plugins/tray/tray-provider.c:127
 msgid "P_revious Track"
 msgstr "Bản nhạc t_rước"
 
 #. * Next Track
-#: src/plugins/tray/tray-provider.c:137
+#: src/plugins/tray/tray-provider.c:136
 msgid "_Next Track"
 msgstr "Bản nhạc _kế tiếp"
 
 #. * Open
-#: src/plugins/tray/tray-provider.c:153
+#: src/plugins/tray/tray-provider.c:152
 msgid "_Open"
 msgstr "_Mở"
 
-#: src/plugins/tray/tray-provider.c:254
+#: src/plugins/tray/tray-provider.c:260
 msgid "Tray icon plugin"
 msgstr "Plugin biểu tượng khay"
 
-#: src/plugins/tray/tray-provider.c:264
+#: src/plugins/tray/tray-provider.c:270
 msgid "Always minimize to tray when window is closed"
 msgstr "Luôn thu nhỏ vào khay khi cửa sổ được đóng"
 
-#: src/plugins/tray/tray-provider.c:332
+#: src/plugins/tray/tray-provider.c:337
 msgid "Are you sure you want to quit?"
 msgstr "Bạn có chắc muốn thoát không?"
 
-#: src/plugins/tray/tray-provider.c:335
+#: src/plugins/tray/tray-provider.c:342
 msgid "Parole can be minimized to the system tray instead."
 msgstr "Thay vào đó, Parole có thể được thu nhỏ vào khay hệ thống."
 
-#: src/plugins/tray/tray-provider.c:338
+#: src/plugins/tray/tray-provider.c:345
 msgid "Minimize to tray"
 msgstr "Thu nhỏ vào khay"
 
-#: src/plugins/tray/tray-provider.c:359
+#: src/plugins/tray/tray-provider.c:366
 msgid "Remember my choice"
 msgstr "Nhớ lựa chọn của tôi"
