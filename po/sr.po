@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Apps\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2025-07-18 11:03+0200\n"
+"POT-Creation-Date: 2026-12-25 12:56+0100\n"
 "PO-Revision-Date: 2013-07-03 18:28+0000\n"
 "Last-Translator: Саша Петровић <salepetronije@gmail.com>, 2012-2014,2017,2019,2023-2024\n"
 "Language-Team: Serbian (http://app.transifex.com/xfce/xfce-apps/language/sr/)\n"
@@ -54,7 +54,7 @@ msgstr "Поставке Часноречца"
 
 #. Add a close button to the Infobar
 #: data/interfaces/parole-settings.ui:62 data/interfaces/plugins.ui:43
-#: src/parole-player.c:3597 src/plugins/tray/tray-provider.c:257
+#: src/parole-player.c:3598 src/plugins/tray/tray-provider.c:263
 msgid "Close"
 msgstr "Затвори"
 
@@ -148,7 +148,7 @@ msgstr "<b>Поставке списка за извођење</b>"
 
 #: data/interfaces/parole-settings.ui:814 data/interfaces/playlist.ui:43
 #: data/interfaces/shortcuts.ui:99 src/parole-medialist.c:790
-#: src/parole-medialist.c:841 src/parole-player.c:3223
+#: src/parole-medialist.c:841 src/parole-player.c:3224
 msgid "Playlist"
 msgstr "Списак за извођење"
 
@@ -173,8 +173,8 @@ msgid "Subtitles"
 msgstr "Преводи"
 
 #: data/interfaces/parole.ui:40 data/desktop/org.xfce.Parole.desktop.in.in:3
-#: src/parole-about.c:75 src/parole-player.c:586 src/parole-player.c:1417
-#: src/parole-player.c:1786 src/plugins/mpris2/mpris2-provider.c:185
+#: src/parole-about.c:75 src/parole-player.c:586 src/parole-player.c:1409
+#: src/parole-player.c:1790 src/plugins/mpris2/mpris2-provider.c:185
 msgid "Parole Media Player"
 msgstr "Програм за извођење звука и видеа Часноречац"
 
@@ -198,12 +198,12 @@ msgstr "Отвори _скорашње"
 msgid "_Save Playlist..."
 msgstr "Сачувај_ списак за извођење..."
 
-#: data/interfaces/parole.ui:122 src/parole-disc.c:101 src/parole-disc.c:135
+#: data/interfaces/parole.ui:122 src/parole-disc.c:97 src/parole-disc.c:131
 msgid "Insert Disc"
 msgstr "Убаците диск"
 
 #. * Exit
-#: data/interfaces/parole.ui:135 src/plugins/tray/tray-provider.c:168
+#: data/interfaces/parole.ui:135 src/plugins/tray/tray-provider.c:167
 msgid "_Quit"
 msgstr "_Напусти"
 
@@ -224,7 +224,7 @@ msgid "Show Playlist"
 msgstr "Приказуј списак за извођење"
 
 #. Create dialog
-#: data/interfaces/parole.ui:189 src/parole-player.c:2829
+#: data/interfaces/parole.ui:189 src/parole-player.c:2830
 msgid "Go to position"
 msgstr "Иди на положај"
 
@@ -268,7 +268,7 @@ msgstr "_Звук"
 msgid "_Audio Track"
 msgstr "_Звучна стаза"
 
-#: data/interfaces/parole.ui:316 src/parole-player.c:792
+#: data/interfaces/parole.ui:316 src/parole-player.c:790
 msgid "Empty"
 msgstr "Празно"
 
@@ -288,8 +288,8 @@ msgstr "_Мук"
 msgid "_Video"
 msgstr "_Видео"
 
-#: data/interfaces/parole.ui:378 src/parole-player.c:1974
-#: src/parole-player.c:2119
+#: data/interfaces/parole.ui:378 src/parole-player.c:1976
+#: src/parole-player.c:2121
 msgid "_Fullscreen"
 msgstr "_Пуни приказ"
 
@@ -298,7 +298,7 @@ msgid "_Aspect Ratio"
 msgstr "_Однос ширине и висине"
 
 #: data/interfaces/parole.ui:403 data/interfaces/parole.ui:488
-#: src/parole-player.c:728
+#: src/parole-player.c:726
 msgid "None"
 msgstr "Ништа"
 
@@ -474,7 +474,7 @@ msgstr "Отвори датотеку"
 msgid "Open location"
 msgstr "Отвори место"
 
-#: data/interfaces/shortcuts.ui:34 src/plugins/tray/tray-provider.c:350
+#: data/interfaces/shortcuts.ui:34 src/plugins/tray/tray-provider.c:357
 msgid "Quit"
 msgstr "Напусти"
 
@@ -506,7 +506,7 @@ msgstr "Појачај звук"
 msgid "Decrease volume"
 msgstr "Смањи звук"
 
-#: data/interfaces/shortcuts.ui:90 src/parole-player.c:2383
+#: data/interfaces/shortcuts.ui:90 src/parole-player.c:2385
 msgid "Mute"
 msgstr "Умукни"
 
@@ -535,11 +535,11 @@ msgstr "Извођење"
 msgid "Play/Pause"
 msgstr "Изведи/застани"
 
-#: data/interfaces/shortcuts.ui:146 src/main.c:245
+#: data/interfaces/shortcuts.ui:146 src/main.c:247
 msgid "Previous track"
 msgstr "Претходна ставка"
 
-#: data/interfaces/shortcuts.ui:153 src/main.c:243
+#: data/interfaces/shortcuts.ui:153 src/main.c:245
 msgid "Next track"
 msgstr "Следећа ставка"
 
@@ -575,47 +575,47 @@ msgstr "Изведи садржај"
 msgid "Media;Player;Audio;Video;Music;Playback;Xfce;"
 msgstr "Медиј;извођач;звук;видео;музика;пуштање;пусти;ИксФЦЕ;"
 
-#: data/desktop/org.xfce.Parole.desktop.in.in:23 src/parole-player.c:3369
-#: src/plugins/notify/notify-provider.c:178
+#: data/desktop/org.xfce.Parole.desktop.in.in:23 src/parole-player.c:3370
+#: src/plugins/notify/notify-provider.c:176
 msgid "Previous Track"
 msgstr "Претходна ставка"
 
-#: data/desktop/org.xfce.Parole.desktop.in.in:28 src/parole-player.c:3387
-#: src/plugins/notify/notify-provider.c:190
+#: data/desktop/org.xfce.Parole.desktop.in.in:28 src/parole-player.c:3388
+#: src/plugins/notify/notify-provider.c:188
 msgid "Next Track"
 msgstr "Следећи запис"
 
-#: data/metainfo/parole.appdata.xml.in:7
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:7
 msgid "Parole"
 msgstr "Часноречац"
 
-#: data/metainfo/parole.appdata.xml.in:8
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:8
 msgid "Modern and simple media player"
 msgstr "Савремен и једноставан извођач снимака"
 
-#: data/metainfo/parole.appdata.xml.in:12
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:12
 msgid ""
 "Parole is a modern simple media player based on the GStreamer framework and "
 "written to fit well in the Xfce desktop. It is designed with simplicity, "
 "speed and resource usage in mind."
 msgstr "Часноречац је савремени једноставни извођач садржаја заснован на Гстримеру и написан са циљем да се лепо уклопи у окружење ИксФЦЕ. Обликован је са замислима да буде једноставан, брз и лаган."
 
-#: data/metainfo/parole.appdata.xml.in:16
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:16
 msgid ""
 "Parole features playback of local media files, including video with "
 "subtitles support, Audio CDs, DVDs, and live streams. Parole is also "
 "extensible via plugins."
 msgstr "Часноречац подржава извођење датотека, укључујући снимке са преводима, звучне ЦД-је, ДВД снимке и живе токове. Могућности Часноречца су прошириве преко прикључака."
 
-#: data/metainfo/parole.appdata.xml.in:26
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:26
 msgid "Parole playing Big Buck Bunny"
 msgstr "Часноречац изводи Зеца великог парајлију"
 
-#: data/metainfo/parole.appdata.xml.in:30
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:30
 msgid "Parole playing a LAS podcast"
 msgstr "Часноречац изводи доводе ЛАС"
 
-#: data/metainfo/parole.appdata.xml.in:34
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:34
 msgid "Parole playing a LAS podcast in Mini Mode (0.9+)"
 msgstr "Часноречац изводи довод ЛАС у малом приказу (0.9+)"
 
@@ -627,168 +627,170 @@ msgstr "Порука"
 msgid "Error"
 msgstr "Грeшкa"
 
-#: src/gst/parole-gst.c:1087 src/parole-medialist.c:405
+#: src/gst/parole-gst.c:1078 src/parole-medialist.c:404
 #, c-format
 msgid "Track %i"
 msgstr "Стаза #%d"
 
-#: src/gst/parole-gst.c:1090
+#: src/gst/parole-gst.c:1081
 msgid "Audio CD"
 msgstr "Звучни ЦД"
 
-#: src/gst/parole-gst.c:1267
+#: src/gst/parole-gst.c:1258
 msgid "Unable to install missing codecs."
 msgstr "Нисам успео да уградим недостајуће кодеке."
 
-#: src/gst/parole-gst.c:1270
+#: src/gst/parole-gst.c:1261
 msgid "No available plugin installer was found."
 msgstr "Нисам нашао одговарајућег уграђивача прикључака."
 
-#: src/gst/parole-gst.c:1321
+#: src/gst/parole-gst.c:1312
 msgid "Additional software is required."
 msgstr "Потребни су додатни програми."
 
-#: src/gst/parole-gst.c:1325
+#: src/gst/parole-gst.c:1316
 msgid "Don't Install"
 msgstr "Не уграђуј"
 
-#: src/gst/parole-gst.c:1327
+#: src/gst/parole-gst.c:1318
 msgid "Install"
 msgstr "Угради"
 
-#: src/gst/parole-gst.c:1330
+#: src/gst/parole-gst.c:1321
 msgid "OK"
 msgstr "У реду"
 
-#: src/gst/parole-gst.c:1337
+#: src/gst/parole-gst.c:1328
 #, c-format
 msgid ""
 "Parole needs <b>%s</b> to play this file.\n"
 "It can be installed automatically."
 msgstr "Часноречцу је ради извођења ове датотеке потребан <b>%s</b>.\nМоже бити самостално уграђен."
 
-#: src/gst/parole-gst.c:1340
+#: src/gst/parole-gst.c:1331
 #, c-format
 msgid "Parole needs <b>%s</b> to play this file."
 msgstr "Часноречцу је ради извођења ове датотеке потребан <b>%s</b>."
 
-#: src/gst/parole-gst.c:1721
+#: src/gst/parole-gst.c:1712
 msgid "The stream is taking too much time to load"
 msgstr "Току је потребно превише времена за учитавање"
 
-#: src/gst/parole-gst.c:1723
+#: src/gst/parole-gst.c:1714
 msgid "Do you want to continue loading or stop?"
 msgstr "Желите ли да наставим учитавање или да га зауставим?"
 
-#: src/gst/parole-gst.c:1724
+#: src/gst/parole-gst.c:1715
 msgid "Stop"
 msgstr "Заустави"
 
-#: src/gst/parole-gst.c:1725
+#: src/gst/parole-gst.c:1716
 msgid "Continue"
 msgstr "Настави"
 
-#: src/gst/parole-gst.c:1923
+#: src/gst/parole-gst.c:1914
 msgid "GStreamer Error"
 msgstr "Грешка Гстримера"
 
-#: src/gst/parole-gst.c:1924
+#: src/gst/parole-gst.c:1915
 msgid "Parole Media Player cannot start."
 msgstr "Нисам успео да покренем Часноречца."
 
-#: src/gst/parole-gst.c:1949 src/gst/parole-gst.c:1964
-#: src/gst/parole-gst.c:1991
+#: src/gst/parole-gst.c:1941 src/gst/parole-gst.c:1956
+#: src/gst/parole-gst.c:1983
 #, c-format
 msgid "Unable to load \"%s\" plugin, check your GStreamer installation."
 msgstr "Нисам успео да учитам прикључак „%s“. Проверите уградњу Гстримера."
 
-#: src/gst/parole-gst.c:2558 src/gst/parole-gst.c:2562
+#: src/gst/parole-gst.c:2545 src/gst/parole-gst.c:2549
 #, c-format
 msgid "Audio Track #%d"
 msgstr "Звучна стаза #%d"
 
-#: src/gst/parole-gst.c:2598 src/gst/parole-gst.c:2602
+#: src/gst/parole-gst.c:2585 src/gst/parole-gst.c:2589
 #, c-format
 msgid "Subtitle #%d"
 msgstr "Превод #%d"
 
-#: src/main.c:62
+#. TRANSLATORS: the first %s is the version number, the second %s is the
+#. * project homepage URL and the third %s is the bug tracker URL.
+#: src/main.c:64
 #, c-format
 msgid ""
 "\n"
 "Parole Media Player %s\n"
 "\n"
-"Part of the Xfce Goodies Project\n"
-"https://goodies.xfce.org\n"
+"Part of the Xfce Project\n"
+"%s\n"
 "\n"
 "Licensed under the GNU GPL.\n"
 "\n"
 "Please report bugs to <%s>.\n"
 "\n"
-msgstr "\nИзвођач звука и видеа Часноречац %s\n\nДео нацрта добара ИксФЦЕ-а\nhttps://goodies.xfce.org\n\nОбјављено под одобрењем ГНУ ОЈЛ\n\nМолим, пријавите грешке на <%s>\n\n"
+msgstr ""
 
-#: src/main.c:231
+#: src/main.c:233
 msgid "Open a new instance"
 msgstr "Отворите нови примерак"
 
-#: src/main.c:233
+#: src/main.c:235
 msgid "Do not load plugins"
 msgstr "Не учитавај прикључке"
 
-#: src/main.c:235
+#: src/main.c:237
 msgid "Set Audio-CD/VCD/DVD device path"
 msgstr "Постави путању звучног-ЦД/ВЦД/ДВД уређаја"
 
-#: src/main.c:237
+#: src/main.c:239
 msgid "Start in embedded mode"
 msgstr "Покрећи у угнежђеном стању"
 
-#: src/main.c:239
+#: src/main.c:241
 msgid "Start in fullscreen mode"
 msgstr "Покрећи у стању пуног приказа"
 
-#: src/main.c:241
+#: src/main.c:243
 msgid "Play or pause if already playing"
 msgstr "Наставите или застаните са извођењем"
 
-#: src/main.c:247
+#: src/main.c:249
 msgid "Raise volume"
 msgstr "Појачај звук"
 
-#: src/main.c:249
+#: src/main.c:251
 msgid "Lower volume"
 msgstr "Утишај звук"
 
-#: src/main.c:251
+#: src/main.c:253
 msgid "Mute volume"
 msgstr "Искључи звук"
 
-#: src/main.c:253
+#: src/main.c:255
 msgid "Unmute (restore) volume"
 msgstr "Укључи звук (у пређашњем стању)"
 
-#: src/main.c:255
+#: src/main.c:257
 msgid "Add files to playlist"
 msgstr "Додај датотеке у списак за извођење"
 
-#: src/main.c:257
+#: src/main.c:259
 msgid "Print version information and exit"
 msgstr "Исписује податке о издању и излази"
 
-#: src/main.c:261
+#: src/main.c:263
 msgid "Media to play"
 msgstr "Ставка за извођење"
 
-#: src/main.c:285
+#: src/main.c:287
 msgid "[FILES...] - Play movies and songs"
 msgstr "[FILES...] - Изводи филмове и песме"
 
-#: src/main.c:296
+#: src/main.c:298
 #, c-format
 msgid "Type %s --help to list all available command line options\n"
 msgstr "Укуцајте %s --help за списак доступних могућности наредбене линије\n"
 
-#: src/main.c:313
+#: src/main.c:320
 msgid "Parole is already running, use -i to open a new instance\n"
 msgstr "Часноречац је већ покренут, користите „-i“ за отварање новог примерка\n"
 
@@ -824,16 +826,16 @@ msgstr "Саша Петровић <salepetronije@gmail.com> и Мирослав 
 msgid "Visit Parole website"
 msgstr "Посетите веб страницу Часноречца"
 
-#: src/parole-disc.c:102
+#: src/parole-disc.c:98
 msgid "Play Disc"
 msgstr "Извођење диска"
 
 #: src/parole-mediachooser.c:230 src/parole-medialist.c:848
-#: src/parole-player.c:997
+#: src/parole-player.c:993
 msgid "All files"
 msgstr "Све датотеке"
 
-#: src/parole-medialist.c:253 src/parole-medialist.c:1617
+#: src/parole-medialist.c:251 src/parole-medialist.c:1610
 #, c-format
 msgid "Playlist (%i item)"
 msgid_plural "Playlist (%i items)"
@@ -841,7 +843,7 @@ msgstr[0] "Списак за извођење (%i ставка)"
 msgstr[1] "Списак за извођење (%i ставке)"
 msgstr[2] "Списак за извођење (%i ставки)"
 
-#: src/parole-medialist.c:255 src/parole-medialist.c:1619
+#: src/parole-medialist.c:253 src/parole-medialist.c:1613
 #, c-format
 msgid "Playlist (%i chapter)"
 msgid_plural "Playlist (%i chapters)"
@@ -849,7 +851,7 @@ msgstr[0] "Списак за извођење (%i поглавље)"
 msgstr[1] "Списак за извођење (%i поглавља)"
 msgstr[2] "Списак за извођење (%i поглавља)"
 
-#: src/parole-medialist.c:419 src/parole-player.c:708
+#: src/parole-medialist.c:418 src/parole-player.c:706
 #, c-format
 msgid "Chapter %i"
 msgstr "Поглавље %i"
@@ -874,8 +876,8 @@ msgstr "Изаберите подржани облик списка за изв�
 msgid "Unknown"
 msgstr "Непознато"
 
-#: src/parole-medialist.c:831 src/parole-player.c:968 src/parole-player.c:1159
-#: src/parole-player.c:2832 src/plugins/tray/tray-provider.c:344
+#: src/parole-medialist.c:831 src/parole-player.c:964 src/parole-player.c:1153
+#: src/parole-player.c:2833 src/plugins/tray/tray-provider.c:351
 msgid "Cancel"
 msgstr "Одустани"
 
@@ -909,141 +911,141 @@ msgid "Open Containing Folder"
 msgstr "Отвори фасциклу садржаја"
 
 #. Build the FileChooser dialog for subtitle selection.
-#: src/parole-player.c:962
+#: src/parole-player.c:958
 msgid "Select Subtitle File"
 msgstr "Одабери датотеку превода"
 
-#: src/parole-player.c:969
+#: src/parole-player.c:965
 msgid "Open"
 msgstr "Отвори"
 
-#: src/parole-player.c:985
+#: src/parole-player.c:981
 msgid "Subtitle Files"
 msgstr "Датотеке превода"
 
-#: src/parole-player.c:1155 src/parole-player.c:1163
+#: src/parole-player.c:1147 src/parole-player.c:1154
 msgid "Clear Recent Items"
 msgstr "Очисти скорашње ставке"
 
-#: src/parole-player.c:1157
+#: src/parole-player.c:1151
 msgid ""
 "Are you sure you wish to clear your recent items history?  This cannot be "
 "undone."
 msgstr "Да ли сте сигурни да желите очистити скорашње ставке? Чишћење се не може поништити."
 
-#: src/parole-player.c:1253 src/parole-player.c:1373
+#: src/parole-player.c:1244 src/parole-player.c:1365
 msgid "Media stream is not seekable"
 msgstr "Ток се не може претраживати"
 
-#: src/parole-player.c:1263
+#: src/parole-player.c:1254
 msgid "Play"
 msgstr "Изведи"
 
-#: src/parole-player.c:1266
+#: src/parole-player.c:1257
 msgid "Pause"
 msgstr "Застанак"
 
-#: src/parole-player.c:1707
+#: src/parole-player.c:1697
 msgid "GStreamer backend error"
 msgstr "Грешка Гстример позадине"
 
-#: src/parole-player.c:1791
+#: src/parole-player.c:1793
 msgid "Unknown Song"
 msgstr "Непозната песма"
 
-#: src/parole-player.c:1802 src/parole-player.c:1808 src/parole-player.c:1816
+#: src/parole-player.c:1804 src/parole-player.c:1810 src/parole-player.c:1818
 msgid "on"
 msgstr "на"
 
-#: src/parole-player.c:1816 src/plugins/notify/notify-provider.c:130
+#: src/parole-player.c:1818 src/plugins/notify/notify-provider.c:128
 msgid "Unknown Album"
 msgstr "Непознат албум"
 
-#: src/parole-player.c:1827 src/parole-player.c:1834
+#: src/parole-player.c:1828 src/parole-player.c:1835
 msgid "by"
 msgstr "од"
 
-#: src/parole-player.c:1834 src/plugins/notify/notify-provider.c:132
+#: src/parole-player.c:1835 src/plugins/notify/notify-provider.c:130
 msgid "Unknown Artist"
 msgstr "Непознат извођач"
 
-#: src/parole-player.c:1869
+#: src/parole-player.c:1872
 msgid "Buffering"
 msgstr "Смештам у међумеморију"
 
-#: src/parole-player.c:1975 src/parole-player.c:3404
+#: src/parole-player.c:1977 src/parole-player.c:3405
 msgid "Fullscreen"
 msgstr "Преко целог екрана"
 
-#: src/parole-player.c:1983
+#: src/parole-player.c:1985
 msgid "Leave _Fullscreen"
 msgstr "Напусти _цео екран"
 
-#: src/parole-player.c:1984
+#: src/parole-player.c:1986
 msgid "Leave Fullscreen"
 msgstr "Напусти цео екран"
 
 #. Play menu item
 #. * Play pause
-#: src/parole-player.c:2081 src/plugins/tray/tray-provider.c:119
+#: src/parole-player.c:2083 src/plugins/tray/tray-provider.c:118
 msgid "_Pause"
 msgstr "_Застанак"
 
-#: src/parole-player.c:2081 src/plugins/tray/tray-provider.c:119
+#: src/parole-player.c:2083 src/plugins/tray/tray-provider.c:118
 msgid "_Play"
 msgstr "_Изведи"
 
 #. * Previous item in playlist.
-#: src/parole-player.c:2097
+#: src/parole-player.c:2099
 msgid "_Previous"
 msgstr "_Претходно"
 
 #. * Next item in playlist.
-#: src/parole-player.c:2108
+#: src/parole-player.c:2110
 msgid "_Next"
 msgstr "_Следеће"
 
 #. * Un/Full screen
-#: src/parole-player.c:2119
+#: src/parole-player.c:2121
 msgid "_Leave Fullscreen"
 msgstr "_Остани на пуном екрану"
 
 #. * Un/Hide menubar
-#: src/parole-player.c:2134
+#: src/parole-player.c:2136
 msgid "Show menubar"
 msgstr "Приказуј траку изборника"
 
-#: src/parole-player.c:2151
+#: src/parole-player.c:2153
 msgid "Mini Mode"
 msgstr "Мали приказ"
 
-#: src/parole-player.c:2386
+#: src/parole-player.c:2388
 msgid "Unmute"
 msgstr "Гласније"
 
-#: src/parole-player.c:2803
+#: src/parole-player.c:2804
 msgid "Unable to open default web browser"
 msgstr "Нисам успео да покренем подразумеваног прегледника веба"
 
-#: src/parole-player.c:2805
+#: src/parole-player.c:2806
 msgid ""
 "Please go to https://docs.xfce.org/apps/parole/bugs to report your bug."
 msgstr "Идите на https://docs.xfce.org/apps/parole/bugs ради пријаве грешака, молим."
 
-#: src/parole-player.c:2833
+#: src/parole-player.c:2834
 msgid "Go"
 msgstr "Иди"
 
 #. Clear Recent Menu Item
-#: src/parole-player.c:3261
+#: src/parole-player.c:3262
 msgid "_Clear recent items..."
 msgstr "Очисти_ скорашње ставке..."
 
-#: src/parole-player.c:3572
+#: src/parole-player.c:3573
 msgid "Audio Track:"
 msgstr "Звучна стаза:"
 
-#: src/parole-player.c:3591
+#: src/parole-player.c:3592
 msgid "Subtitles:"
 msgstr "Преводи:"
 
@@ -1208,13 +1210,13 @@ msgstr "Вијетнамски"
 msgid "MPRIS2"
 msgstr "МПРИС2"
 
+#: src/plugins/notify/notify-provider.c:133
 #: src/plugins/notify/notify-provider.c:135
-#: src/plugins/notify/notify-provider.c:137
 msgid "<i>on</i>"
 msgstr "<i>на</i>"
 
+#: src/plugins/notify/notify-provider.c:133
 #: src/plugins/notify/notify-provider.c:135
-#: src/plugins/notify/notify-provider.c:137
 msgid "<i>by</i>"
 msgstr "<i>од</i>"
 
@@ -1227,40 +1229,40 @@ msgid "Tray icon"
 msgstr "Сличица обавештајне области"
 
 #. * Previous Track
-#: src/plugins/tray/tray-provider.c:128
+#: src/plugins/tray/tray-provider.c:127
 msgid "P_revious Track"
 msgstr "_Претходна ставка"
 
 #. * Next Track
-#: src/plugins/tray/tray-provider.c:137
+#: src/plugins/tray/tray-provider.c:136
 msgid "_Next Track"
 msgstr "_Следећа ставка"
 
 #. * Open
-#: src/plugins/tray/tray-provider.c:153
+#: src/plugins/tray/tray-provider.c:152
 msgid "_Open"
 msgstr "_Отвори"
 
-#: src/plugins/tray/tray-provider.c:254
+#: src/plugins/tray/tray-provider.c:260
 msgid "Tray icon plugin"
 msgstr "Прикључак сличице обавештајне области"
 
-#: src/plugins/tray/tray-provider.c:264
+#: src/plugins/tray/tray-provider.c:270
 msgid "Always minimize to tray when window is closed"
 msgstr "Увек спусти у обавештајну област при затварању прозора"
 
-#: src/plugins/tray/tray-provider.c:332
+#: src/plugins/tray/tray-provider.c:337
 msgid "Are you sure you want to quit?"
 msgstr "Да ли сте сигурни да желите да напустите програм?"
 
-#: src/plugins/tray/tray-provider.c:335
+#: src/plugins/tray/tray-provider.c:342
 msgid "Parole can be minimized to the system tray instead."
 msgstr "Часноречац може бити умањен у обавештајну област."
 
-#: src/plugins/tray/tray-provider.c:338
+#: src/plugins/tray/tray-provider.c:345
 msgid "Minimize to tray"
 msgstr "Спусти у обавештајну област"
 
-#: src/plugins/tray/tray-provider.c:359
+#: src/plugins/tray/tray-provider.c:366
 msgid "Remember my choice"
 msgstr "Запамти мој избор"
