@@ -5,6 +5,7 @@
 # Translators:
 # Cristian Marchi <cri.penta@gmail.com>, 2010,2013-2015
 # Dmytro Tokayev, 2023
+# Emanuele Petriglia <inbox@emanuelepetriglia.com>, 2026
 # Emanuele Petriglia <inbox@emanuelepetriglia.com>, 2018
 # Emanuele Petriglia <inbox@emanuelepetriglia.com>, 2019-2020,2023-2024
 # Enrico B. <enricobe@hotmail.com>, 2017
@@ -14,9 +15,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Apps\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2025-07-18 11:03+0200\n"
+"POT-Creation-Date: 2026-12-25 12:56+0100\n"
 "PO-Revision-Date: 2013-07-03 18:28+0000\n"
-"Last-Translator: Emanuele Petriglia <inbox@emanuelepetriglia.com>, 2019-2020,2023-2024\n"
+"Last-Translator: Emanuele Petriglia <inbox@emanuelepetriglia.com>, 2026\n"
 "Language-Team: Italian (http://app.transifex.com/xfce/xfce-apps/language/it/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -54,7 +55,7 @@ msgstr "Preferenze di Parole"
 
 #. Add a close button to the Infobar
 #: data/interfaces/parole-settings.ui:62 data/interfaces/plugins.ui:43
-#: src/parole-player.c:3597 src/plugins/tray/tray-provider.c:257
+#: src/parole-player.c:3598 src/plugins/tray/tray-provider.c:263
 msgid "Close"
 msgstr "Chiude"
 
@@ -148,7 +149,7 @@ msgstr "<b>Preferenze scaletta</b>"
 
 #: data/interfaces/parole-settings.ui:814 data/interfaces/playlist.ui:43
 #: data/interfaces/shortcuts.ui:99 src/parole-medialist.c:790
-#: src/parole-medialist.c:841 src/parole-player.c:3223
+#: src/parole-medialist.c:841 src/parole-player.c:3224
 msgid "Playlist"
 msgstr "Scaletta"
 
@@ -173,8 +174,8 @@ msgid "Subtitles"
 msgstr "Sottotitoli"
 
 #: data/interfaces/parole.ui:40 data/desktop/org.xfce.Parole.desktop.in.in:3
-#: src/parole-about.c:75 src/parole-player.c:586 src/parole-player.c:1417
-#: src/parole-player.c:1786 src/plugins/mpris2/mpris2-provider.c:185
+#: src/parole-about.c:75 src/parole-player.c:586 src/parole-player.c:1409
+#: src/parole-player.c:1790 src/plugins/mpris2/mpris2-provider.c:185
 msgid "Parole Media Player"
 msgstr "Riproduttore multimediale Parole"
 
@@ -198,12 +199,12 @@ msgstr "Apri _recenti"
 msgid "_Save Playlist..."
 msgstr "_Salva Scaletta…"
 
-#: data/interfaces/parole.ui:122 src/parole-disc.c:101 src/parole-disc.c:135
+#: data/interfaces/parole.ui:122 src/parole-disc.c:97 src/parole-disc.c:131
 msgid "Insert Disc"
 msgstr "Inserire disco"
 
 #. * Exit
-#: data/interfaces/parole.ui:135 src/plugins/tray/tray-provider.c:168
+#: data/interfaces/parole.ui:135 src/plugins/tray/tray-provider.c:167
 msgid "_Quit"
 msgstr "_Esci"
 
@@ -224,7 +225,7 @@ msgid "Show Playlist"
 msgstr "Mostra scaletta"
 
 #. Create dialog
-#: data/interfaces/parole.ui:189 src/parole-player.c:2829
+#: data/interfaces/parole.ui:189 src/parole-player.c:2830
 msgid "Go to position"
 msgstr "Va alla posizione"
 
@@ -268,7 +269,7 @@ msgstr "_Audio"
 msgid "_Audio Track"
 msgstr "Traccia _audio"
 
-#: data/interfaces/parole.ui:316 src/parole-player.c:792
+#: data/interfaces/parole.ui:316 src/parole-player.c:790
 msgid "Empty"
 msgstr "Vuota"
 
@@ -288,8 +289,8 @@ msgstr "_Muto"
 msgid "_Video"
 msgstr "_Video"
 
-#: data/interfaces/parole.ui:378 src/parole-player.c:1974
-#: src/parole-player.c:2119
+#: data/interfaces/parole.ui:378 src/parole-player.c:1976
+#: src/parole-player.c:2121
 msgid "_Fullscreen"
 msgstr "A schermo inter_o"
 
@@ -298,7 +299,7 @@ msgid "_Aspect Ratio"
 msgstr "_Proporzioni"
 
 #: data/interfaces/parole.ui:403 data/interfaces/parole.ui:488
-#: src/parole-player.c:728
+#: src/parole-player.c:726
 msgid "None"
 msgstr "Nessuno"
 
@@ -474,7 +475,7 @@ msgstr "Apri file"
 msgid "Open location"
 msgstr "Apri percorso"
 
-#: data/interfaces/shortcuts.ui:34 src/plugins/tray/tray-provider.c:350
+#: data/interfaces/shortcuts.ui:34 src/plugins/tray/tray-provider.c:357
 msgid "Quit"
 msgstr "Esci"
 
@@ -506,7 +507,7 @@ msgstr "Aumenta volume"
 msgid "Decrease volume"
 msgstr "Riduci volume"
 
-#: data/interfaces/shortcuts.ui:90 src/parole-player.c:2383
+#: data/interfaces/shortcuts.ui:90 src/parole-player.c:2385
 msgid "Mute"
 msgstr "Muto"
 
@@ -535,11 +536,11 @@ msgstr "Riproduzione"
 msgid "Play/Pause"
 msgstr "Riproduci/Pausa"
 
-#: data/interfaces/shortcuts.ui:146 src/main.c:245
+#: data/interfaces/shortcuts.ui:146 src/main.c:247
 msgid "Previous track"
 msgstr "Traccia precedente"
 
-#: data/interfaces/shortcuts.ui:153 src/main.c:243
+#: data/interfaces/shortcuts.ui:153 src/main.c:245
 msgid "Next track"
 msgstr "Traccia successiva"
 
@@ -575,47 +576,47 @@ msgstr "Riproduttore di file multimediali"
 msgid "Media;Player;Audio;Video;Music;Playback;Xfce;"
 msgstr "Media;Player;Audio;Video;Music;Playback;Xfce;"
 
-#: data/desktop/org.xfce.Parole.desktop.in.in:23 src/parole-player.c:3369
-#: src/plugins/notify/notify-provider.c:178
+#: data/desktop/org.xfce.Parole.desktop.in.in:23 src/parole-player.c:3370
+#: src/plugins/notify/notify-provider.c:176
 msgid "Previous Track"
 msgstr "Traccia precedente"
 
-#: data/desktop/org.xfce.Parole.desktop.in.in:28 src/parole-player.c:3387
-#: src/plugins/notify/notify-provider.c:190
+#: data/desktop/org.xfce.Parole.desktop.in.in:28 src/parole-player.c:3388
+#: src/plugins/notify/notify-provider.c:188
 msgid "Next Track"
 msgstr "Traccia successiva"
 
-#: data/metainfo/parole.appdata.xml.in:7
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:7
 msgid "Parole"
 msgstr "Parole"
 
-#: data/metainfo/parole.appdata.xml.in:8
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:8
 msgid "Modern and simple media player"
 msgstr "Lettore musicale moderno e semplice"
 
-#: data/metainfo/parole.appdata.xml.in:12
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:12
 msgid ""
 "Parole is a modern simple media player based on the GStreamer framework and "
 "written to fit well in the Xfce desktop. It is designed with simplicity, "
 "speed and resource usage in mind."
 msgstr "Parole è un riproduttore di file multimediali semplice e moderno basato su GStreamer, scritto per l'ambiente Xfce. È progettato per essere semplice, veloce e leggero."
 
-#: data/metainfo/parole.appdata.xml.in:16
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:16
 msgid ""
 "Parole features playback of local media files, including video with "
 "subtitles support, Audio CDs, DVDs, and live streams. Parole is also "
 "extensible via plugins."
 msgstr "Parole è in grado di riprodurre file multimediali locali, compresi i video sottotitolati, CD audio, DVD, e flussi live. Parole è inoltre estensibile attraverso i componenti aggiuntivi."
 
-#: data/metainfo/parole.appdata.xml.in:26
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:26
 msgid "Parole playing Big Buck Bunny"
 msgstr "Parole che riproduce Big Buck Bunny"
 
-#: data/metainfo/parole.appdata.xml.in:30
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:30
 msgid "Parole playing a LAS podcast"
 msgstr "Parole che riproduce un podcast LAS"
 
-#: data/metainfo/parole.appdata.xml.in:34
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:34
 msgid "Parole playing a LAS podcast in Mini Mode (0.9+)"
 msgstr "Parole che riproduce un podcast LAS in modalità minimale (0.9+)"
 
@@ -627,168 +628,170 @@ msgstr "Messaggio"
 msgid "Error"
 msgstr "Errore"
 
-#: src/gst/parole-gst.c:1087 src/parole-medialist.c:405
+#: src/gst/parole-gst.c:1078 src/parole-medialist.c:404
 #, c-format
 msgid "Track %i"
 msgstr "Traccia %i"
 
-#: src/gst/parole-gst.c:1090
+#: src/gst/parole-gst.c:1081
 msgid "Audio CD"
 msgstr "CD audio"
 
-#: src/gst/parole-gst.c:1267
+#: src/gst/parole-gst.c:1258
 msgid "Unable to install missing codecs."
 msgstr "Impossibile installare i codec mancanti."
 
-#: src/gst/parole-gst.c:1270
+#: src/gst/parole-gst.c:1261
 msgid "No available plugin installer was found."
 msgstr "L'installatore del componente aggiuntivo non è stato trovato."
 
-#: src/gst/parole-gst.c:1321
+#: src/gst/parole-gst.c:1312
 msgid "Additional software is required."
 msgstr "È necessario software aggiuntivo."
 
-#: src/gst/parole-gst.c:1325
+#: src/gst/parole-gst.c:1316
 msgid "Don't Install"
 msgstr "Non installare"
 
-#: src/gst/parole-gst.c:1327
+#: src/gst/parole-gst.c:1318
 msgid "Install"
 msgstr "Installa"
 
-#: src/gst/parole-gst.c:1330
+#: src/gst/parole-gst.c:1321
 msgid "OK"
 msgstr "OK"
 
-#: src/gst/parole-gst.c:1337
+#: src/gst/parole-gst.c:1328
 #, c-format
 msgid ""
 "Parole needs <b>%s</b> to play this file.\n"
 "It can be installed automatically."
 msgstr "Parole ha bisogno di <b>%s</b> per riprodurre il file.\nPuò essere installato automaticamente."
 
-#: src/gst/parole-gst.c:1340
+#: src/gst/parole-gst.c:1331
 #, c-format
 msgid "Parole needs <b>%s</b> to play this file."
 msgstr "Parole ha bisogno di <b>%s</b> per riprodurre il file."
 
-#: src/gst/parole-gst.c:1721
+#: src/gst/parole-gst.c:1712
 msgid "The stream is taking too much time to load"
 msgstr "Il flusso sta impiegando troppo tempo per il caricamento"
 
-#: src/gst/parole-gst.c:1723
+#: src/gst/parole-gst.c:1714
 msgid "Do you want to continue loading or stop?"
 msgstr "Continuare il caricamento?"
 
-#: src/gst/parole-gst.c:1724
+#: src/gst/parole-gst.c:1715
 msgid "Stop"
 msgstr "Ferma"
 
-#: src/gst/parole-gst.c:1725
+#: src/gst/parole-gst.c:1716
 msgid "Continue"
 msgstr "Continue"
 
-#: src/gst/parole-gst.c:1923
+#: src/gst/parole-gst.c:1914
 msgid "GStreamer Error"
 msgstr "Errore di GStreamer"
 
-#: src/gst/parole-gst.c:1924
+#: src/gst/parole-gst.c:1915
 msgid "Parole Media Player cannot start."
 msgstr "Il riproduttore multimediale Parole non può avviarsi."
 
-#: src/gst/parole-gst.c:1949 src/gst/parole-gst.c:1964
-#: src/gst/parole-gst.c:1991
+#: src/gst/parole-gst.c:1941 src/gst/parole-gst.c:1956
+#: src/gst/parole-gst.c:1983
 #, c-format
 msgid "Unable to load \"%s\" plugin, check your GStreamer installation."
 msgstr "Impossibile caricare il componente aggiuntivo \"%s\"; controllare la propria installazione di GStreamer."
 
-#: src/gst/parole-gst.c:2558 src/gst/parole-gst.c:2562
+#: src/gst/parole-gst.c:2545 src/gst/parole-gst.c:2549
 #, c-format
 msgid "Audio Track #%d"
 msgstr "Traccia audio #%d"
 
-#: src/gst/parole-gst.c:2598 src/gst/parole-gst.c:2602
+#: src/gst/parole-gst.c:2585 src/gst/parole-gst.c:2589
 #, c-format
 msgid "Subtitle #%d"
 msgstr "Sottotitolo #%d"
 
-#: src/main.c:62
+#. TRANSLATORS: the first %s is the version number, the second %s is the
+#. * project homepage URL and the third %s is the bug tracker URL.
+#: src/main.c:64
 #, c-format
 msgid ""
 "\n"
 "Parole Media Player %s\n"
 "\n"
-"Part of the Xfce Goodies Project\n"
-"https://goodies.xfce.org\n"
+"Part of the Xfce Project\n"
+"%s\n"
 "\n"
 "Licensed under the GNU GPL.\n"
 "\n"
 "Please report bugs to <%s>.\n"
 "\n"
-msgstr "\nRiproduttore multimediale Parole %s\n\nParte del progetto Goodies Xfce\nhttps://goodies.xfce.org\n\nRilasciato sotto licenza GNU GPL.\n\nSegnalare i bug su <%s>.\n\n"
+msgstr "\nRiproduttore multimediale Parole %s\n\nParte del progetto Xfce\n%s\n\nRilasciato sotto licenza GNU GPL.\n\nSegnalare i bug su <%s>.\n\n"
 
-#: src/main.c:231
+#: src/main.c:233
 msgid "Open a new instance"
 msgstr "Apre una nuova istanza"
 
-#: src/main.c:233
+#: src/main.c:235
 msgid "Do not load plugins"
 msgstr "Non carica i componenti aggiuntivi"
 
-#: src/main.c:235
+#: src/main.c:237
 msgid "Set Audio-CD/VCD/DVD device path"
 msgstr "Imposta il percorso del dispositivo Audio-CD/VCD/DVD"
 
-#: src/main.c:237
+#: src/main.c:239
 msgid "Start in embedded mode"
 msgstr "Avvia in modalità incorporata"
 
-#: src/main.c:239
+#: src/main.c:241
 msgid "Start in fullscreen mode"
 msgstr "Avvia in modalità a schermo intero"
 
-#: src/main.c:241
+#: src/main.c:243
 msgid "Play or pause if already playing"
 msgstr "Avvia la riproduzione o mette in pausa se già in riproduzione"
 
-#: src/main.c:247
+#: src/main.c:249
 msgid "Raise volume"
 msgstr "Aumenta il volume"
 
-#: src/main.c:249
+#: src/main.c:251
 msgid "Lower volume"
 msgstr "Diminuisce il volume"
 
-#: src/main.c:251
+#: src/main.c:253
 msgid "Mute volume"
 msgstr "Muta l'audio"
 
-#: src/main.c:253
+#: src/main.c:255
 msgid "Unmute (restore) volume"
 msgstr "Riattiva (ripristina) il volume"
 
-#: src/main.c:255
+#: src/main.c:257
 msgid "Add files to playlist"
 msgstr "Aggiunge dei file alla scaletta"
 
-#: src/main.c:257
+#: src/main.c:259
 msgid "Print version information and exit"
 msgstr "Visualizza le informazioni sulla versione ed esce"
 
-#: src/main.c:261
+#: src/main.c:263
 msgid "Media to play"
 msgstr "File multimediale da riprodurre"
 
-#: src/main.c:285
+#: src/main.c:287
 msgid "[FILES...] - Play movies and songs"
 msgstr "[FILES…] - Riproduce film o canzoni"
 
-#: src/main.c:296
+#: src/main.c:298
 #, c-format
 msgid "Type %s --help to list all available command line options\n"
 msgstr "Digitare \"%s --help\" per l'elenco di tutte le opzioni disponibili per la riga di comando\n"
 
-#: src/main.c:313
+#: src/main.c:320
 msgid "Parole is already running, use -i to open a new instance\n"
 msgstr "Parole è già in esecuzione; utilizzare l'opzione -i per avviare una nuova istanza\n"
 
@@ -824,16 +827,16 @@ msgstr "Vincenzo Reale, <smart2128vr@gmail.com> 2020\nEmanuele Petriglia, <inbox
 msgid "Visit Parole website"
 msgstr "Visita il sito web di Parole"
 
-#: src/parole-disc.c:102
+#: src/parole-disc.c:98
 msgid "Play Disc"
 msgstr "Riproduci disco"
 
 #: src/parole-mediachooser.c:230 src/parole-medialist.c:848
-#: src/parole-player.c:997
+#: src/parole-player.c:993
 msgid "All files"
 msgstr "Tutti i file"
 
-#: src/parole-medialist.c:253 src/parole-medialist.c:1617
+#: src/parole-medialist.c:251 src/parole-medialist.c:1610
 #, c-format
 msgid "Playlist (%i item)"
 msgid_plural "Playlist (%i items)"
@@ -841,7 +844,7 @@ msgstr[0] "Scaletta (%i elemento)"
 msgstr[1] "Scaletta (%i elementi)"
 msgstr[2] "Scaletta (%i elementi)"
 
-#: src/parole-medialist.c:255 src/parole-medialist.c:1619
+#: src/parole-medialist.c:253 src/parole-medialist.c:1613
 #, c-format
 msgid "Playlist (%i chapter)"
 msgid_plural "Playlist (%i chapters)"
@@ -849,7 +852,7 @@ msgstr[0] "Scaletta (%i capitolo)"
 msgstr[1] "Scaletta (%i capitoli)"
 msgstr[2] "Scaletta (%i capitoli)"
 
-#: src/parole-medialist.c:419 src/parole-player.c:708
+#: src/parole-medialist.c:418 src/parole-player.c:706
 #, c-format
 msgid "Chapter %i"
 msgstr "Capitolo %i"
@@ -874,8 +877,8 @@ msgstr "Selezionare un formato di scaletta supportato"
 msgid "Unknown"
 msgstr "Sconosciuto"
 
-#: src/parole-medialist.c:831 src/parole-player.c:968 src/parole-player.c:1159
-#: src/parole-player.c:2832 src/plugins/tray/tray-provider.c:344
+#: src/parole-medialist.c:831 src/parole-player.c:964 src/parole-player.c:1153
+#: src/parole-player.c:2833 src/plugins/tray/tray-provider.c:351
 msgid "Cancel"
 msgstr "Annulla"
 
@@ -909,141 +912,141 @@ msgid "Open Containing Folder"
 msgstr "Apri cartella"
 
 #. Build the FileChooser dialog for subtitle selection.
-#: src/parole-player.c:962
+#: src/parole-player.c:958
 msgid "Select Subtitle File"
 msgstr "Selezione file dei sottotitoli"
 
-#: src/parole-player.c:969
+#: src/parole-player.c:965
 msgid "Open"
 msgstr "Apri"
 
-#: src/parole-player.c:985
+#: src/parole-player.c:981
 msgid "Subtitle Files"
 msgstr "File sottotitoli"
 
-#: src/parole-player.c:1155 src/parole-player.c:1163
+#: src/parole-player.c:1147 src/parole-player.c:1154
 msgid "Clear Recent Items"
 msgstr "Elimina elementi recenti"
 
-#: src/parole-player.c:1157
+#: src/parole-player.c:1151
 msgid ""
 "Are you sure you wish to clear your recent items history?  This cannot be "
 "undone."
 msgstr "Cancellare veramente la cronologia degli elementi recenti? L'operazione non può essere annullata."
 
-#: src/parole-player.c:1253 src/parole-player.c:1373
+#: src/parole-player.c:1244 src/parole-player.c:1365
 msgid "Media stream is not seekable"
 msgstr "Il flusso multimediale non è raggiungibile"
 
-#: src/parole-player.c:1263
+#: src/parole-player.c:1254
 msgid "Play"
 msgstr "Riproduci"
 
-#: src/parole-player.c:1266
+#: src/parole-player.c:1257
 msgid "Pause"
 msgstr "Pausa"
 
-#: src/parole-player.c:1707
+#: src/parole-player.c:1697
 msgid "GStreamer backend error"
 msgstr "Errore del backend di GStreamer"
 
-#: src/parole-player.c:1791
+#: src/parole-player.c:1793
 msgid "Unknown Song"
 msgstr "Brano sconosciuto"
 
-#: src/parole-player.c:1802 src/parole-player.c:1808 src/parole-player.c:1816
+#: src/parole-player.c:1804 src/parole-player.c:1810 src/parole-player.c:1818
 msgid "on"
 msgstr "in"
 
-#: src/parole-player.c:1816 src/plugins/notify/notify-provider.c:130
+#: src/parole-player.c:1818 src/plugins/notify/notify-provider.c:128
 msgid "Unknown Album"
 msgstr "Album sconosciuto"
 
-#: src/parole-player.c:1827 src/parole-player.c:1834
+#: src/parole-player.c:1828 src/parole-player.c:1835
 msgid "by"
 msgstr "di"
 
-#: src/parole-player.c:1834 src/plugins/notify/notify-provider.c:132
+#: src/parole-player.c:1835 src/plugins/notify/notify-provider.c:130
 msgid "Unknown Artist"
 msgstr "Artista sconosciuto"
 
-#: src/parole-player.c:1869
+#: src/parole-player.c:1872
 msgid "Buffering"
 msgstr "Buffering"
 
-#: src/parole-player.c:1975 src/parole-player.c:3404
+#: src/parole-player.c:1977 src/parole-player.c:3405
 msgid "Fullscreen"
 msgstr "Schermo intero"
 
-#: src/parole-player.c:1983
+#: src/parole-player.c:1985
 msgid "Leave _Fullscreen"
 msgstr "Lascia a schermo i_ntero"
 
-#: src/parole-player.c:1984
+#: src/parole-player.c:1986
 msgid "Leave Fullscreen"
 msgstr "Lascia a schermo intero"
 
 #. Play menu item
 #. * Play pause
-#: src/parole-player.c:2081 src/plugins/tray/tray-provider.c:119
+#: src/parole-player.c:2083 src/plugins/tray/tray-provider.c:118
 msgid "_Pause"
 msgstr "_Pausa"
 
-#: src/parole-player.c:2081 src/plugins/tray/tray-provider.c:119
+#: src/parole-player.c:2083 src/plugins/tray/tray-provider.c:118
 msgid "_Play"
 msgstr "_Avvia"
 
 #. * Previous item in playlist.
-#: src/parole-player.c:2097
+#: src/parole-player.c:2099
 msgid "_Previous"
 msgstr "_Precedente"
 
 #. * Next item in playlist.
-#: src/parole-player.c:2108
+#: src/parole-player.c:2110
 msgid "_Next"
 msgstr "_Successiva"
 
 #. * Un/Full screen
-#: src/parole-player.c:2119
+#: src/parole-player.c:2121
 msgid "_Leave Fullscreen"
 msgstr "_Abbandona schermo intero"
 
 #. * Un/Hide menubar
-#: src/parole-player.c:2134
+#: src/parole-player.c:2136
 msgid "Show menubar"
 msgstr "Mostra la barra dei menu"
 
-#: src/parole-player.c:2151
+#: src/parole-player.c:2153
 msgid "Mini Mode"
 msgstr "Modalità Mini"
 
-#: src/parole-player.c:2386
+#: src/parole-player.c:2388
 msgid "Unmute"
 msgstr "Riattiva audio"
 
-#: src/parole-player.c:2803
+#: src/parole-player.c:2804
 msgid "Unable to open default web browser"
 msgstr "Impossibile aprire il browser web predefinito"
 
-#: src/parole-player.c:2805
+#: src/parole-player.c:2806
 msgid ""
 "Please go to https://docs.xfce.org/apps/parole/bugs to report your bug."
 msgstr "Andare su https://docs.xfce.org/apps/parole/bugs per segnalare bug."
 
-#: src/parole-player.c:2833
+#: src/parole-player.c:2834
 msgid "Go"
 msgstr "Vai"
 
 #. Clear Recent Menu Item
-#: src/parole-player.c:3261
+#: src/parole-player.c:3262
 msgid "_Clear recent items..."
 msgstr "_Svuota gli elementi recenti…"
 
-#: src/parole-player.c:3572
+#: src/parole-player.c:3573
 msgid "Audio Track:"
 msgstr "Traccia audio:"
 
-#: src/parole-player.c:3591
+#: src/parole-player.c:3592
 msgid "Subtitles:"
 msgstr "Sottotitoli:"
 
@@ -1208,13 +1211,13 @@ msgstr "Vietnamita"
 msgid "MPRIS2"
 msgstr "MPRIS2"
 
+#: src/plugins/notify/notify-provider.c:133
 #: src/plugins/notify/notify-provider.c:135
-#: src/plugins/notify/notify-provider.c:137
 msgid "<i>on</i>"
 msgstr "<i>in</i>"
 
+#: src/plugins/notify/notify-provider.c:133
 #: src/plugins/notify/notify-provider.c:135
-#: src/plugins/notify/notify-provider.c:137
 msgid "<i>by</i>"
 msgstr "<i>di</i>"
 
@@ -1227,40 +1230,40 @@ msgid "Tray icon"
 msgstr "Icona di vassoio"
 
 #. * Previous Track
-#: src/plugins/tray/tray-provider.c:128
+#: src/plugins/tray/tray-provider.c:127
 msgid "P_revious Track"
 msgstr "Traccia _precedente"
 
 #. * Next Track
-#: src/plugins/tray/tray-provider.c:137
+#: src/plugins/tray/tray-provider.c:136
 msgid "_Next Track"
 msgstr "Traccia _successiva"
 
 #. * Open
-#: src/plugins/tray/tray-provider.c:153
+#: src/plugins/tray/tray-provider.c:152
 msgid "_Open"
 msgstr "_Apri"
 
-#: src/plugins/tray/tray-provider.c:254
+#: src/plugins/tray/tray-provider.c:260
 msgid "Tray icon plugin"
 msgstr "Componente aggiuntivo dell'icona di vassoio"
 
-#: src/plugins/tray/tray-provider.c:264
+#: src/plugins/tray/tray-provider.c:270
 msgid "Always minimize to tray when window is closed"
 msgstr "Minimizza nel vassoio quando la finestra viene chiusa"
 
-#: src/plugins/tray/tray-provider.c:332
+#: src/plugins/tray/tray-provider.c:337
 msgid "Are you sure you want to quit?"
 msgstr "Uscire davvero?"
 
-#: src/plugins/tray/tray-provider.c:335
+#: src/plugins/tray/tray-provider.c:342
 msgid "Parole can be minimized to the system tray instead."
 msgstr "Parole può invece essere minimizzato nel vassoio di sistema."
 
-#: src/plugins/tray/tray-provider.c:338
+#: src/plugins/tray/tray-provider.c:345
 msgid "Minimize to tray"
 msgstr "Minimizza nel vassoio"
 
-#: src/plugins/tray/tray-provider.c:359
+#: src/plugins/tray/tray-provider.c:366
 msgid "Remember my choice"
 msgstr "Ricorda la scelta"
