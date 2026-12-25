@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Apps\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2025-07-18 11:03+0200\n"
+"POT-Creation-Date: 2026-12-25 12:56+0100\n"
 "PO-Revision-Date: 2013-07-03 18:28+0000\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2024\n"
 "Language-Team: Romanian (http://app.transifex.com/xfce/xfce-apps/language/ro/)\n"
@@ -50,7 +50,7 @@ msgstr "Preferințe pentru Parole"
 
 #. Add a close button to the Infobar
 #: data/interfaces/parole-settings.ui:62 data/interfaces/plugins.ui:43
-#: src/parole-player.c:3597 src/plugins/tray/tray-provider.c:257
+#: src/parole-player.c:3598 src/plugins/tray/tray-provider.c:263
 msgid "Close"
 msgstr "Închide"
 
@@ -144,7 +144,7 @@ msgstr "<b>Preferințe listă de redare</b>"
 
 #: data/interfaces/parole-settings.ui:814 data/interfaces/playlist.ui:43
 #: data/interfaces/shortcuts.ui:99 src/parole-medialist.c:790
-#: src/parole-medialist.c:841 src/parole-player.c:3223
+#: src/parole-medialist.c:841 src/parole-player.c:3224
 msgid "Playlist"
 msgstr "Listă de redare"
 
@@ -169,8 +169,8 @@ msgid "Subtitles"
 msgstr "Subtitrare"
 
 #: data/interfaces/parole.ui:40 data/desktop/org.xfce.Parole.desktop.in.in:3
-#: src/parole-about.c:75 src/parole-player.c:586 src/parole-player.c:1417
-#: src/parole-player.c:1786 src/plugins/mpris2/mpris2-provider.c:185
+#: src/parole-about.c:75 src/parole-player.c:586 src/parole-player.c:1409
+#: src/parole-player.c:1790 src/plugins/mpris2/mpris2-provider.c:185
 msgid "Parole Media Player"
 msgstr "Reproducător multimedia Parole"
 
@@ -194,12 +194,12 @@ msgstr "Deschide _recent"
 msgid "_Save Playlist..."
 msgstr "_Salvează lista de redare..."
 
-#: data/interfaces/parole.ui:122 src/parole-disc.c:101 src/parole-disc.c:135
+#: data/interfaces/parole.ui:122 src/parole-disc.c:97 src/parole-disc.c:131
 msgid "Insert Disc"
 msgstr "Introduceți un disc"
 
 #. * Exit
-#: data/interfaces/parole.ui:135 src/plugins/tray/tray-provider.c:168
+#: data/interfaces/parole.ui:135 src/plugins/tray/tray-provider.c:167
 msgid "_Quit"
 msgstr "_Ieșire"
 
@@ -220,7 +220,7 @@ msgid "Show Playlist"
 msgstr "Afișează lista de redare"
 
 #. Create dialog
-#: data/interfaces/parole.ui:189 src/parole-player.c:2829
+#: data/interfaces/parole.ui:189 src/parole-player.c:2830
 msgid "Go to position"
 msgstr "Mergi la poziție"
 
@@ -264,13 +264,13 @@ msgstr "_Audio"
 msgid "_Audio Track"
 msgstr "Pistă _audio"
 
-#: data/interfaces/parole.ui:316 src/parole-player.c:792
+#: data/interfaces/parole.ui:316 src/parole-player.c:790
 msgid "Empty"
 msgstr "Gol"
 
 #: data/interfaces/parole.ui:334
 msgid "Volume _Up"
-msgstr "Măr_ește volumul:"
+msgstr "Măr_ește volumul"
 
 #: data/interfaces/parole.ui:344
 msgid "Volume _Down"
@@ -284,8 +284,8 @@ msgstr "_Dezactivare sunet"
 msgid "_Video"
 msgstr "_Video"
 
-#: data/interfaces/parole.ui:378 src/parole-player.c:1974
-#: src/parole-player.c:2119
+#: data/interfaces/parole.ui:378 src/parole-player.c:1976
+#: src/parole-player.c:2121
 msgid "_Fullscreen"
 msgstr "_Ecran complet"
 
@@ -294,7 +294,7 @@ msgid "_Aspect Ratio"
 msgstr "Raportul de _aspect"
 
 #: data/interfaces/parole.ui:403 data/interfaces/parole.ui:488
-#: src/parole-player.c:728
+#: src/parole-player.c:726
 msgid "None"
 msgstr "Niciunul"
 
@@ -470,7 +470,7 @@ msgstr "Deschide fișier"
 msgid "Open location"
 msgstr "Deschide locația"
 
-#: data/interfaces/shortcuts.ui:34 src/plugins/tray/tray-provider.c:350
+#: data/interfaces/shortcuts.ui:34 src/plugins/tray/tray-provider.c:357
 msgid "Quit"
 msgstr "Ieșire"
 
@@ -502,7 +502,7 @@ msgstr "Crește volumul"
 msgid "Decrease volume"
 msgstr "Scade volumul"
 
-#: data/interfaces/shortcuts.ui:90 src/parole-player.c:2383
+#: data/interfaces/shortcuts.ui:90 src/parole-player.c:2385
 msgid "Mute"
 msgstr "Dezactivare sunet"
 
@@ -531,11 +531,11 @@ msgstr "Redare"
 msgid "Play/Pause"
 msgstr "Redare/Pauză"
 
-#: data/interfaces/shortcuts.ui:146 src/main.c:245
+#: data/interfaces/shortcuts.ui:146 src/main.c:247
 msgid "Previous track"
 msgstr "Piesa precedentă"
 
-#: data/interfaces/shortcuts.ui:153 src/main.c:243
+#: data/interfaces/shortcuts.ui:153 src/main.c:245
 msgid "Next track"
 msgstr "Piesa următoare"
 
@@ -571,47 +571,47 @@ msgstr "Redă conținutul multimedia"
 msgid "Media;Player;Audio;Video;Music;Playback;Xfce;"
 msgstr "Multimedia;Reproducător;Audio;Video;Muzică;Redare;Xfce;"
 
-#: data/desktop/org.xfce.Parole.desktop.in.in:23 src/parole-player.c:3369
-#: src/plugins/notify/notify-provider.c:178
+#: data/desktop/org.xfce.Parole.desktop.in.in:23 src/parole-player.c:3370
+#: src/plugins/notify/notify-provider.c:176
 msgid "Previous Track"
 msgstr "Melodia precedentă"
 
-#: data/desktop/org.xfce.Parole.desktop.in.in:28 src/parole-player.c:3387
-#: src/plugins/notify/notify-provider.c:190
+#: data/desktop/org.xfce.Parole.desktop.in.in:28 src/parole-player.c:3388
+#: src/plugins/notify/notify-provider.c:188
 msgid "Next Track"
 msgstr "Melodia următoare"
 
-#: data/metainfo/parole.appdata.xml.in:7
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:7
 msgid "Parole"
 msgstr "Parole"
 
-#: data/metainfo/parole.appdata.xml.in:8
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:8
 msgid "Modern and simple media player"
 msgstr "Reproducător multimedia simplu și modern"
 
-#: data/metainfo/parole.appdata.xml.in:12
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:12
 msgid ""
 "Parole is a modern simple media player based on the GStreamer framework and "
 "written to fit well in the Xfce desktop. It is designed with simplicity, "
 "speed and resource usage in mind."
 msgstr "Parole este un reproducător media simplu și modern bazat pe motorul GStreamer și scris pentru a se potrivi bine în mediul grafic de birou Xfce. Acesta este proiectat ținând cont de simplitate, viteză și utilizarea resurselor."
 
-#: data/metainfo/parole.appdata.xml.in:16
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:16
 msgid ""
 "Parole features playback of local media files, including video with "
 "subtitles support, Audio CDs, DVDs, and live streams. Parole is also "
 "extensible via plugins."
 msgstr "Parole permite redarea fișierelor media locale, inclusiv video cu suport pentru subtitrări, CD-uri audio, DVD-uri și fluxuri live. Parole este, de asemenea, extensibil prin intermediul modulelor."
 
-#: data/metainfo/parole.appdata.xml.in:26
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:26
 msgid "Parole playing Big Buck Bunny"
 msgstr "Parole redând Big Buck Bunny"
 
-#: data/metainfo/parole.appdata.xml.in:30
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:30
 msgid "Parole playing a LAS podcast"
 msgstr "Parole redând un podcast LAS"
 
-#: data/metainfo/parole.appdata.xml.in:34
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:34
 msgid "Parole playing a LAS podcast in Mini Mode (0.9+)"
 msgstr "Parole redând un podcast LAS în modul mini (0.9+)"
 
@@ -623,168 +623,170 @@ msgstr "Mesaj"
 msgid "Error"
 msgstr "Eroare"
 
-#: src/gst/parole-gst.c:1087 src/parole-medialist.c:405
+#: src/gst/parole-gst.c:1078 src/parole-medialist.c:404
 #, c-format
 msgid "Track %i"
 msgstr "Pista %i"
 
-#: src/gst/parole-gst.c:1090
+#: src/gst/parole-gst.c:1081
 msgid "Audio CD"
 msgstr "CD audio"
 
-#: src/gst/parole-gst.c:1267
+#: src/gst/parole-gst.c:1258
 msgid "Unable to install missing codecs."
 msgstr "Nu se pot instala codec-urile lipsă."
 
-#: src/gst/parole-gst.c:1270
+#: src/gst/parole-gst.c:1261
 msgid "No available plugin installer was found."
 msgstr "Nu a fost găsit niciun instalator de modul disponibil."
 
-#: src/gst/parole-gst.c:1321
+#: src/gst/parole-gst.c:1312
 msgid "Additional software is required."
 msgstr "Se necesită software suplimentar."
 
-#: src/gst/parole-gst.c:1325
+#: src/gst/parole-gst.c:1316
 msgid "Don't Install"
 msgstr "Nu instala"
 
-#: src/gst/parole-gst.c:1327
+#: src/gst/parole-gst.c:1318
 msgid "Install"
 msgstr "Instalează"
 
-#: src/gst/parole-gst.c:1330
+#: src/gst/parole-gst.c:1321
 msgid "OK"
 msgstr "Ok"
 
-#: src/gst/parole-gst.c:1337
+#: src/gst/parole-gst.c:1328
 #, c-format
 msgid ""
 "Parole needs <b>%s</b> to play this file.\n"
 "It can be installed automatically."
 msgstr "Parole are nevoie de <b>%s</b> pentru a reda acest fișier.\nAcesta poate fi instalat automat."
 
-#: src/gst/parole-gst.c:1340
+#: src/gst/parole-gst.c:1331
 #, c-format
 msgid "Parole needs <b>%s</b> to play this file."
 msgstr "Parole are nevoie de <b>%s</b> pentru a reda acest fișier."
 
-#: src/gst/parole-gst.c:1721
+#: src/gst/parole-gst.c:1712
 msgid "The stream is taking too much time to load"
 msgstr "Încărcarea fluxului durează prea mult timp"
 
-#: src/gst/parole-gst.c:1723
+#: src/gst/parole-gst.c:1714
 msgid "Do you want to continue loading or stop?"
 msgstr "Doriți să continuați încărcarea sau să o opriți?"
 
-#: src/gst/parole-gst.c:1724
+#: src/gst/parole-gst.c:1715
 msgid "Stop"
 msgstr "Stop"
 
-#: src/gst/parole-gst.c:1725
+#: src/gst/parole-gst.c:1716
 msgid "Continue"
 msgstr "Continuă"
 
-#: src/gst/parole-gst.c:1923
+#: src/gst/parole-gst.c:1914
 msgid "GStreamer Error"
 msgstr "Eroare GStreamer"
 
-#: src/gst/parole-gst.c:1924
+#: src/gst/parole-gst.c:1915
 msgid "Parole Media Player cannot start."
 msgstr "Reproducătorul multimedia Parole nu poate fi inițiat."
 
-#: src/gst/parole-gst.c:1949 src/gst/parole-gst.c:1964
-#: src/gst/parole-gst.c:1991
+#: src/gst/parole-gst.c:1941 src/gst/parole-gst.c:1956
+#: src/gst/parole-gst.c:1983
 #, c-format
 msgid "Unable to load \"%s\" plugin, check your GStreamer installation."
 msgstr "Nu s-a putut încărca modulul „%s”, verificați instalarea GStreamer."
 
-#: src/gst/parole-gst.c:2558 src/gst/parole-gst.c:2562
+#: src/gst/parole-gst.c:2545 src/gst/parole-gst.c:2549
 #, c-format
 msgid "Audio Track #%d"
 msgstr "Pista audio nr.%d"
 
-#: src/gst/parole-gst.c:2598 src/gst/parole-gst.c:2602
+#: src/gst/parole-gst.c:2585 src/gst/parole-gst.c:2589
 #, c-format
 msgid "Subtitle #%d"
 msgstr "Subtitlul nr.%d"
 
-#: src/main.c:62
+#. TRANSLATORS: the first %s is the version number, the second %s is the
+#. * project homepage URL and the third %s is the bug tracker URL.
+#: src/main.c:64
 #, c-format
 msgid ""
 "\n"
 "Parole Media Player %s\n"
 "\n"
-"Part of the Xfce Goodies Project\n"
-"https://goodies.xfce.org\n"
+"Part of the Xfce Project\n"
+"%s\n"
 "\n"
 "Licensed under the GNU GPL.\n"
 "\n"
 "Please report bugs to <%s>.\n"
 "\n"
-msgstr "\nReproducător multimedia Parole %s\n\nParte a proiectului Xfce Goodies\nhttps://goodies.xfce.org\n\nLicențiat sub GNU GPL.\n\nVă rugăm să raportați problemele la <%s>.\n"
+msgstr "\nReproducător multimedia Parole %s\n\nParte a proiectului Xfce\n%s\n\nLicențiat sub GNU GPL.\n\nVă rugăm să raportați problemele la <%s>.\n\n"
 
-#: src/main.c:231
+#: src/main.c:233
 msgid "Open a new instance"
 msgstr "Deschide o nouă instanță"
 
-#: src/main.c:233
+#: src/main.c:235
 msgid "Do not load plugins"
 msgstr "Nu încărca modulele"
 
-#: src/main.c:235
+#: src/main.c:237
 msgid "Set Audio-CD/VCD/DVD device path"
 msgstr "Definiți ruta dispozitivului Audio-CD/VCD/DVD"
 
-#: src/main.c:237
+#: src/main.c:239
 msgid "Start in embedded mode"
 msgstr "Pornește în modul încorporat"
 
-#: src/main.c:239
+#: src/main.c:241
 msgid "Start in fullscreen mode"
 msgstr "Pornește în modul de ecran complet"
 
-#: src/main.c:241
+#: src/main.c:243
 msgid "Play or pause if already playing"
 msgstr "Redă sau pune pauză dacă redă deja"
 
-#: src/main.c:247
+#: src/main.c:249
 msgid "Raise volume"
 msgstr "Crește volumul"
 
-#: src/main.c:249
+#: src/main.c:251
 msgid "Lower volume"
 msgstr "Redu volumul"
 
-#: src/main.c:251
+#: src/main.c:253
 msgid "Mute volume"
 msgstr "Dezactivează sunetul"
 
-#: src/main.c:253
+#: src/main.c:255
 msgid "Unmute (restore) volume"
 msgstr "Activează sunetul (restaurează volumul)"
 
-#: src/main.c:255
+#: src/main.c:257
 msgid "Add files to playlist"
 msgstr "Adaugă fișiere la lista de redare"
 
-#: src/main.c:257
+#: src/main.c:259
 msgid "Print version information and exit"
 msgstr "Afișează informațiile despre versiune și iese"
 
-#: src/main.c:261
+#: src/main.c:263
 msgid "Media to play"
 msgstr "Mediu pentru redare"
 
-#: src/main.c:285
+#: src/main.c:287
 msgid "[FILES...] - Play movies and songs"
 msgstr "[FIȘIERE...] - Redă filme și melodii"
 
-#: src/main.c:296
+#: src/main.c:298
 #, c-format
 msgid "Type %s --help to list all available command line options\n"
 msgstr "Tastați «%s --help» pentru a lista toate opțiunile disponibile în linia de comandă\n"
 
-#: src/main.c:313
+#: src/main.c:320
 msgid "Parole is already running, use -i to open a new instance\n"
 msgstr "Parole rulează deja, utilizați opțiunea „-i” pentru a deschide o nouă instanță\n"
 
@@ -814,22 +816,22 @@ msgstr "Un reproducător multimedia simplu și modern pentru mediul grafic de bi
 
 #: src/parole-about.c:76
 msgid "translator-credits"
-msgstr "Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2024"
+msgstr "Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2024, 2026"
 
 #: src/parole-about.c:79
 msgid "Visit Parole website"
 msgstr "Vizitați situl web Parole"
 
-#: src/parole-disc.c:102
+#: src/parole-disc.c:98
 msgid "Play Disc"
 msgstr "Redă discul"
 
 #: src/parole-mediachooser.c:230 src/parole-medialist.c:848
-#: src/parole-player.c:997
+#: src/parole-player.c:993
 msgid "All files"
 msgstr "Toate fișierele"
 
-#: src/parole-medialist.c:253 src/parole-medialist.c:1617
+#: src/parole-medialist.c:251 src/parole-medialist.c:1610
 #, c-format
 msgid "Playlist (%i item)"
 msgid_plural "Playlist (%i items)"
@@ -837,7 +839,7 @@ msgstr[0] "Lista de redare (%i element)"
 msgstr[1] "Lista de redare (%i elemente)"
 msgstr[2] "Lista de redare (%i de elemente)"
 
-#: src/parole-medialist.c:255 src/parole-medialist.c:1619
+#: src/parole-medialist.c:253 src/parole-medialist.c:1613
 #, c-format
 msgid "Playlist (%i chapter)"
 msgid_plural "Playlist (%i chapters)"
@@ -845,7 +847,7 @@ msgstr[0] "Lista de redare (%i capitol)"
 msgstr[1] "Liste de redare (%i capitole)"
 msgstr[2] "Liste de redare (%i de capitole)"
 
-#: src/parole-medialist.c:419 src/parole-player.c:708
+#: src/parole-medialist.c:418 src/parole-player.c:706
 #, c-format
 msgid "Chapter %i"
 msgstr "Capitolul %i"
@@ -870,8 +872,8 @@ msgstr "Vă rugăm să alegeți un format de listă de redare acceptat"
 msgid "Unknown"
 msgstr "Necunoscut"
 
-#: src/parole-medialist.c:831 src/parole-player.c:968 src/parole-player.c:1159
-#: src/parole-player.c:2832 src/plugins/tray/tray-provider.c:344
+#: src/parole-medialist.c:831 src/parole-player.c:964 src/parole-player.c:1153
+#: src/parole-player.c:2833 src/plugins/tray/tray-provider.c:351
 msgid "Cancel"
 msgstr "Anulați"
 
@@ -905,141 +907,141 @@ msgid "Open Containing Folder"
 msgstr "Deschide dosarul container"
 
 #. Build the FileChooser dialog for subtitle selection.
-#: src/parole-player.c:962
+#: src/parole-player.c:958
 msgid "Select Subtitle File"
 msgstr "Selectați fișierul de subtitrare"
 
-#: src/parole-player.c:969
+#: src/parole-player.c:965
 msgid "Open"
 msgstr "Deschide"
 
-#: src/parole-player.c:985
+#: src/parole-player.c:981
 msgid "Subtitle Files"
 msgstr "Fișiere de subtitrare"
 
-#: src/parole-player.c:1155 src/parole-player.c:1163
+#: src/parole-player.c:1147 src/parole-player.c:1154
 msgid "Clear Recent Items"
 msgstr "Ștergeți elementele recente"
 
-#: src/parole-player.c:1157
+#: src/parole-player.c:1151
 msgid ""
 "Are you sure you wish to clear your recent items history?  This cannot be "
 "undone."
 msgstr "Sunteți sigur că doriți să ștergeți istoricul elementelor recente?  Această operație nu poate fi anulată."
 
-#: src/parole-player.c:1253 src/parole-player.c:1373
+#: src/parole-player.c:1244 src/parole-player.c:1365
 msgid "Media stream is not seekable"
 msgstr "Fluxul media nu poate fi explorat (nu se poate căuta în el)"
 
-#: src/parole-player.c:1263
+#: src/parole-player.c:1254
 msgid "Play"
 msgstr "Redare"
 
-#: src/parole-player.c:1266
+#: src/parole-player.c:1257
 msgid "Pause"
 msgstr "Pauză"
 
-#: src/parole-player.c:1707
+#: src/parole-player.c:1697
 msgid "GStreamer backend error"
 msgstr "Eroare a motorului GStreamer"
 
-#: src/parole-player.c:1791
+#: src/parole-player.c:1793
 msgid "Unknown Song"
 msgstr "Melodie necunoscută"
 
-#: src/parole-player.c:1802 src/parole-player.c:1808 src/parole-player.c:1816
+#: src/parole-player.c:1804 src/parole-player.c:1810 src/parole-player.c:1818
 msgid "on"
 msgstr "pe"
 
-#: src/parole-player.c:1816 src/plugins/notify/notify-provider.c:130
+#: src/parole-player.c:1818 src/plugins/notify/notify-provider.c:128
 msgid "Unknown Album"
 msgstr "Album necunoscut"
 
-#: src/parole-player.c:1827 src/parole-player.c:1834
+#: src/parole-player.c:1828 src/parole-player.c:1835
 msgid "by"
 msgstr "de"
 
-#: src/parole-player.c:1834 src/plugins/notify/notify-provider.c:132
+#: src/parole-player.c:1835 src/plugins/notify/notify-provider.c:130
 msgid "Unknown Artist"
 msgstr "Artist necunoscut"
 
-#: src/parole-player.c:1869
+#: src/parole-player.c:1872
 msgid "Buffering"
 msgstr "Se preîncarcă"
 
-#: src/parole-player.c:1975 src/parole-player.c:3404
+#: src/parole-player.c:1977 src/parole-player.c:3405
 msgid "Fullscreen"
 msgstr "Ecran complet"
 
-#: src/parole-player.c:1983
+#: src/parole-player.c:1985
 msgid "Leave _Fullscreen"
 msgstr "Iese din modul de ecran _complet"
 
-#: src/parole-player.c:1984
+#: src/parole-player.c:1986
 msgid "Leave Fullscreen"
 msgstr "Ieșire din modul de ecran complet"
 
 #. Play menu item
 #. * Play pause
-#: src/parole-player.c:2081 src/plugins/tray/tray-provider.c:119
+#: src/parole-player.c:2083 src/plugins/tray/tray-provider.c:118
 msgid "_Pause"
 msgstr "_Pauză"
 
-#: src/parole-player.c:2081 src/plugins/tray/tray-provider.c:119
+#: src/parole-player.c:2083 src/plugins/tray/tray-provider.c:118
 msgid "_Play"
 msgstr "_Redare"
 
 #. * Previous item in playlist.
-#: src/parole-player.c:2097
+#: src/parole-player.c:2099
 msgid "_Previous"
 msgstr "Înain_te"
 
 #. * Next item in playlist.
-#: src/parole-player.c:2108
+#: src/parole-player.c:2110
 msgid "_Next"
 msgstr "Î_napoi"
 
 #. * Un/Full screen
-#: src/parole-player.c:2119
+#: src/parole-player.c:2121
 msgid "_Leave Fullscreen"
 msgstr "_Iese din modul de ecran complet"
 
 #. * Un/Hide menubar
-#: src/parole-player.c:2134
+#: src/parole-player.c:2136
 msgid "Show menubar"
 msgstr "Afișează bara de meniu"
 
-#: src/parole-player.c:2151
+#: src/parole-player.c:2153
 msgid "Mini Mode"
 msgstr "Modul mini"
 
-#: src/parole-player.c:2386
+#: src/parole-player.c:2388
 msgid "Unmute"
 msgstr "Activează sunetul"
 
-#: src/parole-player.c:2803
+#: src/parole-player.c:2804
 msgid "Unable to open default web browser"
 msgstr "Nu se poate deschide navigatorul web implicit"
 
-#: src/parole-player.c:2805
+#: src/parole-player.c:2806
 msgid ""
 "Please go to https://docs.xfce.org/apps/parole/bugs to report your bug."
 msgstr "Vă rugăm să accesați https://docs.xfce.org/apps/parole/bugs pentru a raporta problema dumneavoastră."
 
-#: src/parole-player.c:2833
+#: src/parole-player.c:2834
 msgid "Go"
 msgstr "Navigare"
 
 #. Clear Recent Menu Item
-#: src/parole-player.c:3261
+#: src/parole-player.c:3262
 msgid "_Clear recent items..."
 msgstr "_Șterge elementele recente..."
 
-#: src/parole-player.c:3572
+#: src/parole-player.c:3573
 msgid "Audio Track:"
 msgstr "Pista audio:"
 
-#: src/parole-player.c:3591
+#: src/parole-player.c:3592
 msgid "Subtitles:"
 msgstr "Subtitrare:"
 
@@ -1204,13 +1206,13 @@ msgstr "Vietnameză"
 msgid "MPRIS2"
 msgstr "MPRIS2"
 
+#: src/plugins/notify/notify-provider.c:133
 #: src/plugins/notify/notify-provider.c:135
-#: src/plugins/notify/notify-provider.c:137
 msgid "<i>on</i>"
 msgstr "<i>pe</i>"
 
+#: src/plugins/notify/notify-provider.c:133
 #: src/plugins/notify/notify-provider.c:135
-#: src/plugins/notify/notify-provider.c:137
 msgid "<i>by</i>"
 msgstr "<i>de</i>"
 
@@ -1223,40 +1225,40 @@ msgid "Tray icon"
 msgstr "Pictograma din tava sistemului"
 
 #. * Previous Track
-#: src/plugins/tray/tray-provider.c:128
+#: src/plugins/tray/tray-provider.c:127
 msgid "P_revious Track"
 msgstr "Pista ante_rioară"
 
 #. * Next Track
-#: src/plugins/tray/tray-provider.c:137
+#: src/plugins/tray/tray-provider.c:136
 msgid "_Next Track"
 msgstr "Pista ur_mătoare"
 
 #. * Open
-#: src/plugins/tray/tray-provider.c:153
+#: src/plugins/tray/tray-provider.c:152
 msgid "_Open"
 msgstr "_Deschide"
 
-#: src/plugins/tray/tray-provider.c:254
+#: src/plugins/tray/tray-provider.c:260
 msgid "Tray icon plugin"
 msgstr "Modulul pictogramei din tava sistemului"
 
-#: src/plugins/tray/tray-provider.c:264
+#: src/plugins/tray/tray-provider.c:270
 msgid "Always minimize to tray when window is closed"
 msgstr "Minimizează întotdeauna în tava sistemului atunci când fereastra este închisă"
 
-#: src/plugins/tray/tray-provider.c:332
+#: src/plugins/tray/tray-provider.c:337
 msgid "Are you sure you want to quit?"
 msgstr "Sunteți sigur că vreți să ieșiți?"
 
-#: src/plugins/tray/tray-provider.c:335
+#: src/plugins/tray/tray-provider.c:342
 msgid "Parole can be minimized to the system tray instead."
 msgstr "În schimb, Parole poate fi minimizat în tava sistemului."
 
-#: src/plugins/tray/tray-provider.c:338
+#: src/plugins/tray/tray-provider.c:345
 msgid "Minimize to tray"
 msgstr "Minimizare în tava sistemului"
 
-#: src/plugins/tray/tray-provider.c:359
+#: src/plugins/tray/tray-provider.c:366
 msgid "Remember my choice"
 msgstr "Reține alegerea mea"
