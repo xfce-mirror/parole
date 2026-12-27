@@ -1,0 +1,1259 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-apps.parole package.
+# 
+# Translators:
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce Apps\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-12-25 12:56+0100\n"
+"PO-Revision-Date: 2013-07-03 18:28+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Latin (http://app.transifex.com/xfce/xfce-apps/language/la/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: la\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/interfaces/mediachooser.ui:23
+msgid "Open Media Files"
+msgstr "Aperī plicās multimediōrum"
+
+#: data/interfaces/open-location.ui:23
+msgid "Open Network Location"
+msgstr "Aperī locum retis"
+
+#: data/interfaces/open-location.ui:65 src/parole-open-location.c:187
+msgid "Clear History"
+msgstr "Pūrgā historiam"
+
+#: data/interfaces/parole-settings.ui:28
+msgid "Automatic"
+msgstr "Sponte"
+
+#: data/interfaces/parole-settings.ui:32
+msgid "X Window System (X11/XShm/Xv)"
+msgstr "Systēma fenestrārum X (X11/XShm/Xv)"
+
+#: data/interfaces/parole-settings.ui:36
+msgid "X Window System (No Xv)"
+msgstr "Systēma fenestrārum X (sine Xv)"
+
+#: data/interfaces/parole-settings.ui:42
+msgid "Parole Preferences"
+msgstr "Optiōnēs Parole"
+
+#. Add a close button to the Infobar
+#: data/interfaces/parole-settings.ui:62 data/interfaces/plugins.ui:43
+#: src/parole-player.c:3598 src/plugins/tray/tray-provider.c:263
+msgid "Close"
+msgstr "Claude"
+
+#: data/interfaces/parole-settings.ui:121
+msgid "Disable screensaver when playing movies"
+msgstr "Impedī servātōrem scrīniī dum pelliculae reprōdūcuntur"
+
+#: data/interfaces/parole-settings.ui:148
+msgid "<b>Screensaver</b>"
+msgstr "<b>Servātor scrīniī</b>"
+
+#: data/interfaces/parole-settings.ui:189
+msgid "Show visual effects when an audio file is played"
+msgstr "Ostende effectūs vīsuālēs dum plica sonī reprōdūcitur"
+
+#: data/interfaces/parole-settings.ui:224
+msgid "Visualization type:"
+msgstr "Genus effectūs vīsuālis:"
+
+#: data/interfaces/parole-settings.ui:266
+msgid "<b>Audio Visualization</b>"
+msgstr "<b>Effectūs vīsuālēs sonī</b>"
+
+#: data/interfaces/parole-settings.ui:300
+msgid "Enable keyboard multimedia keys"
+msgstr "Permitte clāvēs multimediōrum"
+
+#: data/interfaces/parole-settings.ui:327
+msgid "<b>Keyboard</b>"
+msgstr "<b>Clāviātūra</b>"
+
+#: data/interfaces/parole-settings.ui:344 data/interfaces/shortcuts.ui:15
+msgid "General"
+msgstr "Generālia"
+
+#: data/interfaces/parole-settings.ui:446
+msgid "Please restart Parole for this change to take effect."
+msgstr "Quaesō, Parole iterum incipe ut haec mūtātiō valeat."
+
+#: data/interfaces/parole-settings.ui:482
+msgid "<b>Video Output</b>"
+msgstr "<b>Ēgressus vīsuālis</b>"
+
+#: data/interfaces/parole-settings.ui:521
+msgid "Brightness:"
+msgstr "Clāritās:"
+
+#: data/interfaces/parole-settings.ui:533
+msgid "Contrast:"
+msgstr "Contrāstus:"
+
+#: data/interfaces/parole-settings.ui:545
+msgid "Hue:"
+msgstr "Tonus colōris:"
+
+#: data/interfaces/parole-settings.ui:557
+msgid "Saturation:"
+msgstr "Saturātiō:"
+
+#: data/interfaces/parole-settings.ui:627
+msgid "Reset to defaults"
+msgstr "Restitue praedēsignāta"
+
+#: data/interfaces/parole-settings.ui:655
+msgid "<b>Color Balance</b>"
+msgstr "<b>Aequilībrium colōrum</b>"
+
+#: data/interfaces/parole-settings.ui:675
+msgid "Display"
+msgstr "Scrīnium"
+
+#: data/interfaces/parole-settings.ui:710
+msgid "Always replace playlist with opened files"
+msgstr "Semper pōne plicās apertās in locum indicis reprōductiōnis"
+
+#: data/interfaces/parole-settings.ui:722
+msgid "Check and remove duplicate media entries"
+msgstr "Investīgā et removē rēs duplicātās multimediōrum"
+
+#: data/interfaces/parole-settings.ui:734
+msgid "Start playing opened files"
+msgstr "Incipe reprōdūcere plicās apertās"
+
+#: data/interfaces/parole-settings.ui:746 data/interfaces/playlist.ui:234
+msgid "Remember playlist"
+msgstr "Mementō indicis reprōductiōnis"
+
+#: data/interfaces/parole-settings.ui:801
+msgid "<b>Playlist Preferences</b>"
+msgstr "<b>Optiōnēs indicis reprōductiōnis</b>"
+
+#: data/interfaces/parole-settings.ui:814 data/interfaces/playlist.ui:43
+#: data/interfaces/shortcuts.ui:99 src/parole-medialist.c:790
+#: src/parole-medialist.c:841 src/parole-player.c:3224
+msgid "Playlist"
+msgstr "Index reprōductiōnis"
+
+#: data/interfaces/parole-settings.ui:854
+msgid "Automatically show subtitles when playing movie file"
+msgstr "Sponte ostende subtitulōs dum pellicula reprōdūcitur"
+
+#: data/interfaces/parole-settings.ui:892
+msgid "Font:"
+msgstr "Typus:"
+
+#: data/interfaces/parole-settings.ui:904
+msgid "Encoding:"
+msgstr "Cōdificātiō:"
+
+#: data/interfaces/parole-settings.ui:953
+msgid "<b>Subtitle Preferences</b>"
+msgstr "<b>Optiōnēs subtitulōrum</b>"
+
+#: data/interfaces/parole-settings.ui:966
+msgid "Subtitles"
+msgstr "Subtitulī"
+
+#: data/interfaces/parole.ui:40 data/desktop/org.xfce.Parole.desktop.in.in:3
+#: src/parole-about.c:75 src/parole-player.c:586 src/parole-player.c:1409
+#: src/parole-player.c:1790 src/plugins/mpris2/mpris2-provider.c:185
+msgid "Parole Media Player"
+msgstr "Parole — reprōductōrium multimediōrum"
+
+#: data/interfaces/parole.ui:63
+msgid "_Media"
+msgstr "_Multimedia"
+
+#: data/interfaces/parole.ui:73
+msgid "_Open..."
+msgstr "_Aperī..."
+
+#: data/interfaces/parole.ui:83
+msgid "Open _Location..."
+msgstr "Aperī _locum..."
+
+#: data/interfaces/parole.ui:93
+msgid "Open _Recent"
+msgstr "Aperī plicās _nūper apertās"
+
+#: data/interfaces/parole.ui:107
+msgid "_Save Playlist..."
+msgstr "_Servā indicem reprōductiōnis..."
+
+#: data/interfaces/parole.ui:122 src/parole-disc.c:97 src/parole-disc.c:131
+msgid "Insert Disc"
+msgstr "Īnsere discum"
+
+#. * Exit
+#: data/interfaces/parole.ui:135 src/plugins/tray/tray-provider.c:167
+msgid "_Quit"
+msgstr "_Exī"
+
+#: data/interfaces/parole.ui:149
+msgid "_Playback"
+msgstr "_Reprōductiō"
+
+#: data/interfaces/parole.ui:159
+msgid "_Repeat"
+msgstr "_Iterā"
+
+#: data/interfaces/parole.ui:167
+msgid "_Shuffle"
+msgstr "_Misce"
+
+#: data/interfaces/parole.ui:181 data/interfaces/parole.ui:962
+msgid "Show Playlist"
+msgstr "Ostende indicem reprōductiōnis"
+
+#. Create dialog
+#: data/interfaces/parole.ui:189 src/parole-player.c:2830
+msgid "Go to position"
+msgstr "Ī ad locum temporis"
+
+#: data/interfaces/parole.ui:201
+msgid "_DVD"
+msgstr "_DVD"
+
+#: data/interfaces/parole.ui:211
+msgid "_DVD Menu"
+msgstr "Index _DVD"
+
+#: data/interfaces/parole.ui:220
+msgid "_Title Menu"
+msgstr "Index _titulī"
+
+#: data/interfaces/parole.ui:229
+msgid "_Subpicture Menu"
+msgstr "Index _subtitulōrum"
+
+#: data/interfaces/parole.ui:238
+msgid "_Audio Menu"
+msgstr "Index s_onī"
+
+#: data/interfaces/parole.ui:247
+msgid "A_ngle Menu"
+msgstr "Index _angulōrum"
+
+#: data/interfaces/parole.ui:262
+msgid "_Chapters"
+msgstr "_Capitula"
+
+#: data/interfaces/parole.ui:272
+msgid "_Chapter Menu"
+msgstr "Index _capitulōrum"
+
+#: data/interfaces/parole.ui:295
+msgid "_Audio"
+msgstr "_Sonus"
+
+#: data/interfaces/parole.ui:305
+msgid "_Audio Track"
+msgstr "_Trāctus sonī"
+
+#: data/interfaces/parole.ui:316 src/parole-player.c:790
+msgid "Empty"
+msgstr "Vacuum"
+
+#: data/interfaces/parole.ui:334
+msgid "Volume _Up"
+msgstr "_Auge sonum"
+
+#: data/interfaces/parole.ui:344
+msgid "Volume _Down"
+msgstr "_Minue sonum"
+
+#: data/interfaces/parole.ui:354
+msgid "_Mute"
+msgstr "_Silentium impōne"
+
+#: data/interfaces/parole.ui:368
+msgid "_Video"
+msgstr "_Pellicula"
+
+#: data/interfaces/parole.ui:378 src/parole-player.c:1976
+#: src/parole-player.c:2121
+msgid "_Fullscreen"
+msgstr "_Plēnum scrīnium"
+
+#: data/interfaces/parole.ui:393
+msgid "_Aspect Ratio"
+msgstr "P_roportiō"
+
+#: data/interfaces/parole.ui:403 data/interfaces/parole.ui:488
+#: src/parole-player.c:726
+msgid "None"
+msgstr "Nūllum"
+
+#: data/interfaces/parole.ui:413
+msgid "Auto"
+msgstr "Sponte"
+
+#: data/interfaces/parole.ui:424
+msgid "Square"
+msgstr "Quadrāta"
+
+#: data/interfaces/parole.ui:435
+msgid "4:3 (TV)"
+msgstr "IV:III (TV)"
+
+#: data/interfaces/parole.ui:446
+msgid "16:9 (Widescreen)"
+msgstr "XVI:IX (Scrīnium lātum)"
+
+#: data/interfaces/parole.ui:457
+msgid "20:9 (DVB)"
+msgstr "XX:IX (DVB)"
+
+#: data/interfaces/parole.ui:478
+msgid "_Subtitles"
+msgstr "_Subtitulī"
+
+#: data/interfaces/parole.ui:504
+msgid "Select Text Subtitles..."
+msgstr "Sēlige plicam subtitulōrum..."
+
+#: data/interfaces/parole.ui:526
+msgid "_Tools"
+msgstr "_Īnstrūmenta"
+
+#: data/interfaces/parole.ui:536
+msgid "P_lugins"
+msgstr "_Īnserta"
+
+#: data/interfaces/parole.ui:544
+msgid "_Preferences"
+msgstr "_Optiōnēs"
+
+#: data/interfaces/parole.ui:557
+msgid "_Help"
+msgstr "Au_xilium"
+
+#: data/interfaces/parole.ui:567
+msgid "_Report a Bug..."
+msgstr "_Nūntiā mendum..."
+
+#: data/interfaces/parole.ui:575
+msgid "_Keyboard Shortcuts"
+msgstr "_Compendia clāviātūrae"
+
+#: data/interfaces/parole.ui:585
+msgid "Display Parole user manual"
+msgstr "Ostende librum ūsōris Parole"
+
+#: data/interfaces/parole.ui:586
+msgid "_Contents"
+msgstr "_Contenta"
+
+#: data/interfaces/parole.ui:595
+msgid "_About"
+msgstr "_Dē"
+
+#: data/interfaces/parole.ui:696
+msgid "<span color='#F4F4F4'><b><big>Unknown Song</big></b></span>"
+msgstr "<span color='#F4F4F4'><b><big>Carmen ignōtum</big></b></span>"
+
+#: data/interfaces/parole.ui:712
+msgid ""
+"<big><span color='#BBBBBB'><i>on</i></span> <span color='#F4F4F4'>Unknown "
+"Album</span></big>"
+msgstr "<big><span color='#BBBBBB'><i>in</i></span> <span color='#F4F4F4'>albō ignōtō</span></big>"
+
+#: data/interfaces/parole.ui:728
+msgid ""
+"<big><span color='#BBBBBB'><i>by</i></span> <span color='#F4F4F4'>Unknown "
+"Artist</span></big>"
+msgstr "<big><span color='#BBBBBB'><i>ab</i></span> <span color='#F4F4F4'>artifice ignōtō</span></big>"
+
+#: data/interfaces/parole.ui:833 data/interfaces/parole.ui:892
+msgid "0:00"
+msgstr "0:00"
+
+#: data/interfaces/parole.ui:847
+msgid "Buffering (0%)"
+msgstr "Praeonerātur (0%)"
+
+#: data/interfaces/parole.ui:879
+msgid "/"
+msgstr "/"
+
+#: data/interfaces/playlist.ui:75
+msgid "Disc Playlist"
+msgstr "Index reprōductiōnis discī"
+
+#: data/interfaces/playlist.ui:99
+msgid "Add to playlist..."
+msgstr "Adde ad indicem reprōductiōnis..."
+
+#: data/interfaces/playlist.ui:100
+msgid "Add"
+msgstr "Adde"
+
+#: data/interfaces/playlist.ui:115
+msgid "Remove selected media"
+msgstr "Removē multimedia sēlēcta"
+
+#: data/interfaces/playlist.ui:116
+msgid "Remove"
+msgstr "Removē"
+
+#: data/interfaces/playlist.ui:131
+msgid "Clear playlist"
+msgstr "Pūrgā indicem reprōductiōnis"
+
+#: data/interfaces/playlist.ui:132 data/interfaces/playlist.ui:248
+msgid "Clear"
+msgstr "Pūrgā"
+
+#: data/interfaces/playlist.ui:146 data/interfaces/playlist.ui:147
+msgid "Repeat"
+msgstr "Iterā"
+
+#: data/interfaces/playlist.ui:160 data/interfaces/playlist.ui:161
+msgid "Shuffle"
+msgstr "Misce"
+
+#: data/interfaces/playlist.ui:174 data/interfaces/playlist.ui:175
+msgid "Move Up"
+msgstr "Movē sūrsum"
+
+#: data/interfaces/playlist.ui:189 data/interfaces/playlist.ui:190
+msgid "Move Down"
+msgstr "Movē deorsum"
+
+#: data/interfaces/playlist.ui:218
+msgid "Replace playlist when opening files"
+msgstr "Pōne plicās apertās in locum indicis reprōductiōnis"
+
+#: data/interfaces/playlist.ui:226
+msgid "Play opened files"
+msgstr "Reprōdūc plicās apertās"
+
+#: data/interfaces/plugins.ui:20
+msgid "Parole Plugins"
+msgstr "Īnserta Parole"
+
+#: data/interfaces/plugins.ui:100
+msgid "Plugin"
+msgstr "Īnsertum"
+
+#: data/interfaces/plugins.ui:133
+msgid "Preferences"
+msgstr "Optiōnēs"
+
+#: data/interfaces/plugins.ui:146
+msgid "About"
+msgstr "Dē"
+
+#: data/interfaces/save-playlist.ui:34
+msgid "Save Playlist as..."
+msgstr "Servā indicem reprōductiōnis sub aliō nōmine..."
+
+#: data/interfaces/shortcuts.ui:20
+msgid "Open file"
+msgstr "Aperī plicam"
+
+#: data/interfaces/shortcuts.ui:27
+msgid "Open location"
+msgstr "Aperī locum"
+
+#: data/interfaces/shortcuts.ui:34 src/plugins/tray/tray-provider.c:357
+msgid "Quit"
+msgstr "Exī"
+
+#: data/interfaces/shortcuts.ui:43
+msgid "View"
+msgstr "Aspectus"
+
+#: data/interfaces/shortcuts.ui:48
+msgid "Toggle fullscreen"
+msgstr "Alternā modum plēnī scrīniī"
+
+#: data/interfaces/shortcuts.ui:55
+msgid "Exit fullscreen"
+msgstr "Exī ex modō plēnī scrīniī"
+
+#: data/interfaces/shortcuts.ui:62
+msgid "Toggle menubar"
+msgstr "Ostende aut cēlā saeptum indicum"
+
+#: data/interfaces/shortcuts.ui:71
+msgid "Volume"
+msgstr "Volūmen"
+
+#: data/interfaces/shortcuts.ui:76
+msgid "Increase volume"
+msgstr "Auge sonum"
+
+#: data/interfaces/shortcuts.ui:83
+msgid "Decrease volume"
+msgstr "Minue sonum"
+
+#: data/interfaces/shortcuts.ui:90 src/parole-player.c:2385
+msgid "Mute"
+msgstr "Silentium impōne"
+
+#: data/interfaces/shortcuts.ui:104
+msgid "Toggle playlist"
+msgstr "Ostende aut cēlā indicem reprōductiōnis"
+
+#: data/interfaces/shortcuts.ui:111
+msgid "Select previous item"
+msgstr "Sēlige priōrem rem"
+
+#: data/interfaces/shortcuts.ui:118
+msgid "Select next item"
+msgstr "Sēlige proximam rem"
+
+#: data/interfaces/shortcuts.ui:125
+msgid "Remove selected item"
+msgstr "Removē rem sēlēctam"
+
+#: data/interfaces/shortcuts.ui:134
+msgid "Playback"
+msgstr "Reprōductiō"
+
+#: data/interfaces/shortcuts.ui:139
+#: data/desktop/org.xfce.Parole.desktop.in.in:18
+msgid "Play/Pause"
+msgstr "Reprōdūc/Intermitte"
+
+#: data/interfaces/shortcuts.ui:146 src/main.c:247
+msgid "Previous track"
+msgstr "Rēs prior"
+
+#: data/interfaces/shortcuts.ui:153 src/main.c:245
+msgid "Next track"
+msgstr "Rēs sequēns"
+
+#: data/interfaces/shortcuts.ui:160
+msgid "Go back 10 seconds"
+msgstr "Redī decem secundās"
+
+#: data/interfaces/shortcuts.ui:167
+msgid "Go forward 10 seconds"
+msgstr "Prōcēde decem secundās"
+
+#: data/interfaces/shortcuts.ui:174
+msgid "Go back 1 minute"
+msgstr "Redī ūnam minūtam"
+
+#: data/interfaces/shortcuts.ui:181
+msgid "Go forward 1 minute"
+msgstr "Prōcēde ūnam minūtam"
+
+#: data/interfaces/shortcuts.ui:188
+msgid "Go back 10 minutes"
+msgstr "Redī decem minūtās"
+
+#: data/interfaces/shortcuts.ui:195
+msgid "Go forward 10 minutes"
+msgstr "Prōcēde decem minūtās"
+
+#: data/desktop/org.xfce.Parole.desktop.in.in:4
+msgid "Play your media"
+msgstr "Reprōdūc multimedia tua"
+
+#: data/desktop/org.xfce.Parole.desktop.in.in:11
+msgid "Media;Player;Audio;Video;Music;Playback;Xfce;"
+msgstr "Multimedia;Reprōductōrium;Sonus;Pellicula;Mūsica;Reprōductiō;Xfce;"
+
+#: data/desktop/org.xfce.Parole.desktop.in.in:23 src/parole-player.c:3370
+#: src/plugins/notify/notify-provider.c:176
+msgid "Previous Track"
+msgstr "Rēs prior"
+
+#: data/desktop/org.xfce.Parole.desktop.in.in:28 src/parole-player.c:3388
+#: src/plugins/notify/notify-provider.c:188
+msgid "Next Track"
+msgstr "Rēs sequēns"
+
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:7
+msgid "Parole"
+msgstr "Parole"
+
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:8
+msgid "Modern and simple media player"
+msgstr "Reprōductōrium multimediōrum modernum et simplex"
+
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:12
+msgid ""
+"Parole is a modern simple media player based on the GStreamer framework and "
+"written to fit well in the Xfce desktop. It is designed with simplicity, "
+"speed and resource usage in mind."
+msgstr "Parole est reprōductōrium multimediōrum modernum et simplex, quod GStreamer adhibet et mēnsae Xfce bene convenit. Ita scrīptum est ut simplex et celere sit paucīsque opibus ūtātur."
+
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:16
+msgid ""
+"Parole features playback of local media files, including video with "
+"subtitles support, Audio CDs, DVDs, and live streams. Parole is also "
+"extensible via plugins."
+msgstr "Parole plicās locālēs multimediōrum (etiam pelliculās cum subtitulīs), CD sonī, DVD et fluxūs vīvōs reprōdūcere potest. Parole etiam per īnserta amplificārī potest."
+
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:26
+msgid "Parole playing Big Buck Bunny"
+msgstr "Parole pelliculam \"Big Buck Bunny\" reprōdūcēns"
+
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:30
+msgid "Parole playing a LAS podcast"
+msgstr "Parole acroāma LAS reprōdūcēns"
+
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:34
+msgid "Parole playing a LAS podcast in Mini Mode (0.9+)"
+msgstr "Parole acroāma LAS in modō minimō reprōdūcēns (0.9+)"
+
+#: src/common/parole-common.c:79
+msgid "Message"
+msgstr "Nūntium"
+
+#: src/common/parole-common.c:83
+msgid "Error"
+msgstr "Error"
+
+#: src/gst/parole-gst.c:1078 src/parole-medialist.c:404
+#, c-format
+msgid "Track %i"
+msgstr "Trāctus %i"
+
+#: src/gst/parole-gst.c:1081
+msgid "Audio CD"
+msgstr "CD sonī"
+
+#: src/gst/parole-gst.c:1258
+msgid "Unable to install missing codecs."
+msgstr "Modulī ad data cōdificanda et dēcōdificanda quī dēsunt īnstallārī nōn possunt."
+
+#: src/gst/parole-gst.c:1261
+msgid "No available plugin installer was found."
+msgstr "Nūllum programma ad īnserta īnstallanda inventum est."
+
+#: src/gst/parole-gst.c:1312
+msgid "Additional software is required."
+msgstr "Plūra programmata requīruntur."
+
+#: src/gst/parole-gst.c:1316
+msgid "Don't Install"
+msgstr "Nōlī īnstallāre"
+
+#: src/gst/parole-gst.c:1318
+msgid "Install"
+msgstr "Īnstallā"
+
+#: src/gst/parole-gst.c:1321
+msgid "OK"
+msgstr "Satis"
+
+#: src/gst/parole-gst.c:1328
+#, c-format
+msgid ""
+"Parole needs <b>%s</b> to play this file.\n"
+"It can be installed automatically."
+msgstr "Parole <b>%s</b> requīrit ut hanc plicam reprōdūcat.\nSponte īnstallārī potest."
+
+#: src/gst/parole-gst.c:1331
+#, c-format
+msgid "Parole needs <b>%s</b> to play this file."
+msgstr "Parole <b>%s</b> requīrit ut hanc plicam reprōdūcat."
+
+#: src/gst/parole-gst.c:1712
+msgid "The stream is taking too much time to load"
+msgstr "Fluxus nimis tardē legitur"
+
+#: src/gst/parole-gst.c:1714
+msgid "Do you want to continue loading or stop?"
+msgstr "Vīsne legere pergere an sistere?"
+
+#: src/gst/parole-gst.c:1715
+msgid "Stop"
+msgstr "Siste"
+
+#: src/gst/parole-gst.c:1716
+msgid "Continue"
+msgstr "Perge"
+
+#: src/gst/parole-gst.c:1914
+msgid "GStreamer Error"
+msgstr "Error GStreamer"
+
+#: src/gst/parole-gst.c:1915
+msgid "Parole Media Player cannot start."
+msgstr "Parole, reprōductōrium multimediōrum, incipere nōn potest."
+
+#: src/gst/parole-gst.c:1941 src/gst/parole-gst.c:1956
+#: src/gst/parole-gst.c:1983
+#, c-format
+msgid "Unable to load \"%s\" plugin, check your GStreamer installation."
+msgstr "Īnsertum \"%s\" legī nōn potuit; īnstallātiōnem GStreamer inspice."
+
+#: src/gst/parole-gst.c:2545 src/gst/parole-gst.c:2549
+#, c-format
+msgid "Audio Track #%d"
+msgstr "Trāctus sonī #%d"
+
+#: src/gst/parole-gst.c:2585 src/gst/parole-gst.c:2589
+#, c-format
+msgid "Subtitle #%d"
+msgstr "Subtitulus #%d"
+
+#. TRANSLATORS: the first %s is the version number, the second %s is the
+#. * project homepage URL and the third %s is the bug tracker URL.
+#: src/main.c:64
+#, c-format
+msgid ""
+"\n"
+"Parole Media Player %s\n"
+"\n"
+"Part of the Xfce Project\n"
+"%s\n"
+"\n"
+"Licensed under the GNU GPL.\n"
+"\n"
+"Please report bugs to <%s>.\n"
+"\n"
+msgstr "\nParole — reprōductōrium multimediōrum %s\n\nPars operis Xfce\n%s\n\nSub licentiā GNU GPL dēditum.\n\nQuaesō, menda ad <%s> nūntiā.\n\n"
+
+#: src/main.c:233
+msgid "Open a new instance"
+msgstr "Aperī novum processum"
+
+#: src/main.c:235
+msgid "Do not load plugins"
+msgstr "Nōlī legere īnserta"
+
+#: src/main.c:237
+msgid "Set Audio-CD/VCD/DVD device path"
+msgstr "Cōnstitue iter apparātūs CD sonī/VCD/DVD"
+
+#: src/main.c:239
+msgid "Start in embedded mode"
+msgstr "Incipe in modō īnsertō"
+
+#: src/main.c:241
+msgid "Start in fullscreen mode"
+msgstr "Incipe in modō plēnī scrīniī"
+
+#: src/main.c:243
+msgid "Play or pause if already playing"
+msgstr "Reprōdūc aut intermitte, sī iam reprōdūcitur"
+
+#: src/main.c:249
+msgid "Raise volume"
+msgstr "Auge sonum"
+
+#: src/main.c:251
+msgid "Lower volume"
+msgstr "Minue sonum"
+
+#: src/main.c:253
+msgid "Mute volume"
+msgstr "Silentium impōne"
+
+#: src/main.c:255
+msgid "Unmute (restore) volume"
+msgstr "Silentium tolle"
+
+#: src/main.c:257
+msgid "Add files to playlist"
+msgstr "Adde plicās ad indicem reprōductiōnis"
+
+#: src/main.c:259
+msgid "Print version information and exit"
+msgstr "Ostende īnfōrmātiōnem dē versiōne et exī"
+
+#: src/main.c:263
+msgid "Media to play"
+msgstr "Multimedia reprōdūcenda"
+
+#: src/main.c:287
+msgid "[FILES...] - Play movies and songs"
+msgstr "[PLICAE...] - Reprōdūc pelliculās et carmina"
+
+#: src/main.c:298
+#, c-format
+msgid "Type %s --help to list all available command line options\n"
+msgstr "Scrībe %s --help ut indicem omnium optiōnum līneae iussōrum videās\n"
+
+#: src/main.c:320
+msgid "Parole is already running, use -i to open a new instance\n"
+msgstr "Parole iam currit; adhibē -i ut novum processum aperiās\n"
+
+#: src/misc/parole-filters.c:62
+msgid "Audio"
+msgstr "Sonus"
+
+#: src/misc/parole-filters.c:87
+msgid "Video"
+msgstr "Pellicula"
+
+#: src/misc/parole-filters.c:111 src/misc/parole-filters.c:138
+msgid "Audio and video"
+msgstr "Sonus et pellicula"
+
+#: src/misc/parole-filters.c:165 src/misc/parole-filters.c:189
+msgid "All supported files"
+msgstr "Omnēs plicae sustentātae"
+
+#: src/misc/parole-filters.c:213
+msgid "Playlist files"
+msgstr "Plicae indicis reprōductiōnis"
+
+#: src/parole-about.c:70
+msgid "A modern simple media player for the Xfce Desktop Environment."
+msgstr "Reprōductōrium multimediōrum modernum et simplex prō ambitū mēnsae Xfce."
+
+#: src/parole-about.c:76
+msgid "translator-credits"
+msgstr "Richard Neville <aslanmane@protonmail.com> MMXXVI"
+
+#: src/parole-about.c:79
+msgid "Visit Parole website"
+msgstr "Vīsitā situm interretiālem Parole"
+
+#: src/parole-disc.c:98
+msgid "Play Disc"
+msgstr "Reprōdūc discum"
+
+#: src/parole-mediachooser.c:230 src/parole-medialist.c:848
+#: src/parole-player.c:993
+msgid "All files"
+msgstr "Omnēs plicae"
+
+#: src/parole-medialist.c:251 src/parole-medialist.c:1610
+#, c-format
+msgid "Playlist (%i item)"
+msgid_plural "Playlist (%i items)"
+msgstr[0] "Index reprōductiōnis (%i rēs)"
+msgstr[1] "Index reprōductiōnis (%i rēs)"
+
+#: src/parole-medialist.c:253 src/parole-medialist.c:1613
+#, c-format
+msgid "Playlist (%i chapter)"
+msgid_plural "Playlist (%i chapters)"
+msgstr[0] "Index reprōductiōnis (%i capitulum)"
+msgstr[1] "Index reprōductiōnis (%i capitula)"
+
+#: src/parole-medialist.c:418 src/parole-player.c:706
+#, c-format
+msgid "Chapter %i"
+msgstr "Capitulum %i"
+
+#: src/parole-medialist.c:679
+msgid "Permission denied"
+msgstr "Nōn licet"
+
+#: src/parole-medialist.c:681
+msgid "Error saving playlist file"
+msgstr "Error dum plica indicis reprōductiōnis servātur"
+
+#: src/parole-medialist.c:691
+msgid "Unknown playlist format"
+msgstr "Forma indicis reprōductiōnis ignōta est"
+
+#: src/parole-medialist.c:692
+msgid "Please choose a supported playlist format"
+msgstr "Quaesō, sēlige formam indicis reprōductiōnis sustentātam"
+
+#: src/parole-medialist.c:738 src/parole-plugins-manager.c:357
+msgid "Unknown"
+msgstr "Ignōtum"
+
+#: src/parole-medialist.c:831 src/parole-player.c:964 src/parole-player.c:1153
+#: src/parole-player.c:2833 src/plugins/tray/tray-provider.c:351
+msgid "Cancel"
+msgstr "Rescinde"
+
+#: src/parole-medialist.c:832
+msgid "Save"
+msgstr "Servā"
+
+#: src/parole-medialist.c:853
+#, c-format
+msgid "M3U Playlist (%s)"
+msgstr "Index reprōductiōnis M3U (%s)"
+
+#: src/parole-medialist.c:863
+#, c-format
+msgid "PLS Playlist (%s)"
+msgstr "Index reprōductiōnis PLS (%s)"
+
+#: src/parole-medialist.c:873
+#, c-format
+msgid "Advanced Stream Redirector (%s)"
+msgstr "Redirector fluxūs prōvectus (%s)"
+
+#: src/parole-medialist.c:883
+#, c-format
+msgid "Shareable Playlist (%s)"
+msgstr "Index reprōductiōnis commūnicābilis (%s)"
+
+#. Clear
+#: src/parole-medialist.c:1268
+msgid "Open Containing Folder"
+msgstr "Aperī directōrium ubi plica est"
+
+#. Build the FileChooser dialog for subtitle selection.
+#: src/parole-player.c:958
+msgid "Select Subtitle File"
+msgstr "Sēlige plicam subtitulōrum"
+
+#: src/parole-player.c:965
+msgid "Open"
+msgstr "Aperī"
+
+#: src/parole-player.c:981
+msgid "Subtitle Files"
+msgstr "Plicae subtitulōrum"
+
+#: src/parole-player.c:1147 src/parole-player.c:1154
+msgid "Clear Recent Items"
+msgstr "Pūrgā rēs nūper adhibitās"
+
+#: src/parole-player.c:1151
+msgid ""
+"Are you sure you wish to clear your recent items history?  This cannot be "
+"undone."
+msgstr "Certusne es? Vīsne historiam rērum nūper adhibitārum pūrgāre? Haec āctiō revocārī nōn potest."
+
+#: src/parole-player.c:1244 src/parole-player.c:1365
+msgid "Media stream is not seekable"
+msgstr "In hōc fluxū multimediōrum ad aliud tempus trānsīre nōn potes."
+
+#: src/parole-player.c:1254
+msgid "Play"
+msgstr "Reprōdūc"
+
+#: src/parole-player.c:1257
+msgid "Pause"
+msgstr "Intermitte"
+
+#: src/parole-player.c:1697
+msgid "GStreamer backend error"
+msgstr "Error in parte internā GStreamer"
+
+#: src/parole-player.c:1793
+msgid "Unknown Song"
+msgstr "Carmen ignōtum"
+
+#: src/parole-player.c:1804 src/parole-player.c:1810 src/parole-player.c:1818
+msgid "on"
+msgstr "in"
+
+#: src/parole-player.c:1818 src/plugins/notify/notify-provider.c:128
+msgid "Unknown Album"
+msgstr "Albō ignōtō"
+
+#: src/parole-player.c:1828 src/parole-player.c:1835
+msgid "by"
+msgstr "ab"
+
+#: src/parole-player.c:1835 src/plugins/notify/notify-provider.c:130
+msgid "Unknown Artist"
+msgstr "Artifice ignōtō"
+
+#: src/parole-player.c:1872
+msgid "Buffering"
+msgstr "Praeonerātur"
+
+#: src/parole-player.c:1977 src/parole-player.c:3405
+msgid "Fullscreen"
+msgstr "Plēnum scrīnium"
+
+#: src/parole-player.c:1985
+msgid "Leave _Fullscreen"
+msgstr "Exī ex modō _plēnī scrīniī"
+
+#: src/parole-player.c:1986
+msgid "Leave Fullscreen"
+msgstr "Exī ex modō plēnī scrīniī"
+
+#. Play menu item
+#. * Play pause
+#: src/parole-player.c:2083 src/plugins/tray/tray-provider.c:118
+msgid "_Pause"
+msgstr "_Intermitte"
+
+#: src/parole-player.c:2083 src/plugins/tray/tray-provider.c:118
+msgid "_Play"
+msgstr "_Reprōdūc"
+
+#. * Previous item in playlist.
+#: src/parole-player.c:2099
+msgid "_Previous"
+msgstr "Rēs _prior"
+
+#. * Next item in playlist.
+#: src/parole-player.c:2110
+msgid "_Next"
+msgstr "Rēs _sequēns"
+
+#. * Un/Full screen
+#: src/parole-player.c:2121
+msgid "_Leave Fullscreen"
+msgstr "Exī ex modō _plēnī scrīniī"
+
+#. * Un/Hide menubar
+#: src/parole-player.c:2136
+msgid "Show menubar"
+msgstr "Ostende saeptum indicum"
+
+#: src/parole-player.c:2153
+msgid "Mini Mode"
+msgstr "Modus minimus"
+
+#: src/parole-player.c:2388
+msgid "Unmute"
+msgstr "Silentium tolle"
+
+#: src/parole-player.c:2804
+msgid "Unable to open default web browser"
+msgstr "Nāvigātrum interretiāle praedēsignātum aperīrī nōn potuit"
+
+#: src/parole-player.c:2806
+msgid ""
+"Please go to https://docs.xfce.org/apps/parole/bugs to report your bug."
+msgstr "Quaesō, ī ad https://docs.xfce.org/apps/parole/bugs ut mendum nūntiēs."
+
+#: src/parole-player.c:2834
+msgid "Go"
+msgstr "Ī"
+
+#. Clear Recent Menu Item
+#: src/parole-player.c:3262
+msgid "_Clear recent items..."
+msgstr "_Pūrgā rēs nūper adhibitās..."
+
+#: src/parole-player.c:3573
+msgid "Audio Track:"
+msgstr "Trāctus sonī:"
+
+#: src/parole-player.c:3592
+msgid "Subtitles:"
+msgstr "Subtitulī:"
+
+#: src/parole-plugins-manager.c:282
+msgid "Plugin failed to load"
+msgstr "Īnsertum legī nōn potuit"
+
+#: src/parole-plugins-manager.c:283
+msgid "Please check your installation"
+msgstr "Quaesō, īnstallātiōnem tuam inspice"
+
+#: src/parole-plugins-manager.c:394
+msgid "No installed plugins found on this system"
+msgstr "Nūlla īnserta īnstallāta in hōc systēmate inventa sunt"
+
+#: src/parole-plugins-manager.c:395
+msgid "Please check your installation."
+msgstr "Quaesō, īnstallātiōnem tuam inspice."
+
+#: src/parole-subtitle-encoding.c:158
+msgid "Current Locale"
+msgstr "Cōnfigūrātiō regiōnālis praesēns"
+
+#: src/parole-subtitle-encoding.c:161 src/parole-subtitle-encoding.c:163
+#: src/parole-subtitle-encoding.c:165 src/parole-subtitle-encoding.c:167
+msgid "Arabic"
+msgstr "Arabica"
+
+#: src/parole-subtitle-encoding.c:170
+msgid "Armenian"
+msgstr "Armeniaca"
+
+#: src/parole-subtitle-encoding.c:173 src/parole-subtitle-encoding.c:175
+#: src/parole-subtitle-encoding.c:177
+msgid "Baltic"
+msgstr "Baltica"
+
+#: src/parole-subtitle-encoding.c:180
+msgid "Celtic"
+msgstr "Celtica"
+
+#: src/parole-subtitle-encoding.c:183 src/parole-subtitle-encoding.c:185
+#: src/parole-subtitle-encoding.c:187 src/parole-subtitle-encoding.c:189
+msgid "Central European"
+msgstr "Eurōpaea centrālis"
+
+#: src/parole-subtitle-encoding.c:192 src/parole-subtitle-encoding.c:194
+#: src/parole-subtitle-encoding.c:196 src/parole-subtitle-encoding.c:198
+msgid "Chinese Simplified"
+msgstr "Sīnica simplificāta"
+
+#: src/parole-subtitle-encoding.c:201 src/parole-subtitle-encoding.c:203
+#: src/parole-subtitle-encoding.c:205
+msgid "Chinese Traditional"
+msgstr "Sīnica trāditiōnālis"
+
+#: src/parole-subtitle-encoding.c:208
+msgid "Croatian"
+msgstr "Croata"
+
+#: src/parole-subtitle-encoding.c:211 src/parole-subtitle-encoding.c:213
+#: src/parole-subtitle-encoding.c:215 src/parole-subtitle-encoding.c:217
+#: src/parole-subtitle-encoding.c:219 src/parole-subtitle-encoding.c:221
+msgid "Cyrillic"
+msgstr "Cyrillica"
+
+#: src/parole-subtitle-encoding.c:224
+msgid "Cyrillic/Russian"
+msgstr "Cyrillica/Russica"
+
+#: src/parole-subtitle-encoding.c:227 src/parole-subtitle-encoding.c:229
+msgid "Cyrillic/Ukrainian"
+msgstr "Cyrillica/Ucrainica"
+
+#: src/parole-subtitle-encoding.c:232
+msgid "Georgian"
+msgstr "Geōrgiāna"
+
+#: src/parole-subtitle-encoding.c:235 src/parole-subtitle-encoding.c:237
+#: src/parole-subtitle-encoding.c:239
+msgid "Greek"
+msgstr "Graeca"
+
+#: src/parole-subtitle-encoding.c:242
+msgid "Gujarati"
+msgstr "Gujarātī"
+
+#: src/parole-subtitle-encoding.c:245
+msgid "Gurmukhi"
+msgstr "Gurmukhī"
+
+#: src/parole-subtitle-encoding.c:248 src/parole-subtitle-encoding.c:250
+#: src/parole-subtitle-encoding.c:252 src/parole-subtitle-encoding.c:254
+msgid "Hebrew"
+msgstr "Hebraica"
+
+#: src/parole-subtitle-encoding.c:257
+msgid "Hebrew Visual"
+msgstr "Hebraica Vīsuālis"
+
+#: src/parole-subtitle-encoding.c:260
+msgid "Hindi"
+msgstr "Hindica"
+
+#: src/parole-subtitle-encoding.c:263
+msgid "Icelandic"
+msgstr "Īslandica"
+
+#: src/parole-subtitle-encoding.c:266 src/parole-subtitle-encoding.c:268
+#: src/parole-subtitle-encoding.c:270
+msgid "Japanese"
+msgstr "Iapōnica"
+
+#: src/parole-subtitle-encoding.c:273 src/parole-subtitle-encoding.c:275
+#: src/parole-subtitle-encoding.c:277 src/parole-subtitle-encoding.c:279
+msgid "Korean"
+msgstr "Coreāna"
+
+#: src/parole-subtitle-encoding.c:282
+msgid "Nordic"
+msgstr "Septentriōnālis"
+
+#: src/parole-subtitle-encoding.c:285
+msgid "Persian"
+msgstr "Persica"
+
+#: src/parole-subtitle-encoding.c:288 src/parole-subtitle-encoding.c:290
+msgid "Romanian"
+msgstr "Dacorōmānica"
+
+#: src/parole-subtitle-encoding.c:293
+msgid "South European"
+msgstr "Eurōpaea merīdiōnālis"
+
+#: src/parole-subtitle-encoding.c:296
+msgid "Thai"
+msgstr "Thailandiēnsis"
+
+#: src/parole-subtitle-encoding.c:299 src/parole-subtitle-encoding.c:301
+#: src/parole-subtitle-encoding.c:303 src/parole-subtitle-encoding.c:305
+msgid "Turkish"
+msgstr "Turcica"
+
+#: src/parole-subtitle-encoding.c:308 src/parole-subtitle-encoding.c:310
+#: src/parole-subtitle-encoding.c:312 src/parole-subtitle-encoding.c:314
+#: src/parole-subtitle-encoding.c:316
+msgid "Unicode"
+msgstr "Unicode"
+
+#: src/parole-subtitle-encoding.c:319 src/parole-subtitle-encoding.c:321
+#: src/parole-subtitle-encoding.c:323 src/parole-subtitle-encoding.c:325
+#: src/parole-subtitle-encoding.c:327
+msgid "Western"
+msgstr "Occidentālis"
+
+#: src/parole-subtitle-encoding.c:330 src/parole-subtitle-encoding.c:332
+#: src/parole-subtitle-encoding.c:334
+msgid "Vietnamese"
+msgstr "Vietnamiēnsis"
+
+#: src/plugins/mpris2/mpris2.desktop.in:4
+msgid "MPRIS2"
+msgstr "MPRIS2"
+
+#: src/plugins/notify/notify-provider.c:133
+#: src/plugins/notify/notify-provider.c:135
+msgid "<i>on</i>"
+msgstr "<i>in</i>"
+
+#: src/plugins/notify/notify-provider.c:133
+#: src/plugins/notify/notify-provider.c:135
+msgid "<i>by</i>"
+msgstr "<i>ab</i>"
+
+#: src/plugins/notify/notify.desktop.in:4
+msgid "Notify"
+msgstr "Nūntiā"
+
+#: src/plugins/tray/system-tray.desktop.in:4
+msgid "Tray icon"
+msgstr "Īcōn āreae nūntiōrum"
+
+#. * Previous Track
+#: src/plugins/tray/tray-provider.c:127
+msgid "P_revious Track"
+msgstr "Rēs _prior"
+
+#. * Next Track
+#: src/plugins/tray/tray-provider.c:136
+msgid "_Next Track"
+msgstr "Rēs _sequēns"
+
+#. * Open
+#: src/plugins/tray/tray-provider.c:152
+msgid "_Open"
+msgstr "_Aperī"
+
+#: src/plugins/tray/tray-provider.c:260
+msgid "Tray icon plugin"
+msgstr "Īnsertum īconis āreae nūntiōrum"
+
+#: src/plugins/tray/tray-provider.c:270
+msgid "Always minimize to tray when window is closed"
+msgstr "Semper redūce Parole ad āream nūntiōrum cum fenestra clauditur"
+
+#: src/plugins/tray/tray-provider.c:337
+msgid "Are you sure you want to quit?"
+msgstr "Certusne es? Vīsne exīre?"
+
+#: src/plugins/tray/tray-provider.c:342
+msgid "Parole can be minimized to the system tray instead."
+msgstr "Parole potius ad āream nūntiōrum redūcī potest."
+
+#: src/plugins/tray/tray-provider.c:345
+msgid "Minimize to tray"
+msgstr "Redūce ad āream nūntiōrum"
+
+#: src/plugins/tray/tray-provider.c:366
+msgid "Remember my choice"
+msgstr "Mementō ēlēctiōnis meae"
