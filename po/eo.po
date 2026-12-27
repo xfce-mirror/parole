@@ -1,0 +1,1262 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-apps.parole package.
+# 
+# Translators:
+# Iris Ilexiris <iris.ilexiris@gmail.com>, 2017
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
+# Robin van der Vliet <info@robinvandervliet.com>, 2016
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce Apps\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-12-25 12:56+0100\n"
+"PO-Revision-Date: 2013-07-03 18:28+0000\n"
+"Last-Translator: Robin van der Vliet <info@robinvandervliet.com>, 2016\n"
+"Language-Team: Esperanto (http://app.transifex.com/xfce/xfce-apps/language/eo/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: eo\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/interfaces/mediachooser.ui:23
+msgid "Open Media Files"
+msgstr "Malfermi aŭdvidajn dosierojn"
+
+#: data/interfaces/open-location.ui:23
+msgid "Open Network Location"
+msgstr "Malfermi retan lokon"
+
+#: data/interfaces/open-location.ui:65 src/parole-open-location.c:187
+msgid "Clear History"
+msgstr "Viŝi historion"
+
+#: data/interfaces/parole-settings.ui:28
+msgid "Automatic"
+msgstr "Aŭtomata"
+
+#: data/interfaces/parole-settings.ui:32
+msgid "X Window System (X11/XShm/Xv)"
+msgstr "X-fenestrosistemo (X11/XShm/Xv)"
+
+#: data/interfaces/parole-settings.ui:36
+msgid "X Window System (No Xv)"
+msgstr "X-fenestrosistemo (sen Xv)"
+
+#: data/interfaces/parole-settings.ui:42
+msgid "Parole Preferences"
+msgstr "Agordoj de Parole"
+
+#. Add a close button to the Infobar
+#: data/interfaces/parole-settings.ui:62 data/interfaces/plugins.ui:43
+#: src/parole-player.c:3598 src/plugins/tray/tray-provider.c:263
+msgid "Close"
+msgstr "Fermi"
+
+#: data/interfaces/parole-settings.ui:121
+msgid "Disable screensaver when playing movies"
+msgstr "Malŝalti la ekrankurtenon dum ludado de filmoj"
+
+#: data/interfaces/parole-settings.ui:148
+msgid "<b>Screensaver</b>"
+msgstr "<b>Ekrankurteno</b>"
+
+#: data/interfaces/parole-settings.ui:189
+msgid "Show visual effects when an audio file is played"
+msgstr "Montri vidajn efektojn dum ludado de sondosiero"
+
+#: data/interfaces/parole-settings.ui:224
+msgid "Visualization type:"
+msgstr "Tipo de vidigo:"
+
+#: data/interfaces/parole-settings.ui:266
+msgid "<b>Audio Visualization</b>"
+msgstr "<b>Vidigo de sono</b>"
+
+#: data/interfaces/parole-settings.ui:300
+msgid "Enable keyboard multimedia keys"
+msgstr "Ŝalti aŭdvidajn klavojn de la klavaro"
+
+#: data/interfaces/parole-settings.ui:327
+msgid "<b>Keyboard</b>"
+msgstr "<b>Klavaro</b>"
+
+#: data/interfaces/parole-settings.ui:344 data/interfaces/shortcuts.ui:15
+msgid "General"
+msgstr "Ĝenerala"
+
+#: data/interfaces/parole-settings.ui:446
+msgid "Please restart Parole for this change to take effect."
+msgstr "Bonvolu restartigi Parole, por ke ĉi tiu ŝanĝo efiku."
+
+#: data/interfaces/parole-settings.ui:482
+msgid "<b>Video Output</b>"
+msgstr "<b>Videoeligo</b>"
+
+#: data/interfaces/parole-settings.ui:521
+msgid "Brightness:"
+msgstr "Heleco:"
+
+#: data/interfaces/parole-settings.ui:533
+msgid "Contrast:"
+msgstr "Kontrasto:"
+
+#: data/interfaces/parole-settings.ui:545
+msgid "Hue:"
+msgstr "Nuanco:"
+
+#: data/interfaces/parole-settings.ui:557
+msgid "Saturation:"
+msgstr "Satureco:"
+
+#: data/interfaces/parole-settings.ui:627
+msgid "Reset to defaults"
+msgstr "Restarigi al defaŭltoj"
+
+#: data/interfaces/parole-settings.ui:655
+msgid "<b>Color Balance</b>"
+msgstr "<b>Kolora ekvilibro</b>"
+
+#: data/interfaces/parole-settings.ui:675
+msgid "Display"
+msgstr "Montrado"
+
+#: data/interfaces/parole-settings.ui:710
+msgid "Always replace playlist with opened files"
+msgstr "Ĉiam anstataŭigi la ludliston per malfermitaj dosieroj"
+
+#: data/interfaces/parole-settings.ui:722
+msgid "Check and remove duplicate media entries"
+msgstr "Kontroli kaj forigi duoblajn erojn"
+
+#: data/interfaces/parole-settings.ui:734
+msgid "Start playing opened files"
+msgstr "Komenci ludi malfermitajn dosierojn"
+
+#: data/interfaces/parole-settings.ui:746 data/interfaces/playlist.ui:234
+msgid "Remember playlist"
+msgstr "Memori la ludliston"
+
+#: data/interfaces/parole-settings.ui:801
+msgid "<b>Playlist Preferences</b>"
+msgstr "<b>Agordoj de ludlisto</b>"
+
+#: data/interfaces/parole-settings.ui:814 data/interfaces/playlist.ui:43
+#: data/interfaces/shortcuts.ui:99 src/parole-medialist.c:790
+#: src/parole-medialist.c:841 src/parole-player.c:3224
+msgid "Playlist"
+msgstr "Ludlisto"
+
+#: data/interfaces/parole-settings.ui:854
+msgid "Automatically show subtitles when playing movie file"
+msgstr "Aŭtomate montri subtekstojn dum ludado de filmo"
+
+#: data/interfaces/parole-settings.ui:892
+msgid "Font:"
+msgstr "Tiparo:"
+
+#: data/interfaces/parole-settings.ui:904
+msgid "Encoding:"
+msgstr "Kodoprezento:"
+
+#: data/interfaces/parole-settings.ui:953
+msgid "<b>Subtitle Preferences</b>"
+msgstr "<b>Agordoj de subtekstoj</b>"
+
+#: data/interfaces/parole-settings.ui:966
+msgid "Subtitles"
+msgstr "Subtekstoj"
+
+#: data/interfaces/parole.ui:40 data/desktop/org.xfce.Parole.desktop.in.in:3
+#: src/parole-about.c:75 src/parole-player.c:586 src/parole-player.c:1409
+#: src/parole-player.c:1790 src/plugins/mpris2/mpris2-provider.c:185
+msgid "Parole Media Player"
+msgstr "Aŭdvidaĵludilo Parole"
+
+#: data/interfaces/parole.ui:63
+msgid "_Media"
+msgstr "A_ŭdvidaĵoj"
+
+#: data/interfaces/parole.ui:73
+msgid "_Open..."
+msgstr "_Malfermi..."
+
+#: data/interfaces/parole.ui:83
+msgid "Open _Location..."
+msgstr "Malfermi _lokon..."
+
+#: data/interfaces/parole.ui:93
+msgid "Open _Recent"
+msgstr "Malfermi lastat_empan"
+
+#: data/interfaces/parole.ui:107
+msgid "_Save Playlist..."
+msgstr "_Konservi ludliston..."
+
+#: data/interfaces/parole.ui:122 src/parole-disc.c:97 src/parole-disc.c:131
+msgid "Insert Disc"
+msgstr "Enmeti diskon"
+
+#. * Exit
+#: data/interfaces/parole.ui:135 src/plugins/tray/tray-provider.c:167
+msgid "_Quit"
+msgstr "_Eliri"
+
+#: data/interfaces/parole.ui:149
+msgid "_Playback"
+msgstr "_Ludado"
+
+#: data/interfaces/parole.ui:159
+msgid "_Repeat"
+msgstr "_Ripeti"
+
+#: data/interfaces/parole.ui:167
+msgid "_Shuffle"
+msgstr "_Hazarda ordo"
+
+#: data/interfaces/parole.ui:181 data/interfaces/parole.ui:962
+msgid "Show Playlist"
+msgstr "Montri ludliston"
+
+#. Create dialog
+#: data/interfaces/parole.ui:189 src/parole-player.c:2830
+msgid "Go to position"
+msgstr "Iri al pozicio"
+
+#: data/interfaces/parole.ui:201
+msgid "_DVD"
+msgstr "_DVD"
+
+#: data/interfaces/parole.ui:211
+msgid "_DVD Menu"
+msgstr "_DVD-menuo"
+
+#: data/interfaces/parole.ui:220
+msgid "_Title Menu"
+msgstr "_Titola menuo"
+
+#: data/interfaces/parole.ui:229
+msgid "_Subpicture Menu"
+msgstr "_Subbilda menuo"
+
+#: data/interfaces/parole.ui:238
+msgid "_Audio Menu"
+msgstr "S_ona menuo"
+
+#: data/interfaces/parole.ui:247
+msgid "A_ngle Menu"
+msgstr "A_ngula menuo"
+
+#: data/interfaces/parole.ui:262
+msgid "_Chapters"
+msgstr "Ĉ_apitroj"
+
+#: data/interfaces/parole.ui:272
+msgid "_Chapter Menu"
+msgstr "Ĉa_pitra menuo"
+
+#: data/interfaces/parole.ui:295
+msgid "_Audio"
+msgstr "_Sono"
+
+#: data/interfaces/parole.ui:305
+msgid "_Audio Track"
+msgstr "Sontr_ako"
+
+#: data/interfaces/parole.ui:316 src/parole-player.c:790
+msgid "Empty"
+msgstr "Malplena"
+
+#: data/interfaces/parole.ui:334
+msgid "Volume _Up"
+msgstr "Pl_i laŭte"
+
+#: data/interfaces/parole.ui:344
+msgid "Volume _Down"
+msgstr "_Malpli laŭte"
+
+#: data/interfaces/parole.ui:354
+msgid "_Mute"
+msgstr "_Silentigi"
+
+#: data/interfaces/parole.ui:368
+msgid "_Video"
+msgstr "_Video"
+
+#: data/interfaces/parole.ui:378 src/parole-player.c:1976
+#: src/parole-player.c:2121
+msgid "_Fullscreen"
+msgstr "_Tutekrana"
+
+#: data/interfaces/parole.ui:393
+msgid "_Aspect Ratio"
+msgstr "_Bildformato"
+
+#: data/interfaces/parole.ui:403 data/interfaces/parole.ui:488
+#: src/parole-player.c:726
+msgid "None"
+msgstr "Nenia"
+
+#: data/interfaces/parole.ui:413
+msgid "Auto"
+msgstr "Aŭtomata"
+
+#: data/interfaces/parole.ui:424
+msgid "Square"
+msgstr "Kvadrata"
+
+#: data/interfaces/parole.ui:435
+msgid "4:3 (TV)"
+msgstr "4:3 (televido)"
+
+#: data/interfaces/parole.ui:446
+msgid "16:9 (Widescreen)"
+msgstr "16:9 (larĝekrana)"
+
+#: data/interfaces/parole.ui:457
+msgid "20:9 (DVB)"
+msgstr "20:9 (DVB)"
+
+#: data/interfaces/parole.ui:478
+msgid "_Subtitles"
+msgstr "S_ubtekstoj"
+
+#: data/interfaces/parole.ui:504
+msgid "Select Text Subtitles..."
+msgstr "Elekti tekstajn subtekstojn..."
+
+#: data/interfaces/parole.ui:526
+msgid "_Tools"
+msgstr "_Iloj"
+
+#: data/interfaces/parole.ui:536
+msgid "P_lugins"
+msgstr "_Kromprogramoj"
+
+#: data/interfaces/parole.ui:544
+msgid "_Preferences"
+msgstr "_Agordoj"
+
+#: data/interfaces/parole.ui:557
+msgid "_Help"
+msgstr "_Helpo"
+
+#: data/interfaces/parole.ui:567
+msgid "_Report a Bug..."
+msgstr "_Raporti cimon..."
+
+#: data/interfaces/parole.ui:575
+msgid "_Keyboard Shortcuts"
+msgstr "_Fulmoklavoj"
+
+#: data/interfaces/parole.ui:585
+msgid "Display Parole user manual"
+msgstr "Montri la manlibron de Parole"
+
+#: data/interfaces/parole.ui:586
+msgid "_Contents"
+msgstr "_Enhavo"
+
+#: data/interfaces/parole.ui:595
+msgid "_About"
+msgstr "_Pri"
+
+#: data/interfaces/parole.ui:696
+msgid "<span color='#F4F4F4'><b><big>Unknown Song</big></b></span>"
+msgstr "<span color='#F4F4F4'><b><big>Nekonata kanto</big></b></span>"
+
+#: data/interfaces/parole.ui:712
+msgid ""
+"<big><span color='#BBBBBB'><i>on</i></span> <span color='#F4F4F4'>Unknown "
+"Album</span></big>"
+msgstr "<big><span color='#BBBBBB'><i>en</i></span> <span color='#F4F4F4'>Nekonata albumo</span></big>"
+
+#: data/interfaces/parole.ui:728
+msgid ""
+"<big><span color='#BBBBBB'><i>by</i></span> <span color='#F4F4F4'>Unknown "
+"Artist</span></big>"
+msgstr "<big><span color='#BBBBBB'><i>de</i></span> <span color='#F4F4F4'>Nekonata artisto</span></big>"
+
+#: data/interfaces/parole.ui:833 data/interfaces/parole.ui:892
+msgid "0:00"
+msgstr "0:00"
+
+#: data/interfaces/parole.ui:847
+msgid "Buffering (0%)"
+msgstr "Bufrado (0%)"
+
+#: data/interfaces/parole.ui:879
+msgid "/"
+msgstr "/"
+
+#: data/interfaces/playlist.ui:75
+msgid "Disc Playlist"
+msgstr "Ludlisto de disko"
+
+#: data/interfaces/playlist.ui:99
+msgid "Add to playlist..."
+msgstr "Aldoni al ludlisto..."
+
+#: data/interfaces/playlist.ui:100
+msgid "Add"
+msgstr "Aldoni"
+
+#: data/interfaces/playlist.ui:115
+msgid "Remove selected media"
+msgstr "Forigi la elektitajn aŭdvidaĵojn"
+
+#: data/interfaces/playlist.ui:116
+msgid "Remove"
+msgstr "Forigi"
+
+#: data/interfaces/playlist.ui:131
+msgid "Clear playlist"
+msgstr "Viŝi ludliston"
+
+#: data/interfaces/playlist.ui:132 data/interfaces/playlist.ui:248
+msgid "Clear"
+msgstr "Viŝi"
+
+#: data/interfaces/playlist.ui:146 data/interfaces/playlist.ui:147
+msgid "Repeat"
+msgstr "Ripeti"
+
+#: data/interfaces/playlist.ui:160 data/interfaces/playlist.ui:161
+msgid "Shuffle"
+msgstr "Hazarda ordo"
+
+#: data/interfaces/playlist.ui:174 data/interfaces/playlist.ui:175
+msgid "Move Up"
+msgstr "Movi supren"
+
+#: data/interfaces/playlist.ui:189 data/interfaces/playlist.ui:190
+msgid "Move Down"
+msgstr "Movi malsupren"
+
+#: data/interfaces/playlist.ui:218
+msgid "Replace playlist when opening files"
+msgstr "Anstataŭigi la ludliston ĉe malfermo de dosieroj"
+
+#: data/interfaces/playlist.ui:226
+msgid "Play opened files"
+msgstr "Ludi malfermitajn dosierojn"
+
+#: data/interfaces/plugins.ui:20
+msgid "Parole Plugins"
+msgstr "Kromprogramoj de Parole"
+
+#: data/interfaces/plugins.ui:100
+msgid "Plugin"
+msgstr "Kromprogramo"
+
+#: data/interfaces/plugins.ui:133
+msgid "Preferences"
+msgstr "Agordoj"
+
+#: data/interfaces/plugins.ui:146
+msgid "About"
+msgstr "Pri"
+
+#: data/interfaces/save-playlist.ui:34
+msgid "Save Playlist as..."
+msgstr "Konservi ludliston kiel..."
+
+#: data/interfaces/shortcuts.ui:20
+msgid "Open file"
+msgstr "Malfermi dosieron"
+
+#: data/interfaces/shortcuts.ui:27
+msgid "Open location"
+msgstr "Malfermi lokon"
+
+#: data/interfaces/shortcuts.ui:34 src/plugins/tray/tray-provider.c:357
+msgid "Quit"
+msgstr "Eliri"
+
+#: data/interfaces/shortcuts.ui:43
+msgid "View"
+msgstr "Vido"
+
+#: data/interfaces/shortcuts.ui:48
+msgid "Toggle fullscreen"
+msgstr "Baskuligi plenekranon"
+
+#: data/interfaces/shortcuts.ui:55
+msgid "Exit fullscreen"
+msgstr "Forlasi plenekranon"
+
+#: data/interfaces/shortcuts.ui:62
+msgid "Toggle menubar"
+msgstr "Baskuligi menubreton"
+
+#: data/interfaces/shortcuts.ui:71
+msgid "Volume"
+msgstr "Laŭteco"
+
+#: data/interfaces/shortcuts.ui:76
+msgid "Increase volume"
+msgstr "Pliigi laŭtecon"
+
+#: data/interfaces/shortcuts.ui:83
+msgid "Decrease volume"
+msgstr "Malpliigi laŭtecon"
+
+#: data/interfaces/shortcuts.ui:90 src/parole-player.c:2385
+msgid "Mute"
+msgstr "Silentigi"
+
+#: data/interfaces/shortcuts.ui:104
+msgid "Toggle playlist"
+msgstr "Baskuligi ludliston"
+
+#: data/interfaces/shortcuts.ui:111
+msgid "Select previous item"
+msgstr "Elekti la antaŭan eron"
+
+#: data/interfaces/shortcuts.ui:118
+msgid "Select next item"
+msgstr "Elekti la sekvan eron"
+
+#: data/interfaces/shortcuts.ui:125
+msgid "Remove selected item"
+msgstr "Forigi la elektitan eron"
+
+#: data/interfaces/shortcuts.ui:134
+msgid "Playback"
+msgstr "Ludado"
+
+#: data/interfaces/shortcuts.ui:139
+#: data/desktop/org.xfce.Parole.desktop.in.in:18
+msgid "Play/Pause"
+msgstr "Ludi/paŭzi"
+
+#: data/interfaces/shortcuts.ui:146 src/main.c:247
+msgid "Previous track"
+msgstr "Antaŭa trako"
+
+#: data/interfaces/shortcuts.ui:153 src/main.c:245
+msgid "Next track"
+msgstr "Sekva trako"
+
+#: data/interfaces/shortcuts.ui:160
+msgid "Go back 10 seconds"
+msgstr "Iri 10 sekundojn reen"
+
+#: data/interfaces/shortcuts.ui:167
+msgid "Go forward 10 seconds"
+msgstr "Iri 10 sekundojn antaŭen"
+
+#: data/interfaces/shortcuts.ui:174
+msgid "Go back 1 minute"
+msgstr "Iri 1 minuton reen"
+
+#: data/interfaces/shortcuts.ui:181
+msgid "Go forward 1 minute"
+msgstr "Iri 1 minuton antaŭen"
+
+#: data/interfaces/shortcuts.ui:188
+msgid "Go back 10 minutes"
+msgstr "Iri 10 minutojn reen"
+
+#: data/interfaces/shortcuts.ui:195
+msgid "Go forward 10 minutes"
+msgstr "Iri 10 minutojn antaŭen"
+
+#: data/desktop/org.xfce.Parole.desktop.in.in:4
+msgid "Play your media"
+msgstr "Ludi viajn aŭdvidaĵojn"
+
+#: data/desktop/org.xfce.Parole.desktop.in.in:11
+msgid "Media;Player;Audio;Video;Music;Playback;Xfce;"
+msgstr "Aŭdvidaĵoj;Ludilo;Sono;Video;Muziko;Ludado;Xfce;"
+
+#: data/desktop/org.xfce.Parole.desktop.in.in:23 src/parole-player.c:3370
+#: src/plugins/notify/notify-provider.c:176
+msgid "Previous Track"
+msgstr "Antaŭa trako"
+
+#: data/desktop/org.xfce.Parole.desktop.in.in:28 src/parole-player.c:3388
+#: src/plugins/notify/notify-provider.c:188
+msgid "Next Track"
+msgstr "Sekva trako"
+
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:7
+msgid "Parole"
+msgstr "Parole"
+
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:8
+msgid "Modern and simple media player"
+msgstr "Moderna kaj simpla aŭdvidaĵludilo"
+
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:12
+msgid ""
+"Parole is a modern simple media player based on the GStreamer framework and "
+"written to fit well in the Xfce desktop. It is designed with simplicity, "
+"speed and resource usage in mind."
+msgstr "Parole estas moderna simpla aŭdvidaĵludilo bazita sur la framo GStreamer kaj verkita por bone konveni al la fenestrilo Xfce. Ĝi estas desegnita kun atento al simpleco, rapido kaj uzado de rimedoj."
+
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:16
+msgid ""
+"Parole features playback of local media files, including video with "
+"subtitles support, Audio CDs, DVDs, and live streams. Parole is also "
+"extensible via plugins."
+msgstr "Parole ebligas ludi lokajn aŭdvidajn dosierojn, inkluzive de videoj kun subtekstoj, sonajn KD-ojn, DVD-ojn kaj rektajn fluojn. Parole ankaŭ estas etendebla per kromprogramoj."
+
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:26
+msgid "Parole playing Big Buck Bunny"
+msgstr "Parole ludas Big Buck Bunny"
+
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:30
+msgid "Parole playing a LAS podcast"
+msgstr "Parole ludas podkaston de LAS"
+
+#: data/metainfo/org.xfce.Parole.appdata.xml.in:34
+msgid "Parole playing a LAS podcast in Mini Mode (0.9+)"
+msgstr "Parole ludas podkaston de LAS en eta reĝimo (0.9+)"
+
+#: src/common/parole-common.c:79
+msgid "Message"
+msgstr "Mesaĝo"
+
+#: src/common/parole-common.c:83
+msgid "Error"
+msgstr "Eraro"
+
+#: src/gst/parole-gst.c:1078 src/parole-medialist.c:404
+#, c-format
+msgid "Track %i"
+msgstr "Trako %i"
+
+#: src/gst/parole-gst.c:1081
+msgid "Audio CD"
+msgstr "Sona KD"
+
+#: src/gst/parole-gst.c:1258
+msgid "Unable to install missing codecs."
+msgstr "Ne eblas instali mankantajn kodekojn."
+
+#: src/gst/parole-gst.c:1261
+msgid "No available plugin installer was found."
+msgstr "Neniu disponebla instalilo de kromprogramoj estis trovita."
+
+#: src/gst/parole-gst.c:1312
+msgid "Additional software is required."
+msgstr "Plia programaro estas postulata."
+
+#: src/gst/parole-gst.c:1316
+msgid "Don't Install"
+msgstr "Ne instali"
+
+#: src/gst/parole-gst.c:1318
+msgid "Install"
+msgstr "Instali"
+
+#: src/gst/parole-gst.c:1321
+msgid "OK"
+msgstr "Bone"
+
+#: src/gst/parole-gst.c:1328
+#, c-format
+msgid ""
+"Parole needs <b>%s</b> to play this file.\n"
+"It can be installed automatically."
+msgstr "Parole bezonas <b>%s</b> por ludi ĉi tiun dosieron.\nĜi estas instalebla aŭtomate."
+
+#: src/gst/parole-gst.c:1331
+#, c-format
+msgid "Parole needs <b>%s</b> to play this file."
+msgstr "Parole bezonas <b>%s</b> por ludi ĉi tiun dosieron."
+
+#: src/gst/parole-gst.c:1712
+msgid "The stream is taking too much time to load"
+msgstr "La fluo tro longe ŝargiĝas"
+
+#: src/gst/parole-gst.c:1714
+msgid "Do you want to continue loading or stop?"
+msgstr "Ĉu vi volas daŭrigi la ŝargadon aŭ ĉesigi?"
+
+#: src/gst/parole-gst.c:1715
+msgid "Stop"
+msgstr "Ĉesigi"
+
+#: src/gst/parole-gst.c:1716
+msgid "Continue"
+msgstr "Daŭrigi"
+
+#: src/gst/parole-gst.c:1914
+msgid "GStreamer Error"
+msgstr "Eraro de GStreamer"
+
+#: src/gst/parole-gst.c:1915
+msgid "Parole Media Player cannot start."
+msgstr "La aŭdvidaĵludilo Parole ne povas starti."
+
+#: src/gst/parole-gst.c:1941 src/gst/parole-gst.c:1956
+#: src/gst/parole-gst.c:1983
+#, c-format
+msgid "Unable to load \"%s\" plugin, check your GStreamer installation."
+msgstr "Ne eblas ŝargi la kromprogramon \"%s\", kontrolu vian instalaĵon de GStreamer."
+
+#: src/gst/parole-gst.c:2545 src/gst/parole-gst.c:2549
+#, c-format
+msgid "Audio Track #%d"
+msgstr "Sontrako n-ro %d"
+
+#: src/gst/parole-gst.c:2585 src/gst/parole-gst.c:2589
+#, c-format
+msgid "Subtitle #%d"
+msgstr "Subteksto n-ro %d"
+
+#. TRANSLATORS: the first %s is the version number, the second %s is the
+#. * project homepage URL and the third %s is the bug tracker URL.
+#: src/main.c:64
+#, c-format
+msgid ""
+"\n"
+"Parole Media Player %s\n"
+"\n"
+"Part of the Xfce Project\n"
+"%s\n"
+"\n"
+"Licensed under the GNU GPL.\n"
+"\n"
+"Please report bugs to <%s>.\n"
+"\n"
+msgstr "\nAŭdvidaĵludilo Parole %s\n\nParto de la projekto Xfce\n%s\n\nLaŭ la permesilo GNU GPL.\n\nBonvolu raporti cimojn al <%s>.\n\n"
+
+#: src/main.c:233
+msgid "Open a new instance"
+msgstr "Malfermi novan instancon"
+
+#: src/main.c:235
+msgid "Do not load plugins"
+msgstr "Ne ŝargi kromprogramojn"
+
+#: src/main.c:237
+msgid "Set Audio-CD/VCD/DVD device path"
+msgstr "Agordi la vojon de aparato por sona KD/VCD/DVD"
+
+#: src/main.c:239
+msgid "Start in embedded mode"
+msgstr "Starti en enkorpigita reĝimo"
+
+#: src/main.c:241
+msgid "Start in fullscreen mode"
+msgstr "Starti en plenekrana reĝimo"
+
+#: src/main.c:243
+msgid "Play or pause if already playing"
+msgstr "Ludi, aŭ paŭzi se jam ludas"
+
+#: src/main.c:249
+msgid "Raise volume"
+msgstr "Pliigi laŭtecon"
+
+#: src/main.c:251
+msgid "Lower volume"
+msgstr "Malpliigi laŭtecon"
+
+#: src/main.c:253
+msgid "Mute volume"
+msgstr "Silentigi"
+
+#: src/main.c:255
+msgid "Unmute (restore) volume"
+msgstr "Malsilentigi (restaŭri laŭtecon)"
+
+#: src/main.c:257
+msgid "Add files to playlist"
+msgstr "Aldoni dosierojn al ludlisto"
+
+#: src/main.c:259
+msgid "Print version information and exit"
+msgstr "Presi informojn pri versio kaj eliri"
+
+#: src/main.c:263
+msgid "Media to play"
+msgstr "Ludota aŭdvidaĵo"
+
+#: src/main.c:287
+msgid "[FILES...] - Play movies and songs"
+msgstr "[DOSIEROJ...] - Ludi filmojn kaj kantojn"
+
+#: src/main.c:298
+#, c-format
+msgid "Type %s --help to list all available command line options\n"
+msgstr "Tajpu %s --help por listigi ĉiujn disponeblajn komandliniajn opciojn\n"
+
+#: src/main.c:320
+msgid "Parole is already running, use -i to open a new instance\n"
+msgstr "Parole jam rulas, uzu -i por malfermi novan instancon\n"
+
+#: src/misc/parole-filters.c:62
+msgid "Audio"
+msgstr "Sono"
+
+#: src/misc/parole-filters.c:87
+msgid "Video"
+msgstr "Video"
+
+#: src/misc/parole-filters.c:111 src/misc/parole-filters.c:138
+msgid "Audio and video"
+msgstr "Sono kaj video"
+
+#: src/misc/parole-filters.c:165 src/misc/parole-filters.c:189
+msgid "All supported files"
+msgstr "Ĉiuj subtenataj dosieroj"
+
+#: src/misc/parole-filters.c:213
+msgid "Playlist files"
+msgstr "Ludlistaj dosieroj"
+
+#: src/parole-about.c:70
+msgid "A modern simple media player for the Xfce Desktop Environment."
+msgstr "Moderna simpla aŭdvidaĵludilo por la fenestrilo Xfce."
+
+#: src/parole-about.c:76
+msgid "translator-credits"
+msgstr "Robin van der Vliet <info@robinvandervliet.com>"
+
+#: src/parole-about.c:79
+msgid "Visit Parole website"
+msgstr "Viziti la retejon de Parole"
+
+#: src/parole-disc.c:98
+msgid "Play Disc"
+msgstr "Ludi diskon"
+
+#: src/parole-mediachooser.c:230 src/parole-medialist.c:848
+#: src/parole-player.c:993
+msgid "All files"
+msgstr "Ĉiuj dosieroj"
+
+#: src/parole-medialist.c:251 src/parole-medialist.c:1610
+#, c-format
+msgid "Playlist (%i item)"
+msgid_plural "Playlist (%i items)"
+msgstr[0] "Ludlisto (%i ero)"
+msgstr[1] "Ludlisto (%i eroj)"
+
+#: src/parole-medialist.c:253 src/parole-medialist.c:1613
+#, c-format
+msgid "Playlist (%i chapter)"
+msgid_plural "Playlist (%i chapters)"
+msgstr[0] "Ludlisto (%i ĉapitro)"
+msgstr[1] "Ludlisto (%i ĉapitroj)"
+
+#: src/parole-medialist.c:418 src/parole-player.c:706
+#, c-format
+msgid "Chapter %i"
+msgstr "Ĉapitro %i"
+
+#: src/parole-medialist.c:679
+msgid "Permission denied"
+msgstr "Permeso rifuzita"
+
+#: src/parole-medialist.c:681
+msgid "Error saving playlist file"
+msgstr "Eraro dum konservado de ludlista dosiero"
+
+#: src/parole-medialist.c:691
+msgid "Unknown playlist format"
+msgstr "Nekonata formato de ludlisto"
+
+#: src/parole-medialist.c:692
+msgid "Please choose a supported playlist format"
+msgstr "Bonvolu elekti subtenatan formaton de ludlisto"
+
+#: src/parole-medialist.c:738 src/parole-plugins-manager.c:357
+msgid "Unknown"
+msgstr "Nekonata"
+
+#: src/parole-medialist.c:831 src/parole-player.c:964 src/parole-player.c:1153
+#: src/parole-player.c:2833 src/plugins/tray/tray-provider.c:351
+msgid "Cancel"
+msgstr "Nuligi"
+
+#: src/parole-medialist.c:832
+msgid "Save"
+msgstr "Konservi"
+
+#: src/parole-medialist.c:853
+#, c-format
+msgid "M3U Playlist (%s)"
+msgstr "M3U-ludlisto (%s)"
+
+#: src/parole-medialist.c:863
+#, c-format
+msgid "PLS Playlist (%s)"
+msgstr "PLS-ludlisto (%s)"
+
+#: src/parole-medialist.c:873
+#, c-format
+msgid "Advanced Stream Redirector (%s)"
+msgstr "Advanced Stream Redirector (%s)"
+
+#: src/parole-medialist.c:883
+#, c-format
+msgid "Shareable Playlist (%s)"
+msgstr "Kunhavigebla ludlisto (%s)"
+
+#. Clear
+#: src/parole-medialist.c:1268
+msgid "Open Containing Folder"
+msgstr "Malfermi la entenantan dosierujon"
+
+#. Build the FileChooser dialog for subtitle selection.
+#: src/parole-player.c:958
+msgid "Select Subtitle File"
+msgstr "Elekti dosieron de subtekstoj"
+
+#: src/parole-player.c:965
+msgid "Open"
+msgstr "Malfermi"
+
+#: src/parole-player.c:981
+msgid "Subtitle Files"
+msgstr "Dosieroj de subtekstoj"
+
+#: src/parole-player.c:1147 src/parole-player.c:1154
+msgid "Clear Recent Items"
+msgstr "Viŝi lastatempajn erojn"
+
+#: src/parole-player.c:1151
+msgid ""
+"Are you sure you wish to clear your recent items history?  This cannot be "
+"undone."
+msgstr "Ĉu vi certas, ke vi volas viŝi vian historion de lastatempaj eroj?  Tio ne estas malfarebla."
+
+#: src/parole-player.c:1244 src/parole-player.c:1365
+msgid "Media stream is not seekable"
+msgstr "En ĉi tiu aŭdvida fluo ne eblas salti"
+
+#: src/parole-player.c:1254
+msgid "Play"
+msgstr "Ludi"
+
+#: src/parole-player.c:1257
+msgid "Pause"
+msgstr "Paŭzi"
+
+#: src/parole-player.c:1697
+msgid "GStreamer backend error"
+msgstr "Eraro de la interna interfaco GStreamer"
+
+#: src/parole-player.c:1793
+msgid "Unknown Song"
+msgstr "Nekonata kanto"
+
+#: src/parole-player.c:1804 src/parole-player.c:1810 src/parole-player.c:1818
+msgid "on"
+msgstr "en"
+
+#: src/parole-player.c:1818 src/plugins/notify/notify-provider.c:128
+msgid "Unknown Album"
+msgstr "Nekonata albumo"
+
+#: src/parole-player.c:1828 src/parole-player.c:1835
+msgid "by"
+msgstr "de"
+
+#: src/parole-player.c:1835 src/plugins/notify/notify-provider.c:130
+msgid "Unknown Artist"
+msgstr "Nekonata artisto"
+
+#: src/parole-player.c:1872
+msgid "Buffering"
+msgstr "Bufrado"
+
+#: src/parole-player.c:1977 src/parole-player.c:3405
+msgid "Fullscreen"
+msgstr "Plenekrano"
+
+#: src/parole-player.c:1985
+msgid "Leave _Fullscreen"
+msgstr "Forlasi _plenekranon"
+
+#: src/parole-player.c:1986
+msgid "Leave Fullscreen"
+msgstr "Forlasi plenekranon"
+
+#. Play menu item
+#. * Play pause
+#: src/parole-player.c:2083 src/plugins/tray/tray-provider.c:118
+msgid "_Pause"
+msgstr "_Paŭzi"
+
+#: src/parole-player.c:2083 src/plugins/tray/tray-provider.c:118
+msgid "_Play"
+msgstr "_Ludi"
+
+#. * Previous item in playlist.
+#: src/parole-player.c:2099
+msgid "_Previous"
+msgstr "_Antaŭa"
+
+#. * Next item in playlist.
+#: src/parole-player.c:2110
+msgid "_Next"
+msgstr "_Sekva"
+
+#. * Un/Full screen
+#: src/parole-player.c:2121
+msgid "_Leave Fullscreen"
+msgstr "_Forlasi plenekranon"
+
+#. * Un/Hide menubar
+#: src/parole-player.c:2136
+msgid "Show menubar"
+msgstr "Montri menubreton"
+
+#: src/parole-player.c:2153
+msgid "Mini Mode"
+msgstr "Eta reĝimo"
+
+#: src/parole-player.c:2388
+msgid "Unmute"
+msgstr "Malsilentigi"
+
+#: src/parole-player.c:2804
+msgid "Unable to open default web browser"
+msgstr "Ne eblas malfermi la defaŭltan retumilon"
+
+#: src/parole-player.c:2806
+msgid ""
+"Please go to https://docs.xfce.org/apps/parole/bugs to report your bug."
+msgstr "Bonvolu iri al https://docs.xfce.org/apps/parole/bugs por raporti vian cimon."
+
+#: src/parole-player.c:2834
+msgid "Go"
+msgstr "Iri"
+
+#. Clear Recent Menu Item
+#: src/parole-player.c:3262
+msgid "_Clear recent items..."
+msgstr "_Viŝi lastatempajn erojn..."
+
+#: src/parole-player.c:3573
+msgid "Audio Track:"
+msgstr "Sontrako:"
+
+#: src/parole-player.c:3592
+msgid "Subtitles:"
+msgstr "Subtekstoj:"
+
+#: src/parole-plugins-manager.c:282
+msgid "Plugin failed to load"
+msgstr "Malsukcesis ŝargi kromprogramon"
+
+#: src/parole-plugins-manager.c:283
+msgid "Please check your installation"
+msgstr "Bonvolu kontroli vian instalaĵon"
+
+#: src/parole-plugins-manager.c:394
+msgid "No installed plugins found on this system"
+msgstr "Neniuj instalitaj kromprogramoj trovitaj en ĉi tiu sistemo"
+
+#: src/parole-plugins-manager.c:395
+msgid "Please check your installation."
+msgstr "Bonvolu kontroli vian instalaĵon."
+
+#: src/parole-subtitle-encoding.c:158
+msgid "Current Locale"
+msgstr "Nuna lokaĵaro"
+
+#: src/parole-subtitle-encoding.c:161 src/parole-subtitle-encoding.c:163
+#: src/parole-subtitle-encoding.c:165 src/parole-subtitle-encoding.c:167
+msgid "Arabic"
+msgstr "Araba"
+
+#: src/parole-subtitle-encoding.c:170
+msgid "Armenian"
+msgstr "Armena"
+
+#: src/parole-subtitle-encoding.c:173 src/parole-subtitle-encoding.c:175
+#: src/parole-subtitle-encoding.c:177
+msgid "Baltic"
+msgstr "Balta"
+
+#: src/parole-subtitle-encoding.c:180
+msgid "Celtic"
+msgstr "Kelta"
+
+#: src/parole-subtitle-encoding.c:183 src/parole-subtitle-encoding.c:185
+#: src/parole-subtitle-encoding.c:187 src/parole-subtitle-encoding.c:189
+msgid "Central European"
+msgstr "Mezeŭropa"
+
+#: src/parole-subtitle-encoding.c:192 src/parole-subtitle-encoding.c:194
+#: src/parole-subtitle-encoding.c:196 src/parole-subtitle-encoding.c:198
+msgid "Chinese Simplified"
+msgstr "Ĉina simpligita"
+
+#: src/parole-subtitle-encoding.c:201 src/parole-subtitle-encoding.c:203
+#: src/parole-subtitle-encoding.c:205
+msgid "Chinese Traditional"
+msgstr "Ĉina tradicia"
+
+#: src/parole-subtitle-encoding.c:208
+msgid "Croatian"
+msgstr "Kroata"
+
+#: src/parole-subtitle-encoding.c:211 src/parole-subtitle-encoding.c:213
+#: src/parole-subtitle-encoding.c:215 src/parole-subtitle-encoding.c:217
+#: src/parole-subtitle-encoding.c:219 src/parole-subtitle-encoding.c:221
+msgid "Cyrillic"
+msgstr "Cirila"
+
+#: src/parole-subtitle-encoding.c:224
+msgid "Cyrillic/Russian"
+msgstr "Cirila/rusa"
+
+#: src/parole-subtitle-encoding.c:227 src/parole-subtitle-encoding.c:229
+msgid "Cyrillic/Ukrainian"
+msgstr "Cirila/ukraina"
+
+#: src/parole-subtitle-encoding.c:232
+msgid "Georgian"
+msgstr "Kartvela"
+
+#: src/parole-subtitle-encoding.c:235 src/parole-subtitle-encoding.c:237
+#: src/parole-subtitle-encoding.c:239
+msgid "Greek"
+msgstr "Greka"
+
+#: src/parole-subtitle-encoding.c:242
+msgid "Gujarati"
+msgstr "Guĝarata"
+
+#: src/parole-subtitle-encoding.c:245
+msgid "Gurmukhi"
+msgstr "Gurmuka"
+
+#: src/parole-subtitle-encoding.c:248 src/parole-subtitle-encoding.c:250
+#: src/parole-subtitle-encoding.c:252 src/parole-subtitle-encoding.c:254
+msgid "Hebrew"
+msgstr "Hebrea"
+
+#: src/parole-subtitle-encoding.c:257
+msgid "Hebrew Visual"
+msgstr "Hebrea vida"
+
+#: src/parole-subtitle-encoding.c:260
+msgid "Hindi"
+msgstr "Hindia"
+
+#: src/parole-subtitle-encoding.c:263
+msgid "Icelandic"
+msgstr "Islanda"
+
+#: src/parole-subtitle-encoding.c:266 src/parole-subtitle-encoding.c:268
+#: src/parole-subtitle-encoding.c:270
+msgid "Japanese"
+msgstr "Japana"
+
+#: src/parole-subtitle-encoding.c:273 src/parole-subtitle-encoding.c:275
+#: src/parole-subtitle-encoding.c:277 src/parole-subtitle-encoding.c:279
+msgid "Korean"
+msgstr "Korea"
+
+#: src/parole-subtitle-encoding.c:282
+msgid "Nordic"
+msgstr "Nordia"
+
+#: src/parole-subtitle-encoding.c:285
+msgid "Persian"
+msgstr "Persa"
+
+#: src/parole-subtitle-encoding.c:288 src/parole-subtitle-encoding.c:290
+msgid "Romanian"
+msgstr "Rumana"
+
+#: src/parole-subtitle-encoding.c:293
+msgid "South European"
+msgstr "Sudeŭropa"
+
+#: src/parole-subtitle-encoding.c:296
+msgid "Thai"
+msgstr "Taja"
+
+#: src/parole-subtitle-encoding.c:299 src/parole-subtitle-encoding.c:301
+#: src/parole-subtitle-encoding.c:303 src/parole-subtitle-encoding.c:305
+msgid "Turkish"
+msgstr "Turka"
+
+#: src/parole-subtitle-encoding.c:308 src/parole-subtitle-encoding.c:310
+#: src/parole-subtitle-encoding.c:312 src/parole-subtitle-encoding.c:314
+#: src/parole-subtitle-encoding.c:316
+msgid "Unicode"
+msgstr "Unikodo"
+
+#: src/parole-subtitle-encoding.c:319 src/parole-subtitle-encoding.c:321
+#: src/parole-subtitle-encoding.c:323 src/parole-subtitle-encoding.c:325
+#: src/parole-subtitle-encoding.c:327
+msgid "Western"
+msgstr "Okcidenta"
+
+#: src/parole-subtitle-encoding.c:330 src/parole-subtitle-encoding.c:332
+#: src/parole-subtitle-encoding.c:334
+msgid "Vietnamese"
+msgstr "Vjetnama"
+
+#: src/plugins/mpris2/mpris2.desktop.in:4
+msgid "MPRIS2"
+msgstr "MPRIS2"
+
+#: src/plugins/notify/notify-provider.c:133
+#: src/plugins/notify/notify-provider.c:135
+msgid "<i>on</i>"
+msgstr "<i>en</i>"
+
+#: src/plugins/notify/notify-provider.c:133
+#: src/plugins/notify/notify-provider.c:135
+msgid "<i>by</i>"
+msgstr "<i>de</i>"
+
+#: src/plugins/notify/notify.desktop.in:4
+msgid "Notify"
+msgstr "Sciigi"
+
+#: src/plugins/tray/system-tray.desktop.in:4
+msgid "Tray icon"
+msgstr "Pleta bildsimbolo"
+
+#. * Previous Track
+#: src/plugins/tray/tray-provider.c:127
+msgid "P_revious Track"
+msgstr "_Antaŭa trako"
+
+#. * Next Track
+#: src/plugins/tray/tray-provider.c:136
+msgid "_Next Track"
+msgstr "_Sekva trako"
+
+#. * Open
+#: src/plugins/tray/tray-provider.c:152
+msgid "_Open"
+msgstr "_Malfermi"
+
+#: src/plugins/tray/tray-provider.c:260
+msgid "Tray icon plugin"
+msgstr "Kromprogramo de pleta bildsimbolo"
+
+#: src/plugins/tray/tray-provider.c:270
+msgid "Always minimize to tray when window is closed"
+msgstr "Ĉiam minimumigi al la pleto, kiam la fenestro estas fermata"
+
+#: src/plugins/tray/tray-provider.c:337
+msgid "Are you sure you want to quit?"
+msgstr "Ĉu vi certas, ke vi volas eliri?"
+
+#: src/plugins/tray/tray-provider.c:342
+msgid "Parole can be minimized to the system tray instead."
+msgstr "Anstataŭe eblas minimumigi Parole al la sistema pleto."
+
+#: src/plugins/tray/tray-provider.c:345
+msgid "Minimize to tray"
+msgstr "Minimumigi al la pleto"
+
+#: src/plugins/tray/tray-provider.c:366
+msgid "Remember my choice"
+msgstr "Memori mian elekton"
