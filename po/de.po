@@ -3,7 +3,7 @@
 # This file is distributed under the same license as the xfce-apps.parole package.
 # 
 # Translators:
-# Andreas Eitel <github-aneitel@online.de>, 2019-2020,2023-2024
+# Andreas Eitel <github-aneitel@online.de>, 2019-2020,2023-2024,2026
 # Georg Eckert <eckert.georg@gmx.de>, 2013-2014
 # Mario Blättermann <mariobl@gnome.org>, 2009
 # Markus, 2013
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-12-25 12:56+0100\n"
 "PO-Revision-Date: 2013-07-03 18:28+0000\n"
-"Last-Translator: Andreas Eitel <github-aneitel@online.de>, 2019-2020,2023-2024\n"
+"Last-Translator: Andreas Eitel <github-aneitel@online.de>, 2019-2020,2023-2024,2026\n"
 "Language-Team: German (http://app.transifex.com/xfce/xfce-apps/language/de/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -726,7 +726,7 @@ msgid ""
 "\n"
 "Please report bugs to <%s>.\n"
 "\n"
-msgstr ""
+msgstr "\nParole Media Player %s\n\nTeil des Xfce-Projekts\n%s\n\nLizenziert unter der GNU GPL.\n\nBitte melden Sie Fehler an <%s>.\n\n"
 
 #: src/main.c:233
 msgid "Open a new instance"
