@@ -4,7 +4,7 @@
 # 
 # Translators:
 # Nobuhiro Iwamatsu <iwamatsu@nigauri.org>, 2016-2020,2023
-# UTUMI Hirosi <utuhiro78@yahoo.co.jp>, 2020,2024
+# UTUMI Hirosi <utuhiro78@yahoo.co.jp>, 2020,2024,2026
 # Ken DEGUCHI <kdeguchi@sz.tokoha-u.ac.jp>, 2017
 msgid ""
 msgstr ""
@@ -12,7 +12,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-12-25 12:56+0100\n"
 "PO-Revision-Date: 2013-07-03 18:28+0000\n"
-"Last-Translator: UTUMI Hirosi <utuhiro78@yahoo.co.jp>, 2020,2024\n"
+"Last-Translator: UTUMI Hirosi <utuhiro78@yahoo.co.jp>, 2020,2024,2026\n"
 "Language-Team: Japanese (http://app.transifex.com/xfce/xfce-apps/language/ja/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -723,7 +723,7 @@ msgid ""
 "\n"
 "Please report bugs to <%s>.\n"
 "\n"
-msgstr ""
+msgstr "\nParole メディアプレーヤー %s\n\nXfce プロジェクトの一部\n%s\n\nGNU GPL ライセンスの下で提供されています。\n\nバグは <%s> に報告してください。\n\n"
 
 #: src/main.c:233
 msgid "Open a new instance"
